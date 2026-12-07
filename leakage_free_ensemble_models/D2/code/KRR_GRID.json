@@ -1,0 +1,257 @@
+{
+  "candidate_count": 33,
+  "param_grid": [
+    {
+      "kernel": [
+        "rbf"
+      ],
+      "alpha": [
+        0.01,
+        0.1,
+        1
+      ],
+      "gamma": [
+        0.01,
+        0.1,
+        1
+      ]
+    },
+    {
+      "kernel": [
+        "poly"
+      ],
+      "alpha": [
+        0.01,
+        0.1,
+        1
+      ],
+      "gamma": [
+        0.01,
+        0.1
+      ],
+      "degree": [
+        2,
+        3
+      ],
+      "coef0": [
+        0,
+        0.1
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "alpha": 0.01,
+      "gamma": 0.01,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 0.01,
+      "gamma": 0.1,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 0.01,
+      "gamma": 1,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 0.1,
+      "gamma": 0.01,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 0.1,
+      "gamma": 0.1,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 0.1,
+      "gamma": 1,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 1,
+      "gamma": 0.01,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 1,
+      "gamma": 0.1,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 1,
+      "gamma": 1,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0,
+      "degree": 2,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0,
+      "degree": 2,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0,
+      "degree": 3,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0,
+      "degree": 3,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0.1,
+      "degree": 2,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0.1,
+      "degree": 2,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0.1,
+      "degree": 3,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0.1,
+      "degree": 3,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0,
+      "degree": 2,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0,
+      "degree": 2,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0,
+      "degree": 3,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0,
+      "degree": 3,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0.1,
+      "degree": 2,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0.1,
+      "degree": 2,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0.1,
+      "degree": 3,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0.1,
+      "degree": 3,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0,
+      "degree": 2,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0,
+      "degree": 2,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0,
+      "degree": 3,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0,
+      "degree": 3,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0.1,
+      "degree": 2,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0.1,
+      "degree": 2,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0.1,
+      "degree": 3,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0.1,
+      "degree": 3,
+      "gamma": 0.1,
+      "kernel": "poly"
+    }
+  ]
+}

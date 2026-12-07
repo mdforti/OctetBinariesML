@@ -1,0 +1,19 @@
+[
+  "all_metrics_D1.tex",
+  "sisso_metrics_D1_2D.tex",
+  "sisso_metrics_D1_3D.tex",
+  "all_metrics_D2.tex",
+  "sisso_metrics_D2_2D.tex",
+  "sisso_metrics_D2_3D.tex",
+  "negative_R2.tex",
+  "positive_sensitivity.tex",
+  "worst_cases.tex",
+  "sisso_positive_sensitivity.tex",
+  "sisso_worst_cases.tex",
+  "four_compounds.tex",
+  "sign_errors.tex",
+  "common_grid.tex",
+  "sisso_3D_examples.tex",
+  "selection_counts.tex",
+  "selection_orders.tex"
+]

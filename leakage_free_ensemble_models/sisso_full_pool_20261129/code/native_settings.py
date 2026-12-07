@@ -1,0 +1,2 @@
+BUILD='1fac92a548d446b44976c0350f60838c8cc5e6cc'
+PARAMS={'data_file': 'data.csv', 'property_key': 'energy_diff', 'desc_dim': 3, 'n_sis_select': 100, 'max_leaves': 4, 'max_rung': 2, 'calc_type': 'regression', 'min_abs_feat_val': 1e-05, 'max_abs_feat_val': 100000000.0, 'n_residual': 10, 'n_models_store': 1, 'n_rung_generate': 1, 'n_rung_store': 0, 'leave_out_frac': 0.0, 'leave_out_inds': [], 'verbose': False, 'opset': ['add', 'sub', 'abs_diff', 'mult', 'div', 'inv', 'abs', 'exp', 'log', 'sq', 'cb', 'sqrt', 'cbrt', 'neg_exp']}

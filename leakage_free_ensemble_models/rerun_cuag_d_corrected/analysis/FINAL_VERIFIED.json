@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+  "transferred_files_verified": 2823,
+  "KRR_archives": 18,
+  "SISSO_archives": 18,
+  "KRR_members": 54000,
+  "native_SISSO_searches": 54000,
+  "dimensional_models": 108000,
+  "metric_groups_rederived": 16200,
+  "maximum_metric_rederivation_difference": 4.440892098500626e-16,
+  "atomic_control_changed_rows": 5,
+  "all_150_outcomes_retained": true,
+  "no_new_fits": true,
+  "no_new_SFS": true,
+  "no_recalibration": true,
+  "reported_models_replaced": false,
+  "large_model_storage": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models"
+}

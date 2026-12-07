@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "all150_outer_splits_match_final_ensemble_compound_IDs": true,
+  "fixed_three_features_in_every_no_SFS_member": true,
+  "no70_30": true,
+  "candidate_count": 33,
+  "matching_member_fitting_and_calibration_IDs": true,
+  "source": "documentation/common_grid33_history.zip, transfer_and_verification/STAGING_VERIFIED.json",
+  "ensembles": 150,
+  "members": 3000,
+  "calibration_replayed": true,
+  "all_predictions_and_query_weights_reproduced": true
+}

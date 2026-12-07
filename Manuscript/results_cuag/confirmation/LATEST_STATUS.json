@@ -1,0 +1,16 @@
+{
+  "UTC": "2026-11-25T15:59:58.028123+00:00",
+  "state": "verified_complete",
+  "execution_host": "ancona",
+  "outer_seed": 20261106,
+  "completed_members": 54000,
+  "failed_members": 0,
+  "archives": 18,
+  "weightings": 6,
+  "verification_receipt": "FINAL_CONFIRMATION_VERIFIED.json",
+  "process_exit_receipt": "FINAL_PROCESS_EXIT_20261125.json",
+  "protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee",
+  "canonical_output": "/home/storage/kumarrn7/octet_binaries_ml/cuag_confirmation_seed20261106",
+  "no_HDF5_in_git": true,
+  "Dallas_used": false
+}

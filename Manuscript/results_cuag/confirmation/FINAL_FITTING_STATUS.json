@@ -1,0 +1,214 @@
+{
+  "state": "fitting_finished",
+  "host": "ancona",
+  "pid": 2327737,
+  "workers_released": true,
+  "UTC": "2026-11-25T14:41:26.549124+00:00",
+  "all_rank_chunks_complete": true,
+  "protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee",
+  "rank_summaries": [
+    {
+      "dataset": "D1",
+      "rank": 0,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D1",
+      "rank": 1,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D1",
+      "rank": 2,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D1",
+      "rank": 3,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D1",
+      "rank": 4,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D1",
+      "rank": 5,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D1",
+      "rank": 6,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D1",
+      "rank": 7,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D1",
+      "rank": 8,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D1",
+      "rank": 9,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D2",
+      "rank": 0,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D2",
+      "rank": 1,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D2",
+      "rank": 2,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D2",
+      "rank": 3,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D2",
+      "rank": 4,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D2",
+      "rank": 5,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D2",
+      "rank": 6,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D2",
+      "rank": 7,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D2",
+      "rank": 8,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    },
+    {
+      "dataset": "D2",
+      "rank": 9,
+      "state": "complete",
+      "requested_members": 2700,
+      "completed_requested_members": 2700,
+      "fitted_this_session": 2700,
+      "failures": 0,
+      "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee"
+    }
+  ],
+  "completed_requested_members": 54000,
+  "fitting_failures": 0,
+  "canonical_progress_directory": "/home/storage/kumarrn7/octet_binaries_ml/cuag_confirmation_seed20261106/progress"
+}

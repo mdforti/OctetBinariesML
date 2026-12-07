@@ -1,0 +1,35 @@
+{
+  "UTC": "2026-11-24T23:25:18.401079+00:00",
+  "state": "started",
+  "host": "ancona",
+  "workers": 20,
+  "protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee",
+  "command": [
+    "nice",
+    "-n",
+    "10",
+    "/home/users/kumarrn7/.local/share/octet-krr-common33/bin/python",
+    "-u",
+    "/home/storage/kumarrn7/octet_binaries_ml/cuag_confirmation_seed20261106/code/run_local_cuag_confirmation.py",
+    "work",
+    "--repo",
+    "/home/users/kumarrn7/2025_octetbinaryiesml",
+    "--output",
+    "/home/storage/kumarrn7/octet_binaries_ml/cuag_confirmation_seed20261106",
+    "--workers",
+    "20"
+  ],
+  "Dallas_used": false,
+  "source_sha256": {
+    "run_local_cuag_confirmation.py": "340aec2a7fdc4c56188285a1bccebd83008e65388a73d387b768257df2ca4d32",
+    "confirmation_cuag.py": "2313002783d032c060aefccdb1be901e8d518e5c4b3e1d0d358db0c558c4a0af",
+    "collect_cuag_confirmation.py": "1a2beb9846cde7e8df2314afe0ec697514760e0d5a948242182033245c537113",
+    "reweight_cuag_members.py": "14ff19d3c085dbc3c6f5ff7134b1a08c58c42f49230a9bbcd32e66e31632a5c8"
+  },
+  "restart_if_exited": false,
+  "finite_rank_chunks": 20,
+  "expected_members": 54000,
+  "output": "/home/storage/kumarrn7/octet_binaries_ml/cuag_confirmation_seed20261106",
+  "pid": 2327737,
+  "process_group": 2327737
+}

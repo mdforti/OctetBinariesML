@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "UTC": "2026-11-12T15:58:59.950838+00:00",
+  "scientific_protocol_sha256": "846d22430ce96804c7efcb1b2a71a96143e6ec455e05e6331fcf32b6b09e98bf",
+  "canonical_completed_members": 44611,
+  "canonical_missing_members": 3389,
+  "explicit_partition_disjoint_and_exhaustive": true,
+  "all20_rank_assignments_executed": true,
+  "rank_member_counts": [
+    140,
+    180,
+    180,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    160,
+    180,
+    180,
+    180,
+    180,
+    169,
+    200,
+    200
+  ],
+  "no_training_performed_in_check": true
+}

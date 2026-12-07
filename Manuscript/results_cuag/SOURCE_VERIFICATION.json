@@ -1,0 +1,29 @@
+{
+  "scientific_commit": "64dd1845b5832febde704e2da0e1277e0923447a",
+  "manuscript_base": "99bd6d55701f94604cc8feb3f26a7d2a9133df59",
+  "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+  "metric_groups": 16200,
+  "heldout_predictions": 68850,
+  "maximum_metric_rederivation_difference": 4.440892098500626e-16,
+  "input_hashes": {
+    "D1/results/KRR_MAIN_PER_SPLIT_METRICS.csv": "4c20b5160da65bafab704f47ea31a04e96012b2e8a0c62b6b2ed1a2ef10f4e57",
+    "D1/results/SISSO_PER_SPLIT_METRICS.csv": "a4312fcd3e6bdefef6ca52c234fae2412732a931c4f26d45b49293e4f56bbb41",
+    "D1/results/MEMBER_FEATURE_SELECTION_FREQUENCY.csv": "bddeddf7cec58bd8b084387ec944b4e9da263ed5c23f0b9eccba7d5ecc05daeb",
+    "D1/results/PFI_D1_ALL_LEVELS.csv": "527b1e7566cceef1c83ac4c46f840bf756c6f36b8532f826633583d9307b9acd",
+    "D1/results/PFI_D1_NINE_LEVEL_AVERAGE.csv": "98b0851a100a59f1b96affe5d1267c60d3892aab4b575f073e0abc6de9f8f663",
+    "D1/results/SISSO_PRIMARY_SELECTION_FREQUENCIES.csv": "a0640153c19e654bfc02567654f6a576a72627a0972cd575975184a6ffbe51be",
+    "D1/results/REFERENCE_HORIZONTAL_LINES.csv": "e0a5da718a1ab22df759b1594563c2168085cccc84b42352a722338def9a570d",
+    "D2/results/KRR_MAIN_PER_SPLIT_METRICS.csv": "c6e631b5596c02ac5db7b4134e364698c51d890f607833faaab0a94504036798",
+    "D2/results/SISSO_PER_SPLIT_METRICS.csv": "63e99f9db2a0e35ff7e5ec35f4852cb2c4287aff3b13acb2a702454ee33d3240",
+    "D2/results/MEMBER_FEATURE_SELECTION_FREQUENCY.csv": "099208f3200fb6f1e60a7e2ceeb94b879f29097c101916cfc306132876c7c4da",
+    "D2/results/PFI_D2_ALL_LEVELS.csv": "4f4dfb297e3f1b29098f90b9006ea5f61f4d120a9b2e6152e88d513ca7f5df3f",
+    "D2/results/PFI_D2_NINE_LEVEL_AVERAGE.csv": "d4fd122f3b828e3c57a52b4705f68cc33ee7685f273d4e96ddce6380467c4c98",
+    "D2/results/SISSO_PRIMARY_SELECTION_FREQUENCIES.csv": "7c9eb4110253349e787f739e2580fdc675ace2de08e3e459c0477b9625362ea1",
+    "D2/results/REFERENCE_HORIZONTAL_LINES.csv": "594cf5fe194b9302dce6761104a84528735dc11b8ded08f7bb7f11036630434c"
+  },
+  "all_150_outcomes_retained": true,
+  "no_new_fits": true,
+  "no_new_SFS": true,
+  "no_recalibration": true,
+  "no_new_permutations": true
+}

@@ -1,0 +1,10 @@
+{
+  "UTC": "2026-11-24T13:08:08.815282+00:00",
+  "pid": 3261613,
+  "host": "login001",
+  "script_sha256": "ce36bf29e6e878fc81ec1f855dd906d9b72d31d69de66e3c06bcfa9ea0d85b8d",
+  "CPU_only": true,
+  "loads_models": false,
+  "submits_or_restarts_jobs": false,
+  "relaunch_if_exited": false
+}

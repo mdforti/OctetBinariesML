@@ -1,0 +1,4 @@
+feature_set,feature,selected_members,eligible_members,selection_fraction
+published_squared,feature_1,3000,3000,1.0
+published_squared,feature_2,3000,3000,1.0
+published_squared,feature_3,3000,3000,1.0

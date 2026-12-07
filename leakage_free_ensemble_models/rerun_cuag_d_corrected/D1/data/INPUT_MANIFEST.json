@@ -1,0 +1,11 @@
+{
+  "dataset": "D1",
+  "compounds": 82,
+  "descriptors": 120,
+  "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+  "corrected_CuAg": true,
+  "corrected_r_pi": true,
+  "target_units": "eV/atom",
+  "source_table_sha256": "f9b0479765a7c84ca0a3ffb3b630508943cab3df1a333fafcf0861b6a047197c",
+  "targets_unchanged": true
+}

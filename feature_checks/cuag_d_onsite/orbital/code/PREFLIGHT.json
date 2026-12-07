@@ -1,0 +1,132 @@
+{
+  "protocol_sha256": "4215fa3bec3beb4e18445db2baed85029d40cf8e96d6e98e300acbb8a1ba7167",
+  "passed": true,
+  "UTC": "2026-11-28T17:20:12.541716+00:00",
+  "checks": [
+    {
+      "dataset": "D1",
+      "variant": "avg",
+      "level": 1,
+      "native_selection_and_score_match": true,
+      "compact_prediction_and_score_match": true,
+      "selected_features": [
+        "r_d_A",
+        "period_A (unitless)",
+        "IP_A (eV_IP)",
+        "E_LUMO_A (eV)",
+        "r_d_B",
+        "period_B (unitless)",
+        "IP_B (eV_IP)",
+        "E_HOMO_B (eV)",
+        "EN_A",
+        "Val_elec_A",
+        "Diff_RS_ZB_a_1_max",
+        "Ratio_RS_ZB_b_1_max",
+        "Diff_RS_ZB_b_1_min"
+      ],
+      "selected_CV_MSE": 0.002001002807170243,
+      "seconds": 1.8682329180010129,
+      "native_SFS_seconds": 54.3513798660133,
+      "algebraic_verification": {
+        "kind": "algebraic original ten-fold default-polynomial CV",
+        "internal_folds": 10,
+        "best_path_checked_with_original_direct_scorer": true,
+        "direct_best_path_scores_close": true,
+        "direct_best_count_choice_matches": true,
+        "maximum_best_path_CV_MSE_difference": 3.753574534526294e-11,
+        "individual_candidate_direct_fallbacks": 0,
+        "full_search_direct_fallback": false,
+        "kernel_CV_and_search_rules_changed": false
+      }
+    },
+    {
+      "dataset": "D1",
+      "variant": "sp",
+      "level": 1,
+      "native_selection_and_score_match": true,
+      "compact_prediction_and_score_match": true,
+      "selected_features": [
+        "r_s_A",
+        "period_A (unitless)",
+        "EA_A (eV_IP)",
+        "IP_A (eV_IP)",
+        "E_LUMO_A (eV)",
+        "r_d_B",
+        "period_B (unitless)",
+        "IP_B (eV_IP)",
+        "E_LUMO_B (eV)",
+        "r_sigma",
+        "EN_A",
+        "Val_elec_A",
+        "Diff_RS_ZB_a_s_1_max",
+        "Diff_RS_ZB_a_s_1_min",
+        "Diff_RS_ZB_a_s_1_ave",
+        "Diff_RS_ZB_b_s_1_max",
+        "Diff_RS_ZB_b_s_1_ave"
+      ],
+      "selected_CV_MSE": 0.0015715208426432727,
+      "seconds": 3.287409379001474,
+      "native_SFS_seconds": 105.96440655301558,
+      "algebraic_verification": {
+        "kind": "algebraic original ten-fold default-polynomial CV",
+        "internal_folds": 10,
+        "best_path_checked_with_original_direct_scorer": true,
+        "direct_best_path_scores_close": true,
+        "direct_best_count_choice_matches": true,
+        "maximum_best_path_CV_MSE_difference": 1.646321967641029e-13,
+        "individual_candidate_direct_fallbacks": 0,
+        "full_search_direct_fallback": false,
+        "kernel_CV_and_search_rules_changed": false
+      },
+      "HDF_roundtrip_aggregation_metrics_and_resume_passed": true
+    },
+    {
+      "dataset": "D2",
+      "variant": "sp",
+      "level": 1,
+      "native_selection_and_score_match": true,
+      "compact_prediction_and_score_match": true,
+      "selected_features": [
+        "Z_A (nuc_charge)",
+        "period_A (unitless)",
+        "IP_A (eV_IP)",
+        "E_HOMO_A (eV)",
+        "r_d_B",
+        "period_B (unitless)",
+        "EA_B (eV_IP)",
+        "IP_B (eV_IP)",
+        "E_HOMO_B (eV)",
+        "E_LUMO_B (eV)",
+        "r_sigma",
+        "Diff_RS_ZB_a_s_1_max",
+        "Ratio_RS_ZB_a_s_1_ave",
+        "Diff_RS_ZB_a_p_1_min",
+        "Diff_RS_ZB_b_s_1_max",
+        "Diff_RS_ZB_b_s_1_min"
+      ],
+      "selected_CV_MSE": 0.0014106987857635742,
+      "seconds": 4.4865960640017875,
+      "native_SFS_seconds": 145.24879072298063,
+      "algebraic_verification": {
+        "kind": "algebraic original ten-fold default-polynomial CV",
+        "internal_folds": 10,
+        "best_path_checked_with_original_direct_scorer": true,
+        "direct_best_path_scores_close": true,
+        "direct_best_count_choice_matches": true,
+        "maximum_best_path_CV_MSE_difference": 1.400066867995875e-11,
+        "individual_candidate_direct_fallbacks": 0,
+        "full_search_direct_fallback": false,
+        "kernel_CV_and_search_rules_changed": false
+      }
+    },
+    {
+      "dataset": "D1",
+      "variant": "original_main",
+      "level": 1,
+      "member": 0,
+      "split": 0,
+      "original_features_parameters_and_calibration_reproduced": true,
+      "seconds": 1.2049569330119994
+    }
+  ]
+}

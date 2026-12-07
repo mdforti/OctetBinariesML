@@ -1,0 +1,152 @@
+{
+  "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+  "new_fits": 0,
+  "new_SFS": 0,
+  "reported_models_replaced": false,
+  "datasets": {
+    "D1": {
+      "performance": {
+        "notebook": "Notebooks/krr_sisso_compare.ipynb",
+        "notebook_sha256": "67a12bf5a655e43eab95f92820e7c9112a55ff851817d69c8425454cc9a475db",
+        "reference_sources": {
+          "unchanged_reference_sha256": "820c02fab7ee7ecbdea553d31560f9e8cb81d900f34958c7d38b5a3a4e871187"
+        },
+        "all150_splits": true,
+        "negative_R2_retained": true,
+        "statistic_SD": "population split SD",
+        "original_notebook_functions_reused": true
+      },
+      "PFI": {
+        "notebook": "KRR_ensamble_ML_model/feat_imp.ipynb",
+        "sha256": "9d29877631b71cbd6e69299e46936de82c0af463c2b029ba680afd13cdb6f27b",
+        "cells": [
+          7,
+          13
+        ],
+        "repeats_per_split": 20,
+        "outer_splits": 150,
+        "averaged_levels": 9,
+        "average_errorbar": "Sample SD over the 150 equal-nine-level split means, with zeros for unused/ineligible level features",
+        "selection_frequency": "Selected member lists / eligible member lists; atomic denominator 27000, recursion-order-dependent denominator otherwise"
+      },
+      "SISSO": {
+        "notebook": "sisso_ensemble/2D/Results/Results.ipynb",
+        "sha256": "a03f3f25f72a85e4ca35fd110b59bb795ecc75de723840db0defa1b0a79424ba",
+        "canonicalization": "Exact operator trees; sort operands for commutative add, multiply and absolute difference only"
+      }
+    },
+    "D2": {
+      "performance": {
+        "notebook": "Notebooks/krr_sisso_compare.ipynb",
+        "notebook_sha256": "67a12bf5a655e43eab95f92820e7c9112a55ff851817d69c8425454cc9a475db",
+        "reference_sources": {
+          "unchanged_reference_sha256": "0d551ec4979cb8750cacc5299b33b24c9a0783fbc02cc0513803993bfad1cee1"
+        },
+        "all150_splits": true,
+        "negative_R2_retained": true,
+        "statistic_SD": "population split SD",
+        "original_notebook_functions_reused": true
+      },
+      "PFI": {
+        "notebook": "KRR_ensamble_ML_model/feat_imp.ipynb",
+        "sha256": "9d29877631b71cbd6e69299e46936de82c0af463c2b029ba680afd13cdb6f27b",
+        "cells": [
+          7,
+          13
+        ],
+        "repeats_per_split": 20,
+        "outer_splits": 150,
+        "averaged_levels": 9,
+        "average_errorbar": "Sample SD over the 150 equal-nine-level split means, with zeros for unused/ineligible level features",
+        "selection_frequency": "Selected member lists / eligible member lists; atomic denominator 27000, recursion-order-dependent denominator otherwise"
+      },
+      "SISSO": {
+        "notebook": "sisso_ensemble/2D/Results/Results.ipynb",
+        "sha256": "a03f3f25f72a85e4ca35fd110b59bb795ecc75de723840db0defa1b0a79424ba",
+        "canonicalization": "Exact operator trees; sort operands for commutative add, multiply and absolute difference only"
+      }
+    }
+  },
+  "files": {
+    "D1/plots/Mean_MAE_D1_KRR_SISSO.pdf": "29c184be6e07ce21f55769fb6eb8903ddcf741494cf33fbf49a83dcd4e6946ea",
+    "D1/plots/Mean_MAE_D1_KRR_SISSO.png": "cb29647e8006c440c046ef7b510a8ed63a764f81c23525f893462e7705093ed3",
+    "D1/plots/SISSO_D1_2D_TERM_FREQUENCIES.pdf": "77b0e2e1369a0eaa4dc84b85b5cf483c987e518a805ceb60a8d46dbb51f4d3aa",
+    "D1/plots/Mean_MaxAE_D1_KRR_SISSO.png": "9c950df98dd872bd00d53cd4ccb048dfbb650579772585487480663254cfac2e",
+    "D1/plots/Mean_MaxAE_D1_KRR_SISSO.pdf": "9853206313b6ff1799cb6b0c6a2bd92ca568d36edc12e3a55bd7897c4859ab42",
+    "D1/plots/SISSO_D1_2D_TERM_FREQUENCIES.png": "864c8ec956e551d51d7d5812ec6ec42c17e536954abaf1e73dfde5150991ebe4",
+    "D1/plots/KRR_TEST_REPORTED_VS_CUAG.pdf": "7acfb6e62e11eee93d35265c768f03c215ae48dddb6ea8d6209fb3c8ca7bffa3",
+    "D1/plots/SISSO_2D_TEST_REPORTED_VS_CUAG.pdf": "799f0aa3f135c552c16a932207b32839a301ab5044c320c52525580e4a0ca880",
+    "D1/plots/KRR_TEST_REPORTED_VS_CUAG.png": "9e1ad23f9dc25c7d8789548c9b58d9da8d107fb6216a07577ca8aee153c015d8",
+    "D1/plots/SISSO_2D_TEST_REPORTED_VS_CUAG.png": "a63581ba0e19f5960fc1bc5c7b679020b8c0fd377c669c4621d40813b8e12158",
+    "D1/plots/SISSO_3D_TEST_REPORTED_VS_CUAG.pdf": "582806d27bcd8b573083b4dbe192b24219deb2c99f034ba699da5dfa0912688e",
+    "D1/plots/SISSO_D1_3D_TERM_FREQUENCIES.pdf": "adb6bacb888055b50c870919ec25d536600214ec303e86c633197d7dd35b8a79",
+    "D1/plots/SISSO_3D_TEST_REPORTED_VS_CUAG.png": "60beca17181d1183e0fb8c3f2b8bda5f0d6169d8a83e7caa4ea2968559b9a962",
+    "D1/plots/SISSO_D1_3D_TERM_FREQUENCIES.png": "b1f8f2483ac8044109a48ad8c56d7823fb32dacfe67977eaa7aac41a81a5ad71",
+    "D1/plots/Maximum_RMSE_D1_KRR_SISSO.pdf": "93eb6705af49975c03e1ad0adf5f1696cc3cd97405b013b4fbc1d031c2f74a78",
+    "D1/plots/SISSO_2D_TRAIN_REPORTED_VS_CUAG.pdf": "d79c4fc12d6a87737eefa5c6266d651de7a8a55bb5d55c54b26e63d972497f7b",
+    "D1/plots/SISSO_2D_TRAIN_REPORTED_VS_CUAG.png": "b4180c3d58c905988c7af04d69387e508bd9cc3713ab84ab8087e937d66c569d",
+    "D1/plots/Maximum_RMSE_D1_KRR_SISSO.png": "66c470d69a950bab98ae15c9cbb0673f19b61275922b2461395b26f0d369039d",
+    "D1/plots/PFI_D1_NINE_LEVEL_AVERAGE.png": "39ca8b90e06355c3eebf2715ca7f24f008ac8053933c1cdf881bc3151fcb9fd2",
+    "D1/plots/PFI_D1_NINE_LEVEL_AVERAGE.pdf": "35c34b9d3274f8875dd5680ee076d01b67ac6f8650072764945a5f0e4590c853",
+    "D1/plots/SISSO_3D_TRAIN_REPORTED_VS_CUAG.png": "e2ce6eeba95e14aa5969dcb1870272733b129ac1f1d24b8d9bfcf1c836e6fa70",
+    "D1/plots/SISSO_3D_TRAIN_REPORTED_VS_CUAG.pdf": "cf9b8ed48dad9d05c33ed02013d3a7768325c7bb2eebbf4fc552821ef83a203a",
+    "D1/plots/Mean_R2_D1_KRR_SISSO.pdf": "ff4e62f8d4a0360d67f06f8dc486eeea1e59f8a38a2fd632342f53d0ee2e813a",
+    "D1/plots/Maximum_MAE_D1_KRR_SISSO.png": "cfbdcbc7ae1ac39834871c290c78a9af38d2d6eb5d4af692ba5f041c9600c61d",
+    "D1/plots/Maximum_MAE_D1_KRR_SISSO.pdf": "267bf8b9f3d1fd566cfc4f0723ec7085dc9a413215280168253a03b34ee0b3a8",
+    "D1/plots/Mean_R2_D1_KRR_SISSO.png": "3a3cb10195b831f1f9b145560d01b5794ec689af43528ed8a5460efb3cca8147",
+    "D1/plots/PFI_D1_Rec4.pdf": "e649ec7498772ef6b897b900ae0ecb766ed13e564057a09eba85fae5568fecb0",
+    "D1/plots/Mean_RMSE_D1_KRR_SISSO.png": "5040942697138189f3ef17ba68c69925536005a7692c0efbf8afc12ed13765ae",
+    "D1/plots/PFI_D1_Rec4.png": "48e20b27f8b53941a60e4eed2214b736167a330f593f37098e66db46a71bebca",
+    "D1/plots/Mean_RMSE_D1_KRR_SISSO.pdf": "1e53ef3cf0df1251d3603836c861aa0f9e0e031df109c82f0ab5b05e0d4a43f0",
+    "D1/plots/KRR_TRAIN_REPORTED_VS_CUAG.pdf": "0c986acea8d8df0bfe8c741a492408dbf2366d94ac7c8b52f3205c15a7a36a3f",
+    "D1/plots/KRR_TRAIN_REPORTED_VS_CUAG.png": "e7b52f6a9ac452133047cbe42a736a927504219d1a18ce3465907c7fe65c5c9c",
+    "D2/plots/Maximum_MAE_D2_KRR_SISSO.pdf": "2ecc2996713bcaad9fe49b201ca5edc7910b043606e3ba436273f2798e9f6297",
+    "D2/plots/Maximum_MAE_D2_KRR_SISSO.png": "90c440e259b65276636d012ad93a9e67454bd7c1b233814a34ce43e5c769ae91",
+    "D2/plots/PFI_D2_NINE_LEVEL_AVERAGE.png": "423c5bbc8abe00a7a56296eb18c8c8824af1e1a3b8add33386114235f1eee4f3",
+    "D2/plots/Mean_MAE_D2_KRR_SISSO.pdf": "d1af5bcb90ed2327bc8b3a767179c69aa07e5823bacc778400a5cb1f654f850a",
+    "D2/plots/PFI_D2_NINE_LEVEL_AVERAGE.pdf": "df6d2a4cd845cd44d6306c4011659cbb5ee917e0e1c80b581313991354ad0e0b",
+    "D2/plots/Mean_MAE_D2_KRR_SISSO.png": "28e892cfd431caef11e882c857d5d9c995ae5ce40696bf82492eaeb5fc003828",
+    "D2/plots/Maximum_RMSE_D2_KRR_SISSO.png": "3e742cc31e00a322923824dd44890df3751084f92d23af131ed9d9abbbfd45c2",
+    "D2/plots/Maximum_RMSE_D2_KRR_SISSO.pdf": "9d543d2ae628da53815d9a5ea18d0bf1dc40d025dc4e065e2143808f613117c2",
+    "D2/plots/Mean_RMSE_D2_KRR_SISSO.png": "af9809814b2fd23f018e3664ef5b8d15a58692fc0d480457b470f78120db53d2",
+    "D2/plots/Mean_RMSE_D2_KRR_SISSO.pdf": "985bcb56bd4686e38ff60572a7a151883f8e57199ea900a0996e8b36dae42194",
+    "D2/plots/SISSO_3D_TRAIN_REPORTED_VS_CUAG.pdf": "cb3bb2527cf1f1597d2e60161195d67745d19748e728184c3bb1967f230b6a21",
+    "D2/plots/SISSO_3D_TRAIN_REPORTED_VS_CUAG.png": "1f8de871fa45199775ae9284a794d7fd72cd9ec4b6defe2459f7b65fa23285b3",
+    "D2/plots/KRR_TRAIN_REPORTED_VS_CUAG.pdf": "bac0936cf23692fa6c25bf6fccdcf889d7a66b74f90e22c6ba234743098bcb83",
+    "D2/plots/KRR_TEST_REPORTED_VS_CUAG.png": "6aaee5d9c23d21fbe5c2958f510a83a99fce4fb616a54df997c2074e2d2417b1",
+    "D2/plots/KRR_TEST_REPORTED_VS_CUAG.pdf": "c09e96f4d70ad04347bc210491bb53a97bc9643fafb87e12725b2d4d9d1e4759",
+    "D2/plots/KRR_TRAIN_REPORTED_VS_CUAG.png": "ddf861afcd08e74b0eda7ee48897aab3118eed129b7c6448ee5ef02505027a8d",
+    "D2/plots/SISSO_2D_TRAIN_REPORTED_VS_CUAG.png": "c7cf47493734ed5320c098b618f34c931591bf3112533f8fc62dd29614a5f337",
+    "D2/plots/SISSO_2D_TRAIN_REPORTED_VS_CUAG.pdf": "96dd9d41dc86e9a76f1b17255e8ffd881e22161cc70202f14424b2cfaf761e14",
+    "D2/plots/PFI_D2_Rec6.pdf": "7579c74055257f4084b8c77ae746537e0fa21f2d042248b536c65a3421980622",
+    "D2/plots/SISSO_D2_3D_TERM_FREQUENCIES.png": "7e6d4582c0c8b7af611a70d8bf9469721f471d11e0351f1e55ba616827879402",
+    "D2/plots/SISSO_D2_3D_TERM_FREQUENCIES.pdf": "f8813324a489371e06d64129a620d7d3b0981808699da96bbd559abf38c5e6a0",
+    "D2/plots/PFI_D2_Rec6.png": "66742fe914eb2ff03e2e9a7840ff1d9a2c451e7ef31429d6c7ffde8c7ea74142",
+    "D2/plots/SISSO_3D_TEST_REPORTED_VS_CUAG.png": "4ff6d723b01785dd69c4c62878530c0ceb22b45ce6dacd3905206578aa26f208",
+    "D2/plots/SISSO_3D_TEST_REPORTED_VS_CUAG.pdf": "e43f77b09d56d0efa8e7f4cdfd4704870ac0af8b6350052c41981ded58dce475",
+    "D2/plots/Mean_R2_D2_KRR_SISSO.png": "ca0256551548c131be4b22dc8d6e4cb1b2b6224fd42a56f6a742d4274b3b12bb",
+    "D2/plots/SISSO_2D_TEST_REPORTED_VS_CUAG.png": "e93eb1afb21d55bd5525094c919f66adc2768ac8780e466e95f171d2674906e4",
+    "D2/plots/Mean_R2_D2_KRR_SISSO.pdf": "84fbf1b81fdfe2edacba3834a3521ef0488134e1745bcbf7910d8dddefdef036",
+    "D2/plots/SISSO_2D_TEST_REPORTED_VS_CUAG.pdf": "d183e9ff4618cb309c61b542c3fb09a0bbeadb24563dfe8ddc5bf7564e3b7a24",
+    "D2/plots/Mean_MaxAE_D2_KRR_SISSO.png": "de3c1d5dcae520ef454dd5339579c9e2a814932435169cbdb162bc98469821b2",
+    "D2/plots/SISSO_D2_2D_TERM_FREQUENCIES.png": "f7b1b8c921206110ff07eaeeefbf4dbfda611a1227a7ae73cd92f20fe85b3d77",
+    "D2/plots/Mean_MaxAE_D2_KRR_SISSO.pdf": "6b4354860497820f3a56d28c6be8fd17cb28b3b3006b83742267b8189aba4990",
+    "D2/plots/SISSO_D2_2D_TERM_FREQUENCIES.pdf": "6948c8e7d5c483e0f0d5521eb935466fec85c3a5e7c7d6d636e8ed904a9844be",
+    "analysis/plots/SISSO_2D_PRIMARY_FREQUENCIES.pdf": "965010e12bba870d75f2fbf2b31e7e1765293207fb4d8bcbf599e00e124fffa5",
+    "analysis/plots/SISSO_3D_PRIMARY_FREQUENCIES.png": "6c727ade191422f5c3e6f76d5fe5f7d71ed6b13227254e5373a06bc335b8892b",
+    "analysis/plots/SISSO_2D_PRIMARY_FREQUENCIES.png": "f186b5822ee2e8b580c002aa0efd8b5803fc4d1b4120a8f643ae26224de693f5",
+    "analysis/plots/SISSO_3D_PRIMARY_FREQUENCIES.pdf": "fb13a7c945ae85fca92a60988aeee32cf68615815df3c990dca17aa4c3cea619",
+    "analysis/plots/SISSO_3D_ALL_SPLIT_DISTRIBUTIONS.pdf": "571bcf1232bc79eed91ef909a6ccdc2f2ba048c5485ff1efd3f5d05a34cefb54",
+    "analysis/plots/SISSO_3D_ALL_SPLIT_DISTRIBUTIONS.png": "9ee7b55e005c1548b4f238f793e51f007878a5520a1741e78c49e75e6e908f5e",
+    "analysis/plots/SISSO_2D_ALL_SPLIT_DISTRIBUTIONS.png": "d598834b6bb5b585d55bd42d893c814545555829e317490a9ec1e49944b4d5b5",
+    "analysis/plots/SISSO_2D_ALL_SPLIT_DISTRIBUTIONS.pdf": "cf9c9b21f46233c04a8f2c572e0c221df540405a1ca8950180ba627b0ec26feb"
+  },
+  "source_sha256": {
+    "leakage_free_ensemble_models/rerun_cuag_d_corrected/code/render_cuag_results.py": "3a47907880677686fae47b034b81f177ff38a39086b41aaf5d374be2ff77ea9b",
+    "leakage_free_ensemble_models/rerun_rpi_corrected/code/render_rpi_results.py": "649541159c7bd098ce864d4dd10299f92acc2c4ed239a2e77437f6d31843bdfe",
+    "leakage_free_ensemble_models/rerun_sisso_ev/analysis_code/render_results.py": "f831899c6756dc533533a83a0cd56da92c63dec0083249f0a1f41a7c7c8457ed",
+    "Notebooks/krr_sisso_compare.ipynb": "67a12bf5a655e43eab95f92820e7c9112a55ff851817d69c8425454cc9a475db",
+    "KRR_ensamble_ML_model/feat_imp.ipynb": "9d29877631b71cbd6e69299e46936de82c0af463c2b029ba680afd13cdb6f27b",
+    "sp_orbital_study/sisso_feat_imp.py": "5d88043da4b47ce99f7768d5e871cd533737e7c63f31737d8c23d30e48e75ce7"
+  }
+}

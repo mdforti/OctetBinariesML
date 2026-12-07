@@ -1,0 +1,152 @@
+[
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_best_model_test/predict_ensemble.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_best_model_test/predict_ensemble.py",
+    "sha256": "4ce42544a78746a00f140b3f9f92917ee8099f008aa171397cbbca600d32d3fc",
+    "bytes": 3650
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_best_model_test/run_test.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_best_model_test/run_test.py",
+    "sha256": "a02d7743c1556f9273cc61c298ea6e25e029938ea70a189fa08bfa456d47a85c",
+    "bytes": 15350
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_ensemble_weighting_test/algebraic_sfs.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_ensemble_weighting_test/algebraic_sfs.py",
+    "sha256": "68377d626f7b2c3fea6d71ae21c18a444d75aa7aeb39f31f46500a064048eddb",
+    "bytes": 4898
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_ensemble_weighting_test/compact_artifacts.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_ensemble_weighting_test/compact_artifacts.py",
+    "sha256": "d9d8062754451f4b9e803f232b89c5562fc50a978abb3055ca11892bdbb88d56",
+    "bytes": 2009
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_ensemble_weighting_test/fast_sfs.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_ensemble_weighting_test/fast_sfs.py",
+    "sha256": "54838c8ec1d967744bb0606d1c944872e32c03dcfef888be33ea41242dc967d9",
+    "bytes": 5333
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_ensemble_weighting_test/moment_weights.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_ensemble_weighting_test/moment_weights.py",
+    "sha256": "61d74fe2f5bdd47fbf34c029fa4cb3054e74fa016ad116bd93574d3be6bee78c",
+    "bytes": 2546
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_ensemble_weighting_test/predict_level_trial.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_ensemble_weighting_test/predict_level_trial.py",
+    "sha256": "01cc7904c7a85e98726e11008cab22ac619c3ec0a981728d795787cd38d6333e",
+    "bytes": 1981
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_ensemble_weighting_test/reviewer_protocol.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_ensemble_weighting_test/reviewer_protocol.py",
+    "sha256": "17612bf0ffd3180bbde1f06b66334b7ca8d706e07678ee5ebbdd8891de5383b5",
+    "bytes": 6193
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_ensemble_weighting_test/stacking.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_ensemble_weighting_test/stacking.py",
+    "sha256": "1b7cac3a82cf5cbb55e300ed50bff3c1039ccd45aecb44e143c3ea2671e159d0",
+    "bytes": 11065
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_ensemble_weighting_test/strict_original_pipeline.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_ensemble_weighting_test/strict_original_pipeline.py",
+    "sha256": "c5ec634f000fa624014677a3503acfb11dfa583ec6fc9b4e90af43d1b9d4b444",
+    "bytes": 8210
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_ensemble_weighting_test/validation_only.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_ensemble_weighting_test/validation_only.py",
+    "sha256": "c0d11a872c188583eb627b3b75a9d11c0bf61bd14ab836bad76f8ddb26f37e53",
+    "bytes": 11271
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_ensemble_weighting_test/validation_weight_shrinkage.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_ensemble_weighting_test/validation_weight_shrinkage.py",
+    "sha256": "9a307e0e5ead056dc2cbb183db18633aaa7626ff18d599e116901a6d8dffc159",
+    "bytes": 7972
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_member_sfs65_test/run_campaign.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_member_sfs65_test/run_campaign.py",
+    "sha256": "f930bca2254dcd2a682600d651e034782e67e1e59420f5ca309f48626f6e47d6",
+    "bytes": 39693
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_nine_query_weights_test/run_nine_query_weights150.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_nine_query_weights_test/run_nine_query_weights150.py",
+    "sha256": "888a8845f884b984518ff2cf60eff00111ab92f8470ad08a95aa6863aa54325b",
+    "bytes": 18500
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_rec4_scaled_sfs65_test/run_scaled_sfs65_150.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_rec4_scaled_sfs65_test/run_scaled_sfs65_150.py",
+    "sha256": "8867fec45e4112421804c98ca19b33fb4b587522d9b1ca1cb1509be054222a00",
+    "bytes": 38406
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_rec4_scaled_sfs65_test/scaled_member_sfs.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_rec4_scaled_sfs65_test/scaled_member_sfs.py",
+    "sha256": "0adbd41e37ec28e269b2c55fca1b30a7495bee6c0b830b93ebb8589dfd0f3be3",
+    "bytes": 9003
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_rec4_sfs65_parameter_test/run_sfs65_parameter_test.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_rec4_sfs65_parameter_test/run_sfs65_parameter_test.py",
+    "sha256": "c48302197952ac750fd60927659d97e54c9c112f63246fa14e365f9f9dbfdd49",
+    "bytes": 32158
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_rec4_standardization_test/run_standardization150.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_rec4_standardization_test/run_standardization150.py",
+    "sha256": "45375dbd3f2d434f4180dcf360449f096535592b8475407f1862ee0bff61934b",
+    "bytes": 32480
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_shared_sfs_test/plot_results.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_shared_sfs_test/plot_results.py",
+    "sha256": "2fdd76e730dcb2faf37a8cd439ade4bdebfc47d50a5fc43456ac5fb72715e7da",
+    "bytes": 3278
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_shared_sfs_test/run_shared_sfs.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_shared_sfs_test/run_shared_sfs.py",
+    "sha256": "f490a3a30ab870b4917f3a9f7cc0031b404ca3d4d91ce9ba4acca79ec9711bcd",
+    "bytes": 17517
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_shared_sfs_test/shared_sfs.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_shared_sfs_test/shared_sfs.py",
+    "sha256": "1b81196e9f85ea8f5fb46d6d61b146c980127df5ef57adb04a47ec45cd30c653",
+    "bytes": 8833
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_weight_and_scorer_diagnosis_20261104/run_inverse_validation_control.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_weight_and_scorer_diagnosis_20261104/run_inverse_validation_control.py",
+    "sha256": "f99b92b67cc523ac835c605cce61abeb706ce56b6042edb3749bc516ca52e7af",
+    "bytes": 8482
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D1_weight_and_scorer_diagnosis_20261104/run_query_variance_control150.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D1_weight_and_scorer_diagnosis_20261104/run_query_variance_control150.py",
+    "sha256": "011ef8de46d0f0af705b127fb4054ea713050e23ba932b55dc03b276afe03bf3",
+    "bytes": 15255
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/D2_member_sfs63_test/run_d2_campaign.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/D2_member_sfs63_test/run_d2_campaign.py",
+    "sha256": "b5f92e775ff92f336559453e1175d99363845fb7cf3561e9bde7d08dfcfe283a",
+    "bytes": 48507
+  },
+  {
+    "original_path": "/home/users/kumarrn7/2025_octetbinaryiesml/Notebooks/nested_cv/nested_krr.py",
+    "saved_path": "/home/users/kumarrn7/2025_octetbinaryiesml/KRR_final_validation_weighting/reproduction_sources/Notebooks/nested_cv/nested_krr.py",
+    "sha256": "92c58487301f0d06a90a7cbd3bb0930669e3411d66a56135ebe688b1af91db69",
+    "bytes": 17004
+  }
+]

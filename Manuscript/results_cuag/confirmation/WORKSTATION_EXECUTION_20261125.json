@@ -1,0 +1,22 @@
+{
+  "original_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee",
+  "actual_output": "/home/storage/kumarrn7/octet_binaries_ml/cuag_confirmation_seed20261106",
+  "original_recorded_output": "/lustre/kumarrn7/octet_cuag_confirmation_20261124",
+  "source_hashes": {
+    "confirmation_cuag.py": "2313002783d032c060aefccdb1be901e8d518e5c4b3e1d0d358db0c558c4a0af",
+    "collect_cuag_confirmation.py": "1a2beb9846cde7e8df2314afe0ec697514760e0d5a948242182033245c537113",
+    "reweight_cuag_members.py": "14ff19d3c085dbc3c6f5ff7134b1a08c58c42f49230a9bbcd32e66e31632a5c8",
+    "PROTOCOL.json": "bf38256706403625dfe64d025ae1be1129a3c308ab4d8417562cac24ed7cf74a",
+    "TASKS_D1.json": "862ead07aa5aacf78a31c980e9bb2f624c821402aaac2f864101f8fd6fc610b0",
+    "TASKS_D2.json": "4aceb34e4f5991157f3ae26920a78cb361a5562f5d9bd8e54aaaee4bdacbfdff",
+    "GATE_EXPECTED_CORRECTED.json": "bf44dafab1b501e433b612eee9fb3372969d2aca6172a4a9a11ee4065133fe58",
+    "run_local_cuag_confirmation.py": "340aec2a7fdc4c56188285a1bccebd83008e65388a73d387b768257df2ca4d32"
+  },
+  "scientific_protocol_changed": false,
+  "hosts_enabled": [
+    "ancona"
+  ],
+  "workers": 20,
+  "Dallas_used": false,
+  "unchanged_frozen_fitting_worker": true
+}

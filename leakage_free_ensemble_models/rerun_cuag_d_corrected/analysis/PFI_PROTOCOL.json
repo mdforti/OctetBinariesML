@@ -1,0 +1,12 @@
+{
+  "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+  "repeats": 20,
+  "permutation_seed": "20261105 + outer split",
+  "method": "Same original saved-results PFI engine, corrected data and compact archive reader",
+  "old_engine_sha256": "f21f850d664a06adb44fe25a4bf634e6733ca3d2e2c67c7f8a91bd8efbcc71e2",
+  "error_floor_eV_squared": 1e-06,
+  "weights_recomputed_for_each_perturbed_query": true,
+  "calibration_scales_unchanged": true,
+  "new_fits": 0,
+  "new_SFS_searches": 0
+}

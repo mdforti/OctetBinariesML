@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "per_split_rows": 10800,
+  "summary_groups": 72,
+  "compared_groups": 72,
+  "pairs_per_dataset": 18,
+  "better_full_pool_test_pairs": {
+    "D1": {
+      "MAE": 2,
+      "RMSE": 3,
+      "R2": 5,
+      "mean_MaxAE": 3,
+      "negative_R2": 1,
+      "worst_AE": 6
+    },
+    "D2": {
+      "MAE": 6,
+      "RMSE": 4,
+      "R2": 7,
+      "mean_MaxAE": 2,
+      "negative_R2": 7,
+      "worst_AE": 6
+    }
+  },
+  "native_searches_performed": 0,
+  "HDF5_packages_opened": 0,
+  "UTC": "2026-11-30T08:04:31.230764+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "UTC": "2026-11-24T23:24:13.053439+00:00",
+  "reason": "User requested available Ancona CPUs; Dallas explicitly excluded",
+  "protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee",
+  "cancelled_job_ids": [
+    "7418780",
+    "7418781",
+    "7418782",
+    "7418783",
+    "7418784",
+    "7418785",
+    "7418786",
+    "7418787",
+    "7418788",
+    "7418789",
+    "7418936"
+  ],
+  "pre_cancel_states": "7418788|PENDING|(Priority)\n7418789|PENDING|(Priority)\n7418787|PENDING|(Priority)\n7418786|PENDING|(Priority)\n7418784|PENDING|(Priority)\n7418785|PENDING|(Priority)\n7418783|PENDING|(Priority)\n7418781|PENDING|(Priority)\n7418782|PENDING|(Priority)\n7418780|PENDING|(Priority)\n7418936|PENDING|(Dependency)\n",
+  "queue_empty_verified": true,
+  "completed_checkpoint_packages_before_move": 0,
+  "scientific_results_deleted": false,
+  "accounting": "7418780|PENDING|0:0|00:00:00\n7418781|PENDING|0:0|00:00:00\n7418782|PENDING|0:0|00:00:00\n7418783|PENDING|0:0|00:00:00\n7418784|PENDING|0:0|00:00:00\n7418785|PENDING|0:0|00:00:00\n7418786|PENDING|0:0|00:00:00\n7418787|PENDING|0:0|00:00:00\n7418788|PENDING|0:0|00:00:00\n7418789|PENDING|0:0|00:00:00\n7418936|PENDING|0:0|00:00:00\n",
+  "new_output": "/home/storage/kumarrn7/octet_binaries_ml/cuag_confirmation_seed20261106",
+  "old_jobs_must_not_be_recreated": true
+}

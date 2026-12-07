@@ -1,0 +1,12 @@
+{
+  "native_protocol_sha256": "011a3449410088d8da478bf7ef70f1dc5f93e20d0dc67fd19acdf58974a429c8",
+  "source_sha256": {
+    "leakage_free_ensemble_models/rerun_sisso_ev/analysis_code/collect.py": "71bcbefa0e03517c35f915db8988fe6fcd57804dda4387fbe4c807ad2acd94ca",
+    "leakage_free_ensemble_models/rerun_sisso_ev/analysis_code/rpi_models.py": "b1c033ebdc2d0f75d8cd310881acec7a7d6412a1439a5feab98f7ce0b8b9630f",
+    "leakage_free_ensemble_models/rerun_sisso_ev/analysis_code/analyze_rpi.py": "fc16a5fd03607560737bee3b936c6ef408e93884f142ea343a2c2ea8b9f8ad41",
+    "leakage_free_ensemble_models/rerun_sisso_ev/analysis_code/collect.sbatch": "e052189b787dd59901e72f28e473d314b04f8506ed36c4e30d0e089fadd2b034"
+  },
+  "fitting_forbidden": true,
+  "helper_provenance": "Reviewed corrected-r_pi archive helpers from the canonical home campaign; separate copies preserve older Elysium files",
+  "baseline_comparison": "Read frozen original corrected-r_pi HDF5 metrics directly, with base protocol identity checked"
+}

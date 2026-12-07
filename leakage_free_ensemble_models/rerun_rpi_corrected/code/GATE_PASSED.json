@@ -1,0 +1,363 @@
+{
+  "passed": true,
+  "scientific_protocol_sha256": "88a32dc646ef0a1dfcf229a6c948b5198974039cf9bcb4b6909b38cc3dfd939a",
+  "UTC": "2026-11-12T23:15:12.805706+00:00",
+  "job_id": "7219169",
+  "hostname": "tcpu017",
+  "original_reproductions": [
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 6,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 9.716782933821833e-12,
+      "elapsed_seconds": 6.127800607995596
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 8,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 1.495703561005257e-11,
+      "elapsed_seconds": 6.167390661983518
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 7,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 6.914380179523505e-11,
+      "elapsed_seconds": 6.236243750987342
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 0,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 2.00727767740716e-11,
+      "elapsed_seconds": 6.56740705500124
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 10,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 6.772071792227052e-11,
+      "elapsed_seconds": 6.741520084993681
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 1,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 4.883482507267445e-12,
+      "elapsed_seconds": 6.895417834020918
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 11,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 8.317546651426255e-11,
+      "elapsed_seconds": 7.45287713300786
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 2,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 2.137512389310814e-12,
+      "elapsed_seconds": 8.244724968011724
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 5,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 4.057643110400022e-12,
+      "elapsed_seconds": 8.426960998011054
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 4,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 4.189149027666872e-12,
+      "elapsed_seconds": 8.527658324019285
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 14,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 1.5617507287402077e-11,
+      "elapsed_seconds": 8.676004873006605
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 15,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 2.3619994848900205e-13,
+      "elapsed_seconds": 9.651910801010672
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 9,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 9.961298452765277e-11,
+      "elapsed_seconds": 10.221777432016097
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 3,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 3.839151219153791e-12,
+      "elapsed_seconds": 10.79747861600481
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 13,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 3.2232549962429857e-12,
+      "elapsed_seconds": 12.020984239003155
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 12,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 8.337774914934926e-14,
+      "elapsed_seconds": 12.338352408987703
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 19,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 1.4159784456069247e-12,
+      "elapsed_seconds": 6.099046885006828
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 16,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 2.202058257960715e-10,
+      "elapsed_seconds": 7.270754004013725
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 17,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 3.2262859051002124e-11,
+      "elapsed_seconds": 8.12065684000845
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "member": 18,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 7.257683343198096e-11,
+      "elapsed_seconds": 9.389529036998283
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 2,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 1.8474111129762605e-13,
+      "elapsed_seconds": 14.047191914985888
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 8,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 9.663381206337363e-13,
+      "elapsed_seconds": 13.179652913007885
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 12,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 2.5011104298755527e-12,
+      "elapsed_seconds": 10.98711792199174
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 9,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 4.973799150320701e-13,
+      "elapsed_seconds": 13.870980526000494
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 7,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 1.7621459846850485e-12,
+      "elapsed_seconds": 15.268590697989566
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 10,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 1.2505552149377763e-12,
+      "elapsed_seconds": 14.350486570008798
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 3,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 1.8829382497642655e-13,
+      "elapsed_seconds": 19.233801552996738
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 1,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 7.389644451905042e-13,
+      "elapsed_seconds": 21.115060839016223
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 5,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 9.663381206337363e-13,
+      "elapsed_seconds": 20.50262828398263
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 6,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 3.907985046680551e-14,
+      "elapsed_seconds": 20.249230397021165
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 15,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 3.126388037344441e-13,
+      "elapsed_seconds": 13.529459543991834
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 4,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 2.8421709430404007e-12,
+      "elapsed_seconds": 21.573695689003216
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 14,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 1.4779288903810084e-12,
+      "elapsed_seconds": 16.664969603007194
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 0,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 8.185452315956354e-12,
+      "elapsed_seconds": 24.452819427009672
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 11,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 2.5579538487363607e-12,
+      "elapsed_seconds": 22.56250927297515
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 18,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 3.979039320256561e-13,
+      "elapsed_seconds": 12.027100926992716
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 13,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 2.8421709430404007e-13,
+      "elapsed_seconds": 22.659457483998267
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 17,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 7.503331289626658e-12,
+      "elapsed_seconds": 12.820610745984595
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 19,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 2.0605739337042905e-13,
+      "elapsed_seconds": 11.850019884004723
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "member": 16,
+      "original_features_parameters_predictions_scores_scale_reproduced": true,
+      "maximum_prediction_difference": 2.8421709430404007e-13,
+      "elapsed_seconds": 16.004504434997216
+    }
+  ],
+  "corrected_and_native_checks": [
+    {
+      "dataset": "D1",
+      "variant": "main",
+      "level": 4,
+      "corrected_fit_and_model_roundtrip": true,
+      "seconds": 8.509429464989807,
+      "native_SISSO_2D_3D_prediction_and_current_weighting_passed": true
+    },
+    {
+      "dataset": "D2",
+      "variant": "main",
+      "level": 6,
+      "corrected_fit_and_model_roundtrip": true,
+      "seconds": 20.82164892400033,
+      "native_SISSO_2D_3D_prediction_and_current_weighting_passed": true
+    },
+    {
+      "dataset": "D1",
+      "variant": "sp",
+      "level": 1,
+      "corrected_fit_and_model_roundtrip": true,
+      "seconds": 3.047463497990975
+    },
+    {
+      "dataset": "D2",
+      "variant": "avg",
+      "level": 1,
+      "corrected_fit_and_model_roundtrip": true,
+      "seconds": 1.5161570429918356
+    }
+  ],
+  "outer_test_targets_excluded_from_fitting_and_calibration": true,
+  "fixed70_30_used": false
+}

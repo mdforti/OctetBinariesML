@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "outer_splits": 150,
+  "members_each": 20,
+  "candidate_count": 33,
+  "common_grid": true
+}

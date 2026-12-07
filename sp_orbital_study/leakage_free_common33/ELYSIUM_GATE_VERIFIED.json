@@ -1,0 +1,24 @@
+{
+  "job_id": "7160810",
+  "exit_code": "0:0",
+  "scientific_protocol_sha256": "846d22430ce96804c7efcb1b2a71a96143e6ec455e05e6331fcf32b6b09e98bf",
+  "checks": [
+    {
+      "dataset": "D1",
+      "members": 20,
+      "actual_cluster_to_HDF_roundtrip": true,
+      "duplicate_import_adds_zero": true,
+      "complete_member_incomplete_ensemble_recovery": true,
+      "ensemble_predictions_and_weights_exact": true
+    },
+    {
+      "dataset": "D2",
+      "members": 20,
+      "actual_cluster_to_HDF_roundtrip": true,
+      "duplicate_import_adds_zero": true,
+      "complete_member_incomplete_ensemble_recovery": true,
+      "ensemble_predictions_and_weights_exact": true
+    }
+  ],
+  "UTC": "2026-11-10T20:39:31.257948+00:00"
+}

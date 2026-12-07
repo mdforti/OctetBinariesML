@@ -1,0 +1,18 @@
+{
+  "state": "prepared_awaiting_cluster_authentication",
+  "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+  "all_150_original_partitions": true,
+  "SFS_tuning_weighting_unchanged": true,
+  "worker_native_and_array_reader_sources_unchanged": true,
+  "only_data_function_changed": true,
+  "SISSO_energy_class": "eV",
+  "fixed70_30_used": false,
+  "KRR_members": 54000,
+  "native_SISSO_searches": 54000,
+  "dimensional_models": 108000,
+  "jobs_limit": 10,
+  "CPUs_limit": 960,
+  "actual_allocation_gate_required": true,
+  "public_adoption": false,
+  "new_jobs_submitted": false
+}

@@ -1,0 +1,11 @@
+{
+  "model_storage": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models",
+  "models": 36,
+  "home_links": {
+    "D1": "/home/users/kumarrn7/2025_octetbinaryiesml/leakage_free_ensemble_models/rerun_cuag_d_corrected/D1/models",
+    "D2": "/home/users/kumarrn7/2025_octetbinaryiesml/leakage_free_ensemble_models/rerun_cuag_d_corrected/D2/models"
+  },
+  "remote_output": "/lustre/kumarrn7/octet_cuag_d_corrected_20261117",
+  "single_local_model_copy": true,
+  "public_deposit_changed": false
+}

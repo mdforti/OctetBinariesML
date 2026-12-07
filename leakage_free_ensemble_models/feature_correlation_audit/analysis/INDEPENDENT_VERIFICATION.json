@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "all54000_selected_lists_and_boundaries_checked": true,
+  "independent_pandas_Pearson_Spearman_and_scipy_SVD_members": 54,
+  "all_pair_coselection_counts_checked": true,
+  "group_permutation_means_checked": 51616,
+  "all_exact_group_summaries_checked": true,
+  "source_archive_hashes_rechecked": 18,
+  "raw_targets_read_by_this_verifier": 0,
+  "model_fits": 0,
+  "data_identity_checks": 66,
+  "remaining_cross_group_constraints_explicit": true,
+  "completed_audit_workers_still_running": 0,
+  "verification_source_sha256": "2f02d037f360f7d5eb6c819b629e0379ccd667c5830535878a2c022e5ba24bd5"
+}

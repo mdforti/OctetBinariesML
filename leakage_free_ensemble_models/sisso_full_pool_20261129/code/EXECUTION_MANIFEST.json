@@ -1,0 +1,32 @@
+{
+  "scientific_protocol_sha256": "05d4edb5e11de59a53e79434c3c1974643247d78e7f1058ce33d0244dee6506f",
+  "feature_units_sha256": "393b2c307a117e4c040a0c10b690500aa5801d95b33c7e47da5d03e55361006f",
+  "code_sha256": {
+    "collect_full_pool.py": "398889f3b13bcdc9185e3473a527cd9273034099aa3442c43e3c75e1c9a1e6a0",
+    "continue_pc2.py": "fd8f67dfa9a96ff0f401ce6a49ebe59a03b5a7f2421fb1020d4f44f6245fda45",
+    "cpu_run_checkpointed.sh": "d7a7a391ac6d4c2f9d7f45b14e36ffd1ecfd8612b07a0480ae8e9531970674ed",
+    "feature_domains.py": "7587a4277b856cf90ae1979d07f1d47d2d1391c86334034eddfa2619a4a8546c",
+    "freeze_execution.py": "c24fd11a125312cb362178ca10ea9e9b5cae77e2b85ca1046001df3a8da2a3a5",
+    "full_pool_worker.py": "39914ac912727221ee32fc4e7a766c69b5eed408669bfa3ff499d50acc1311ba",
+    "native_settings.py": "17b4663ca00e3a5e6c67064897d9b6587a999c0a107169ce9c713b968fd3b3d1",
+    "native_sisso.py": "090e64942518fe836609c9b0a593a891c8bcb91be9e8c60c226b0a31da1e2121",
+    "pc2_pilot.py": "43a4e525ed37c67bb6c4798150383c3e2c1e5dcc1de6df5690294e3d9e30d877",
+    "precision_core.py": "2a27aff2648a92f43b7891820901f2e84be03bd31e2bda07514bf92ecee2ece7",
+    "predict_full_pool.py": "cc9a01f9b381d73953370cf4c3043d91dd643eae4b288d2ba10ff94d81571c76",
+    "query_precision.py": "fbe98e6abc0241584bb0ae966cb6b0c7edf7e361bb6a47b094ccc0ecff5636f3",
+    "seed_pilot.py": "4814b4b388a644af6bdc06f24e6e563e12775b36ccc53f3465990d7577a5f1d6",
+    "verify_campaign.py": "0e428a016fce17cbbdf0050283f6c9784ef083a1d84f1b8aea51b233c9391735",
+    "verify_pc2_continuation.py": "04aace427324302079290cfc431915ea49d1d20248da5e3a2b06e696460ab1c0"
+  },
+  "pilot_input_sha256": {
+    "control_D1_L04_s000_m00.json": "62183eeb28e7a954e7a6acc901a2d30f643f21b42cdcf54a57f239b21db414bf",
+    "control_D2_L06_s000_m00.json": "655ba9b8963b897d23ad853ec1c8a84abe8ec380e0c051e0f00daea706e2a659",
+    "full_D1_L00_s000_m00.json": "2739610ae7d9372d7656a4ea2e5c525ba2f6a295537c48c14c40955df2fe84ad",
+    "full_D1_L04_s000_m00.json": "d90e2da8c95aa127f5d0bdd338cd1953a9d3d359a47c06cbe7cea1b6ebdf4b58",
+    "full_D1_L08_s000_m00.json": "c80046627a2a27b36a5ad311ecf05cd9d6c81b1993b25ca0ae10cbdb832dc297",
+    "full_D2_L00_s000_m00.json": "92babc4937efcb83f5aa1552eab8dcfbd0a0f190ad27eb4c5fc9716e9693781b",
+    "full_D2_L04_s000_m00.json": "659a66f44efe4f4012b1b9afc9d4a839f05b0ceb03bcf29b68533021627dfac7",
+    "full_D2_L08_s000_m00.json": "ec37dd71c27998cfbd525d67fd3234203ed8b764a8c7d8ff99850afbc376a275"
+  },
+  "only_scientific_change": "Full eligible primary pool instead of KRR-SFS-selected pool"
+}

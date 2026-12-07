@@ -1,0 +1,18 @@
+{
+  "learning_manifest_sha256": "34110828ccb6cc4b9cc54afd2073e00d684100ea0fa9b289f0c767913de78b76",
+  "code_sha256": {
+    "collect.py": "88031883f49f90ee20eb7c84f9df7a7a0096d95cd984ed1f15bd098039c7ec65",
+    "common.py": "69747b2a22bc74a226a25f4790f2d5cb2c42107781a6269b5058e839adad7b6d",
+    "continue_pc2.py": "8cecaff3cc9441e06621d17f26a88b64bdb219845dbba5f28438bb513a884a52",
+    "core.py": "3c0f0ef17f59202d6d41d636bfbe0d6385feae43c0fc0e6d61feea2c2802be66",
+    "cpu_run_checkpointed.sh": "8991f650dc667193fbf434b007afac2ce416316808b31e5c283e0cac421c8891",
+    "fit_member.py": "8c3b133b989d91e034b012cfa492e9be845e699e0584eff36b5b7ec4a1e27435",
+    "gate.py": "c9751f6c6b4f4cb9bcc9deaf4dd910fd644da0f9e9ce7e2e15a40183158980b2",
+    "infrastructure.py": "6587972b4cebd4978ec8b727605bad0ea915fc91258346b269ebb04c670f714c",
+    "predict.py": "75c0659cf4a2027da03a5b14523ff6e33ae6e5af7b0a153f8e261ff566acb3fa",
+    "scaled_sfs.py": "a432c551011f08dd26b5477e0db6fd7f4ec12c96f748293bf5a4402c6b84539c",
+    "verify_setup.py": "f9e519e15eafac5b6a66c8bf1f7013c08ac83019a2c35798ea6d6740cb29e1db",
+    "worker.py": "88fad54da7db43b40b40f1060c7ba836869c27dfc9bba9be42d170671561407a"
+  },
+  "scientific_protocol_sha256": "bc0700840a0980f4d87f1587361c3443cf619b7d0a945182d8cf0829d96a5f3a"
+}

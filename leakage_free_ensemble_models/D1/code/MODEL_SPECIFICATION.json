@@ -1,0 +1,325 @@
+{
+  "version": 2,
+  "method": "validation_calibrated_query_precision",
+  "status": "adopted_common33_final_D1_D2",
+  "core_sha256": "3c0f0ef17f59202d6d41d636bfbe0d6385feae43c0fc0e6d61feea2c2802be66",
+  "rule": {
+    "kernel_score": "alpha+max(kxx-kxF @ inverse(KFF+alpha*I) @ kFx,0)",
+    "calibration": "mean_member_validation((residual^2+error_floor_eV_squared)/kernel_score)",
+    "query_weights": "normalize(1/(calibration_scale*kernel_score(query)))",
+    "error_floor_eV_squared": 1e-06,
+    "exponent": 1.0,
+    "weights_nonnegative": true,
+    "weights_sum_to_one": true,
+    "fixed70_30_used": false,
+    "ensemble_posterior_claim": false,
+    "optimal_weights_for_correlated_members_claim": false
+  },
+  "unchanged": {
+    "feature_levels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "SFS_once_before_parameter_tuning": true,
+    "ten_parameter_tuning_splits": true,
+    "outer_splits_each": 150,
+    "members": 20,
+    "feature_lists_fixed_after_member_SFS": true,
+    "training_SFS_features_and_compound_partitions": true
+  },
+  "datasets": {
+    "D1": {
+      "compounds": 82,
+      "outer_train": 73,
+      "outer_test": 9,
+      "member_fit": 65,
+      "member_calibration": 8,
+      "tuning_fit": 52,
+      "tuning_validation": 13
+    },
+    "D2": {
+      "compounds": 78,
+      "outer_train": 70,
+      "outer_test": 8,
+      "member_fit": 63,
+      "member_calibration": 7,
+      "tuning_fit": 50,
+      "tuning_validation": 13,
+      "legacy_exclusions": [
+        "BN",
+        "C2",
+        "LiBr",
+        "LiCl"
+      ],
+      "scope": "Conditional on the paper fixed78-compound definition;subset of D1,not an independent external dataset."
+    }
+  },
+  "statistics": "Kernel variance conditional on fixed selected features and hyperparameters. Calibration is validation-only scale fitting. Diagonal precision pooling ignores error correlations and cannot establish zero predictive bias. No uncertainty intervals or physical phase probabilities claimed.",
+  "assessment": "Common33 grid prescribed for all levels and both datasets; all150 existing development splits retained. Test labels excluded from fitting, selection and calibration. Reuse of development partitions is not fresh independent method-selection confirmation.",
+  "grid_version": "common33",
+  "candidate_count": 33,
+  "candidate_grid": [
+    {
+      "kernel": [
+        "rbf"
+      ],
+      "alpha": [
+        0.01,
+        0.1,
+        1
+      ],
+      "gamma": [
+        0.01,
+        0.1,
+        1
+      ]
+    },
+    {
+      "kernel": [
+        "poly"
+      ],
+      "alpha": [
+        0.01,
+        0.1,
+        1
+      ],
+      "gamma": [
+        0.01,
+        0.1
+      ],
+      "degree": [
+        2,
+        3
+      ],
+      "coef0": [
+        0,
+        0.1
+      ]
+    }
+  ],
+  "candidate_points": [
+    {
+      "alpha": 0.01,
+      "gamma": 0.01,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 0.01,
+      "gamma": 0.1,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 0.01,
+      "gamma": 1,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 0.1,
+      "gamma": 0.01,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 0.1,
+      "gamma": 0.1,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 0.1,
+      "gamma": 1,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 1,
+      "gamma": 0.01,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 1,
+      "gamma": 0.1,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 1,
+      "gamma": 1,
+      "kernel": "rbf"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0,
+      "degree": 2,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0,
+      "degree": 2,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0,
+      "degree": 3,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0,
+      "degree": 3,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0.1,
+      "degree": 2,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0.1,
+      "degree": 2,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0.1,
+      "degree": 3,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.01,
+      "coef0": 0.1,
+      "degree": 3,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0,
+      "degree": 2,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0,
+      "degree": 2,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0,
+      "degree": 3,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0,
+      "degree": 3,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0.1,
+      "degree": 2,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0.1,
+      "degree": 2,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0.1,
+      "degree": 3,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 0.1,
+      "coef0": 0.1,
+      "degree": 3,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0,
+      "degree": 2,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0,
+      "degree": 2,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0,
+      "degree": 3,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0,
+      "degree": 3,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0.1,
+      "degree": 2,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0.1,
+      "degree": 2,
+      "gamma": 0.1,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0.1,
+      "degree": 3,
+      "gamma": 0.01,
+      "kernel": "poly"
+    },
+    {
+      "alpha": 1,
+      "coef0": 0.1,
+      "degree": 3,
+      "gamma": 0.1,
+      "kernel": "poly"
+    }
+  ],
+  "common_grid_protocol_sha256": "fbfa2d5212625aa4ff80a18338c6aafa9c06a251fc310cef7d811a7f701d2aad",
+  "adopted_UTC": "2026-11-06T16:53:51.916475+00:00",
+  "historical_records": "../../documentation/common_grid33_history.zip"
+}

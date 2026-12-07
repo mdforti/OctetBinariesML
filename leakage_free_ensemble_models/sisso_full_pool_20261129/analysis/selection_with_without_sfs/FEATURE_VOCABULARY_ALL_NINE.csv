@@ -1,0 +1,5 @@
+dataset,dimension,level,with_sfs_features,without_sfs_features,shared,union,feature_vocabulary_jaccard,only_with_sfs,only_without_sfs
+D1,2,all_nine,114,116,113,117,0.9658119658119658,"[""Diff_RS_ZB_a_8_max""]","[""Diff_RS_ZB_a_7_max"",""Diff_RS_ZB_b_7_max"",""Diff_RS_ZB_b_8_ave""]"
+D1,3,all_nine,119,120,119,120,0.9916666666666667,[],"[""Diff_RS_ZB_a_8_min""]"
+D2,2,all_nine,119,117,116,120,0.9666666666666667,"[""Diff_RS_ZB_a_8_ave"",""Diff_RS_ZB_b_8_max"",""Ratio_RS_ZB_a_7_max""]","[""Diff_RS_ZB_a_8_min""]"
+D2,3,all_nine,120,120,120,120,1.0,[],[]

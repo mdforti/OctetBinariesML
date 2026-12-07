@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "method": "fixed_native_KRRs_with_query_weights_recomputed",
+  "outer_splits_per_level": 150,
+  "feature_levels": 9,
+  "members_per_split": 20,
+  "permutations": 20,
+  "evaluation": "outer_test_only",
+  "new_fits": 0,
+  "calibration_refits": 0,
+  "negative_R2_splits_retained": true,
+  "generator_sha256": "f21f850d664a06adb44fe25a4bf634e6733ca3d2e2c67c7f8a91bd8efbcc71e2"
+}

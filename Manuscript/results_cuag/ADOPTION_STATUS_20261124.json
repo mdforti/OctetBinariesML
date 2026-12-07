@@ -1,0 +1,240 @@
+{
+  "UTC": "2026-11-25T15:59:58.028123+00:00",
+  "request": "https://github.com/mdforti/2025_OctetBinariesML/issues/22#issuecomment-7130791251",
+  "manuscript_base": "7ee6e0bd0abb22bcbaff0c3716c62b4a0e514e59",
+  "scientific_source_commit": "64dd1845b5832febde704e2da0e1277e0923447a",
+  "prior_reviewed_candidate": "750daf5c434c2165f61171758df8fbd5f46d4b27",
+  "adoption": "Approved by mdforti on 24 November 2026",
+  "primary_figures_unchanged_from_verified_corrected_candidate": {
+    "Figure__01.pdf": "03f8f51cd1aa8f5fb908bb27ddf9422ca16d6b3e1a8b520b6e932d1bf1aae0de",
+    "Figure__02.pdf": "7053faca0aa4df6283c213a0a3444b184e157a70202f83c8550dbec110d0050a",
+    "Figure__03.pdf": "74eb3ac7ea0011ec32f6ebbf9a944cc93f961954c4d7fb8432a4b799d1ed5481",
+    "Figure__04.pdf": "013670c256f1140dd3420ca90fffb14353c4d1dcea68ade0ad0ded3ee0689de8",
+    "Figure__05.pdf": "506236b9577c771ff44f636a59bf1e96253bd761c4aeb65646407ff8e2157628",
+    "Figure__06.pdf": "ce304213f99dac2e20adfa4fe8eff1d9267b5a385c15e6eb973574e13af5d560",
+    "Figure__07.pdf": "0a07bd433db6bfaadfe0aaf821bfad332057cf2d2e9e5d4eb7ae8fc47902162c",
+    "Figure__08.pdf": "eb78cd2139e14e382a2bed9da5f3814ee68641d18bda91c304c6386333b45d16",
+    "Figure__S01.pdf": "481e6895e12d0599f564d30ca9af094bcc580d536f194dfe59383487b16fbc90",
+    "Figure__S02.pdf": "90c88dfd3ce130e9a7ad82f60a673344831fb21190c425c8df5775e01eba8f0b",
+    "Figure__S03.pdf": "d5daf2bbbb861654b1e3ec15fdd14601e7445f3d8defff8b259b2af1ad0c0b15",
+    "Figure__S04.pdf": "ed6ad261fcbeb7b8a5c75ec98e32c6516f8c4b52ab66e64c1ad9b404ed692e81",
+    "Figure__S05.pdf": "ca3b4efcfdccaf24a5f78f0abf33ca09af2bd5260e552b1a78c9649b1e6feabe",
+    "Figure__S06.pdf": "4105acf6df2317d4e207dae90bd63fa43afca249fd9c5801f90fa4beb0015eaa",
+    "Figure__S07.pdf": "f9363d3e91b2913b4a14ff1e60ad4e6676178d9bec09fab7dd29fb13edb49887",
+    "Figure__S08.pdf": "001def208e8b9834e738c6cafbfa4949728e2567fe29ddeb0f2867dbffcc5379",
+    "Figure__S09.pdf": "f7edeeb0d747e8d59d7806be3e5b6f65d6a7837c33af21a3e8bd207f3641d4d0",
+    "Figure__S10.pdf": "3b6add21cfa97b394e173388f847ccbfa78b74455876ee9cf325f1b27cc6f0e9",
+    "Figure__S11.pdf": "7ffeb501233cc00a24785ca6ce64bad8fb04094431158a3c55fc3d6364d597c3",
+    "Figure__S12.pdf": "27c6f772c6ae126177b6fd56d0fee378fe633e8a348fa767b9e440cf8b8660a1",
+    "Figure__S13.pdf": "f150906ca1e0ac91e7672a888e823d600e92d4a944a4076ed6c350cfe63b742c",
+    "Figure__S14.pdf": "92d9a488f67288a47c7bf9ff7781dfbb7aabde473e5311d23a841cae26e9362a",
+    "Figure__S15.pdf": "2ea0b0936cdbb18979d681ecc885a4ee6abe81c93481178a649ab4b4062dbe84",
+    "Figure__S16.pdf": "2005e8f47dc56ff533dcd0185b9ef7431be4d44fda80d2a2526e983669c12040",
+    "Figure__S17.pdf": "79c0b7aeec423b14fb220f3ef3ce34a90d647ceb7d5aa5c3772aeba93ac4200f",
+    "Figure__S18.pdf": "19edb4a5e5727e140ece4ffb101261425bbf66e7b0b65136b0c5f90aafcd5de4",
+    "Figure__S19.pdf": "1a78a55ce6b73d19513df7e2bed0146fdcbcd42b416030d0b5bae889ec6f768e",
+    "Figure__S20.pdf": "7c9e999f77470454dc05efd549cb0ec981baebba32a70520f4c773f8e9f3ea41",
+    "Figure__S21.pdf": "7fd97cd37358f809ce3303ea7ba860788982c85d6f660b7c29b0f93c98593f63",
+    "Figure__S22.pdf": "09d519dc1f408eee2952e9e527fd4b4cd7465a711c1ccb9d42c0f15100bb84c9"
+  },
+  "original_weighting_comparison": {
+    "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+    "weightings": [
+      "C",
+      "F",
+      "equal",
+      "inv_val_mse",
+      "inv_val_rmse",
+      "inv_val_mae"
+    ],
+    "outer_seed": 42,
+    "outer_splits": 150,
+    "members": 20,
+    "metric_rows": 32400,
+    "primary_replay_max_abs_error": 8.881784197001252e-16,
+    "max_normalization_error": 5.551115123125783e-16,
+    "new_fits": false,
+    "new_SFS": false,
+    "new_calibration": false,
+    "own_validation_disjointness_verified": true,
+    "fixed_weighting_only_historical_control": true,
+    "sources": {
+      "D1/main/0": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_00.h5"
+      },
+      "D1/main/1": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_01.h5"
+      },
+      "D1/main/2": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_02.h5"
+      },
+      "D1/main/3": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_03.h5"
+      },
+      "D1/main/4": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_04.h5"
+      },
+      "D1/main/5": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_05.h5"
+      },
+      "D1/main/6": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_06.h5"
+      },
+      "D1/main/7": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_07.h5"
+      },
+      "D1/main/8": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_08.h5"
+      },
+      "D2/main/0": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_00.h5"
+      },
+      "D2/main/1": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_01.h5"
+      },
+      "D2/main/2": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_02.h5"
+      },
+      "D2/main/3": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_03.h5"
+      },
+      "D2/main/4": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_04.h5"
+      },
+      "D2/main/5": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_05.h5"
+      },
+      "D2/main/6": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_06.h5"
+      },
+      "D2/main/7": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_07.h5"
+      },
+      "D2/main/8": {
+        "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+        "archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_08.h5"
+      }
+    },
+    "script_sha256": "14ff19d3c085dbc3c6f5ff7134b1a08c58c42f49230a9bbcd32e66e31632a5c8"
+  },
+  "updated_inline_tables": [
+    "SI S2-S16",
+    "SI S20-S21",
+    "SI S19 original and fresh corrected-input blocks",
+    "Letter L1 C/F; O preserved"
+  ],
+  "fresh_confirmation": {
+    "state": "verified_complete",
+    "outer_seed": 20261106,
+    "outer_splits": 150,
+    "members": 20,
+    "KRR_fits": 54000,
+    "full_fresh_SFS": true,
+    "protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee",
+    "weightings": [
+      "C",
+      "F",
+      "equal",
+      "inv_val_mse",
+      "inv_val_rmse",
+      "inv_val_mae"
+    ],
+    "actual_allocation_gate_required": true,
+    "current_partition_account_QoS_maximum_walltime_check_required": true,
+    "prepared_protocol_file": "results_cuag/confirmation/code/PROTOCOL.json.gz",
+    "prepared_protocol_uncompressed_sha256": "bf38256706403625dfe64d025ae1be1129a3c308ab4d8417562cac24ed7cf74a",
+    "protocol_transport": "Decompress to output/code/PROTOCOL.json when staging; canonical scientific hash unchanged",
+    "gate_passed": true,
+    "gate_job": "7418778",
+    "gate_terminal_state": "COMPLETED 0:0",
+    "route": "marauder -> elysium",
+    "gate_plan": "One1CPUgate completes first; ten96CPUproduction allocations; analysis after all finish",
+    "analysis_CPUs": 1,
+    "analysis_collector_reviewed": true,
+    "analysis_replays_all_54000_members": true,
+    "analysis_archive_count": 18,
+    "previous_Elysium_submission": {
+      "production_jobs": [
+        "7418780",
+        "7418781",
+        "7418782",
+        "7418783",
+        "7418784",
+        "7418785",
+        "7418786",
+        "7418787",
+        "7418788",
+        "7418789"
+      ],
+      "analysis_job": "7418936",
+      "analysis_depends_afterok": [
+        "7418780",
+        "7418781",
+        "7418782",
+        "7418783",
+        "7418784",
+        "7418785",
+        "7418786",
+        "7418787",
+        "7418788",
+        "7418789"
+      ],
+      "max_production_CPUs": 960,
+      "maximum_verified_walltime": "03:00:00",
+      "CPU_status_watcher": {
+        "pid": 3261613,
+        "host": "login001",
+        "loads_models": false,
+        "submits_or_restarts_jobs": false,
+        "exits_when_workflow_terminal": true
+      },
+      "state": "cancelled_for_user_requested_migration",
+      "completed_member_checkpoints": 0,
+      "old_monitor_exited": true
+    },
+    "host": "ancona",
+    "workers": 20,
+    "process_id": 2327737,
+    "actual_output": "/home/storage/kumarrn7/octet_binaries_ml/cuag_confirmation_seed20261106",
+    "Dallas_used": false,
+    "scientific_protocol_changed": false,
+    "Ancona_numerical_gate_passed": true,
+    "original_rank_worker_reused": true,
+    "analysis_execution": "Last finite fitter verifies all results after child pools exit",
+    "scheduler_walltime_applies_to_current_execution": false,
+    "CPU_only": true,
+    "fit_failures": 0,
+    "all_54000_members_verified": true,
+    "parent_and_workers_exited": true,
+    "verification_UTC": "2026-11-25T14:49:24.937815+00:00",
+    "verification_receipt": "results_cuag/confirmation/FINAL_CONFIRMATION_VERIFIED.json",
+    "weighting_replay_receipt": "results_cuag/confirmation/WEIGHTING_REPLAY_VERIFIED.json",
+    "fresh_results": "results_cuag/confirmation/WEIGHTING_CONFIRMATION_CUAG.csv",
+    "metric_groups": 32400,
+    "all_finite_outcomes_retained": true
+  },
+  "coauthor_owned_pending": [
+    "corrected CuAg paired orbital ML comparison by Mariano; coefficient pickles are available but the paired SI study still uses preceding inputs"
+  ],
+  "stage": "draft_integration_not_submission_ready",
+  "Overleaf_updated": false,
+  "large_models_added_to_git": false,
+  "coauthor_changes_preserved_at_base": "769b968e2b9fa1f62be593c06524c97a8a8133c7"
+}

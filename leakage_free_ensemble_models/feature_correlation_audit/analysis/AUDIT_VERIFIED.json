@@ -1,0 +1,144 @@
+{
+  "passed": true,
+  "datasets": [
+    "D1",
+    "D2"
+  ],
+  "levels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "members": 54000,
+  "ensembles": 2700,
+  "source_protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+  "catalog_sha256": "3e9141c15e294053a7755d554a5f1aaf7659bd90037aec64fc3e00ef1541c06c",
+  "source_archives": [
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_00.h5",
+      "sha256": "1caeb2f488b7d3cc3f1dfd78804e284912794fa0ed1f877d54d6211bb6d8d045",
+      "dataset": "D1",
+      "level": 0
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_01.h5",
+      "sha256": "8d4072190dd84b836b373575815783e2d7792acd9c99ca49a778a84b068b0b1a",
+      "dataset": "D1",
+      "level": 1
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_02.h5",
+      "sha256": "d891aa965f5b94d50b32d0939a244114e3a2af09273dacec56e5a586b0854ca3",
+      "dataset": "D1",
+      "level": 2
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_03.h5",
+      "sha256": "b16b3ae9e1b1e7ad3944c53afdf4f724c1882f5b58f1572d5304345a4b65d1fe",
+      "dataset": "D1",
+      "level": 3
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_04.h5",
+      "sha256": "66471501e1faa11035fb486b6b9ab6a7cab00e562a7ef00521871d65d077730b",
+      "dataset": "D1",
+      "level": 4
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_05.h5",
+      "sha256": "b754895c7d6638c35f3af1f1784b78518dc13c0f6aded3c6bd4c81bf826a50ef",
+      "dataset": "D1",
+      "level": 5
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_06.h5",
+      "sha256": "73c7f0def84976fe8e9e92e59d7c98b8bad3fb6e8a8f046da9d3b93f4463bed1",
+      "dataset": "D1",
+      "level": 6
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_07.h5",
+      "sha256": "d17d1e93ede4a78d318d2c0475061efc705182b0b060dbfd02bdae01513236bf",
+      "dataset": "D1",
+      "level": 7
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_08.h5",
+      "sha256": "a208e0c46f169a0a1314f639a3c8099baaa16130095845ec7dd52434a5cde1fd",
+      "dataset": "D1",
+      "level": 8
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_00.h5",
+      "sha256": "97d62ba15636552cb773955e57ca8cf60244e1d18fe614c02191c6e1b57836c0",
+      "dataset": "D2",
+      "level": 0
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_01.h5",
+      "sha256": "bbabaae498929b7895d92b0d27c4141657b0a0cce586827da192ceaed3579bb2",
+      "dataset": "D2",
+      "level": 1
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_02.h5",
+      "sha256": "3b948e356e7d76fd00d8850aea947dd753069e6bc90ef4bcb921252be1767a7f",
+      "dataset": "D2",
+      "level": 2
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_03.h5",
+      "sha256": "4eab5d0af941abe4e749c1086d3ded8def0a369412c673ed7053525665ae970a",
+      "dataset": "D2",
+      "level": 3
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_04.h5",
+      "sha256": "9b09a0cb8572d7025a8d73dc6ff3d2c9a081fd1b2b709f50c7f791d61da256a3",
+      "dataset": "D2",
+      "level": 4
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_05.h5",
+      "sha256": "6cab13f4f0bf8a7869ba4833ebee743ac935dceb389735cec7d74849da7e24c0",
+      "dataset": "D2",
+      "level": 5
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_06.h5",
+      "sha256": "a03e7f32375f188ac00ff9de2cc1d14e207d0bd816c9c690484fc19c91e7c8a7",
+      "dataset": "D2",
+      "level": 6
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_07.h5",
+      "sha256": "ce16012c59671545f606cb2502f4fa2cf58eec4e9dd5006ce1f6333cb7738483",
+      "dataset": "D2",
+      "level": 7
+    },
+    {
+      "path": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D2/main/level_08.h5",
+      "sha256": "d81831b8c9cd0455912b18edb6047475b8629e4ed85f998de1c4ef1e97824f8c",
+      "dataset": "D2",
+      "level": 8
+    }
+  ],
+  "audit_source_sha256": "cc66600e7af58bb30e3a59ed0dc0cdc8c85fefb7a27a795021c15d7b5039377d",
+  "specification_sha256": "f9501587634750d616864ebde04ea0601f10525dbf0fb44cc90d87edc9a49e13",
+  "fitting_validation_and_outer_boundaries_checked": 54000,
+  "all_cached_PFI_means_reproduced": true,
+  "all_selected_feature_counts_reproduced": true,
+  "raw_target_arrays_read": 0,
+  "new_fits": 0,
+  "new_SFS_searches": 0,
+  "new_permutations": 0,
+  "correlations_use_fitting_or_outer_training_only": true,
+  "grouping": "complete linkage, absolute training Spearman >=0.9",
+  "overlapping_splits_are_not_independent": true
+}

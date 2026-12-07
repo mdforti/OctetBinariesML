@@ -1,0 +1,29 @@
+\begin{table}[!htbp]\RKaddbegin
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{\RKnew{Paired orbital-resolution comparison on D1: mean outer-test metrics $\pm$ population SD across all 150 splits. MAE, RMSE and MaxAE are in eV/atom; MaxAE is averaged over the within-split maxima. The last column counts negative-$R^2$ splits. The shared atomic-only control is listed once.}}
+\label{tab:orbital_D1}
+\begin{tabular}{llrrrrr}
+\toprule
+Order & Inputs & MAE & RMSE & $R^2$ & MaxAE & $R^2<0$ \\
+\midrule
+0 & AtomF & $0.062 \pm 0.034$ & $0.096 \pm 0.059$ & $0.882 \pm 0.253$ & $0.234 \pm 0.153$ & 2 \\
+1 & avg & $0.049 \pm 0.026$ & $0.072 \pm 0.045$ & $0.909 \pm 0.215$ & $0.167 \pm 0.123$ & 2 \\
+1 & $s/p$ & $0.046 \pm 0.026$ & $0.074 \pm 0.054$ & $0.868 \pm 0.423$ & $0.184 \pm 0.155$ & 5 \\
+2 & avg & $0.054 \pm 0.034$ & $0.096 \pm 0.084$ & $0.763 \pm 0.628$ & $0.252 \pm 0.259$ & 10 \\
+2 & $s/p$ & $0.046 \pm 0.028$ & $0.077 \pm 0.064$ & $0.894 \pm 0.219$ & $0.196 \pm 0.194$ & 3 \\
+3 & avg & $0.056 \pm 0.038$ & $0.101 \pm 0.095$ & $0.692 \pm 1.117$ & $0.268 \pm 0.289$ & 10 \\
+3 & $s/p$ & $0.046 \pm 0.029$ & $0.079 \pm 0.074$ & $0.882 \pm 0.250$ & $0.202 \pm 0.225$ & 3 \\
+4 & avg & $0.051 \pm 0.026$ & $0.088 \pm 0.060$ & $0.844 \pm 0.357$ & $0.228 \pm 0.180$ & 5 \\
+4 & $s/p$ & $0.060 \pm 0.069$ & $0.121 \pm 0.195$ & $0.258 \pm 3.123$ & $0.331 \pm 0.591$ & 13 \\
+5 & avg & $0.056 \pm 0.044$ & $0.102 \pm 0.113$ & $0.736 \pm 0.926$ & $0.271 \pm 0.343$ & 8 \\
+5 & $s/p$ & $0.058 \pm 0.056$ & $0.112 \pm 0.151$ & $0.520 \pm 1.945$ & $0.306 \pm 0.460$ & 10 \\
+6 & avg & $0.055 \pm 0.045$ & $0.100 \pm 0.121$ & $0.666 \pm 1.704$ & $0.267 \pm 0.367$ & 7 \\
+6 & $s/p$ & $0.056 \pm 0.045$ & $0.107 \pm 0.124$ & $0.619 \pm 1.310$ & $0.289 \pm 0.378$ & 9 \\
+7 & avg & $0.057 \pm 0.055$ & $0.106 \pm 0.149$ & $0.679 \pm 1.237$ & $0.283 \pm 0.452$ & 9 \\
+7 & $s/p$ & $0.057 \pm 0.045$ & $0.104 \pm 0.119$ & $0.719 \pm 1.124$ & $0.279 \pm 0.360$ & 9 \\
+8 & avg & $0.062 \pm 0.057$ & $0.117 \pm 0.160$ & $0.401 \pm 2.626$ & $0.316 \pm 0.487$ & 12 \\
+8 & $s/p$ & $0.060 \pm 0.060$ & $0.114 \pm 0.162$ & $0.595 \pm 1.420$ & $0.307 \pm 0.493$ & 10 \\
+\bottomrule
+\end{tabular}
+\RKaddend\end{table}

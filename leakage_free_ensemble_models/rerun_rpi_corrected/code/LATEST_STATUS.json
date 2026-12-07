@@ -1,0 +1,52 @@
+{
+  "UTC": "2026-11-13T01:50:46.893848+00:00",
+  "state": "complete",
+  "scientific_protocol_sha256": "88a32dc646ef0a1dfcf229a6c948b5198974039cf9bcb4b6909b38cc3dfd939a",
+  "jobs": {
+    "7219199": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "7219200": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "7219201": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "7219202": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "7219203": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "7219204": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "7219205": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "7219206": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "7219207": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "7219208": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    }
+  },
+  "blocked_shards": [],
+  "SISSO_finished_ranks": 20,
+  "SISSO_failed_members": 0,
+  "originals_preserved": true,
+  "CPUs_requested_per_active_shard": 96
+}

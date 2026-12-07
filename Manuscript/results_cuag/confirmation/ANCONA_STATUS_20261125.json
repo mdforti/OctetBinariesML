@@ -1,0 +1,175 @@
+{
+  "UTC": "2026-11-24T23:27:01.161778+00:00",
+  "family": [
+    {
+      "pid": 2327737,
+      "ppid": 1,
+      "CPU": 2.3,
+      "RSS_KiB": 249860,
+      "command": "python"
+    },
+    {
+      "pid": 2327755,
+      "ppid": 2327737,
+      "CPU": 0.0,
+      "RSS_KiB": 10800,
+      "command": "python"
+    },
+    {
+      "pid": 2327756,
+      "ppid": 2327737,
+      "CPU": 99.9,
+      "RSS_KiB": 249556,
+      "command": "python"
+    },
+    {
+      "pid": 2327806,
+      "ppid": 2327737,
+      "CPU": 99.0,
+      "RSS_KiB": 236648,
+      "command": "python"
+    },
+    {
+      "pid": 2327827,
+      "ppid": 2327737,
+      "CPU": 93.4,
+      "RSS_KiB": 222936,
+      "command": "python"
+    },
+    {
+      "pid": 2327836,
+      "ppid": 2327737,
+      "CPU": 94.3,
+      "RSS_KiB": 229796,
+      "command": "python"
+    },
+    {
+      "pid": 2327854,
+      "ppid": 2327737,
+      "CPU": 95.4,
+      "RSS_KiB": 230640,
+      "command": "python"
+    },
+    {
+      "pid": 2327870,
+      "ppid": 2327737,
+      "CPU": 96.3,
+      "RSS_KiB": 235772,
+      "command": "python"
+    },
+    {
+      "pid": 2327883,
+      "ppid": 2327737,
+      "CPU": 97.4,
+      "RSS_KiB": 229376,
+      "command": "python"
+    },
+    {
+      "pid": 2327892,
+      "ppid": 2327737,
+      "CPU": 97.3,
+      "RSS_KiB": 248724,
+      "command": "python"
+    },
+    {
+      "pid": 2327905,
+      "ppid": 2327737,
+      "CPU": 98.3,
+      "RSS_KiB": 237408,
+      "command": "python"
+    },
+    {
+      "pid": 2327923,
+      "ppid": 2327737,
+      "CPU": 99.5,
+      "RSS_KiB": 236984,
+      "command": "python"
+    },
+    {
+      "pid": 2327938,
+      "ppid": 2327737,
+      "CPU": 95.5,
+      "RSS_KiB": 248024,
+      "command": "python"
+    },
+    {
+      "pid": 2327948,
+      "ppid": 2327737,
+      "CPU": 96.5,
+      "RSS_KiB": 246420,
+      "command": "python"
+    },
+    {
+      "pid": 2327966,
+      "ppid": 2327737,
+      "CPU": 97.7,
+      "RSS_KiB": 240916,
+      "command": "python"
+    },
+    {
+      "pid": 2327981,
+      "ppid": 2327737,
+      "CPU": 98.8,
+      "RSS_KiB": 225376,
+      "command": "python"
+    },
+    {
+      "pid": 2327994,
+      "ppid": 2327737,
+      "CPU": 100.0,
+      "RSS_KiB": 229420,
+      "command": "python"
+    },
+    {
+      "pid": 2328004,
+      "ppid": 2327737,
+      "CPU": 93.9,
+      "RSS_KiB": 236080,
+      "command": "python"
+    },
+    {
+      "pid": 2328027,
+      "ppid": 2327737,
+      "CPU": 96.2,
+      "RSS_KiB": 239372,
+      "command": "python"
+    },
+    {
+      "pid": 2328044,
+      "ppid": 2327737,
+      "CPU": 97.1,
+      "RSS_KiB": 226436,
+      "command": "python"
+    },
+    {
+      "pid": 2328126,
+      "ppid": 2327737,
+      "CPU": 98.4,
+      "RSS_KiB": 230412,
+      "command": "python"
+    },
+    {
+      "pid": 2328146,
+      "ppid": 2327737,
+      "CPU": 99.6,
+      "RSS_KiB": 229328,
+      "command": "python"
+    }
+  ],
+  "progress": [
+    {
+      "dataset": "D1",
+      "rank": 0,
+      "state": "running",
+      "requested_members": 2700,
+      "completed_requested_members": 15,
+      "failures": 0,
+      "workers": 20,
+      "elapsed_seconds": 77.16118215955794
+    }
+  ],
+  "completed_members": 15,
+  "expected_members": 54000,
+  "error_markers": [],
+  "log_tail": "{\"dataset\": \"D1\", \"rank\": 0, \"world\": 10, \"host\": \"ancona\", \"pid\": 2327737, \"job_id\": null, \"UTC\": \"2026-11-24T23:25:19.689655+00:00\", \"state\": \"starting\", \"workers\": 20, \"assigned_ensembles\": 135, \"requested_members\": 2700, \"completed_requested_members\": 0, \"fitted_this_session\": 0, \"failures\": 0, \"scientific_protocol_sha256\": \"43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee\", \"elapsed_seconds\": 4.0922313928604126e-05}\n{\"dataset\": \"D1\", \"rank\": 0, \"world\": 10, \"host\": \"ancona\", \"pid\": 2327737, \"job_id\": null, \"UTC\": \"2026-11-24T23:25:56.853530+00:00\", \"state\": \"running\", \"workers\": 20, \"assigned_ensembles\": 135, \"requested_members\": 2700, \"completed_requested_members\": 1, \"fitted_this_session\": 1, \"failures\": 0, \"scientific_protocol_sha256\": \"43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee\", \"elapsed_seconds\": 37.163920210674405}\n{\"dataset\": \"D1\", \"rank\": 0, \"world\": 10, \"host\": \"ancona\", \"pid\": 2327737, \"job_id\": null, \"UTC\": \"2026-11-24T23:26:36.850786+00:00\", \"state\": \"running\", \"workers\": 20, \"assigned_ensembles\": 135, \"requested_members\": 2700, \"completed_requested_members\": 15, \"fitted_this_session\": 15, \"failures\": 0, \"scientific_protocol_sha256\": \"43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee\", \"elapsed_seconds\": 77.16118215955794}\n"
+}

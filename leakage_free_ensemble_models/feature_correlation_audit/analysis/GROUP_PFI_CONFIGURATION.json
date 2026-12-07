@@ -1,0 +1,31 @@
+{
+  "method": "jointly permute each complete-linkage training group",
+  "group_definitions_sha256": "e45e447788851886bfeb65dd8ba1cb8d4afa77cb6e977daebfd9ad1e3b0b8c04",
+  "audit_receipt_sha256": "f8c3ad6f6357c03206ea690d63a072ff5d8711eef0962b957e8f5b9583f5b1d6",
+  "source_sha256": "22da618fe9e9f8d016a6befd3f30a479840d76c41f9f6d65f8faaffc6ca61e40",
+  "feature_groups_frozen_before_test_targets": true,
+  "levels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "datasets": [
+    "D1",
+    "D2"
+  ],
+  "outer_splits": 150,
+  "permutations": 20,
+  "seed": "20261105 + split",
+  "weights_recomputed": true,
+  "calibration_frozen": true,
+  "new_fits": 0,
+  "new_SFS": 0,
+  "scope": "All non-singleton training-defined groups; exact group memberships and occurrence counts retained",
+  "workers": 4
+}

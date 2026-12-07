@@ -1,0 +1,470 @@
+{
+ "D1/archive/krr_level_00.h5": {
+  "folders": [
+   "models/level_00",
+   "results/level_00",
+   "audits/level_00"
+  ],
+  "files": 750,
+  "sha256": "5fc89688fd882d43987b04c85dacfa9717c387d4ab533fd4c92d499ca928f76b"
+ },
+ "D1/archive/sisso_level_00.h5": {
+  "folders": [
+   "SISSO/level_00/inputs",
+   "SISSO/level_00/models",
+   "SISSO/level_00/results"
+  ],
+  "files": 1054,
+  "sha256": "3a1e082471bbf999074ebe1a02c28a9a070887b81b6e26f3f3b8e0796fb8e1f5"
+ },
+ "D1/archive/krr_level_01.h5": {
+  "folders": [
+   "models/level_01",
+   "results/level_01",
+   "audits/level_01"
+  ],
+  "files": 750,
+  "sha256": "ed88b03b74d782fa298e0fa5bc0e837857d3bdaf3c16e33f1a5514ca0b31f0f1"
+ },
+ "D1/archive/sisso_level_01.h5": {
+  "folders": [
+   "SISSO/level_01/inputs",
+   "SISSO/level_01/models",
+   "SISSO/level_01/results"
+  ],
+  "files": 1054,
+  "sha256": "a3dbcacd0806376169b0fa1a89538332c65c0364475a5e2022ff786ec5b0d98d"
+ },
+ "D1/archive/krr_level_02.h5": {
+  "folders": [
+   "models/level_02",
+   "results/level_02",
+   "audits/level_02"
+  ],
+  "files": 750,
+  "sha256": "07e8b5db0c88240de69425246dda9ad7d81e0e0c85a038e5fb3e8bcb1bc64c55"
+ },
+ "D1/archive/sisso_level_02.h5": {
+  "folders": [
+   "SISSO/level_02/inputs",
+   "SISSO/level_02/models",
+   "SISSO/level_02/results"
+  ],
+  "files": 1054,
+  "sha256": "fb00e669e74f0f1fa32dc74d91e6dbfb5d070dabe14ef4b6a141322407ced119"
+ },
+ "D1/archive/krr_level_03.h5": {
+  "folders": [
+   "models/level_03",
+   "results/level_03",
+   "audits/level_03"
+  ],
+  "files": 750,
+  "sha256": "3716f6293fd47eefbd765a70b29bbb6589d1ea0a67bbe0ce1d144fd5f4d369fc"
+ },
+ "D1/archive/sisso_level_03.h5": {
+  "folders": [
+   "SISSO/level_03/inputs",
+   "SISSO/level_03/models",
+   "SISSO/level_03/results"
+  ],
+  "files": 1054,
+  "sha256": "c849e7fe5174f2f3d3f1d413a2a7612bc076a02b3d2cbc2850f8cafe28c17d14"
+ },
+ "D1/archive/krr_level_04.h5": {
+  "folders": [
+   "models/level_04",
+   "results/level_04",
+   "audits/level_04"
+  ],
+  "files": 750,
+  "sha256": "f985481ac32099421cee88a9aab2616daea9f2e34ce35cbd1144bd1778c91fae"
+ },
+ "D1/archive/sisso_level_04.h5": {
+  "folders": [
+   "SISSO/level_04/inputs",
+   "SISSO/level_04/models",
+   "SISSO/level_04/results"
+  ],
+  "files": 1054,
+  "sha256": "df4da061110b45c2eb596e80df53381d6c0bf0ad1c4c2c662730321070a3a875"
+ },
+ "D1/archive/krr_level_05.h5": {
+  "folders": [
+   "models/level_05",
+   "results/level_05",
+   "audits/level_05"
+  ],
+  "files": 750,
+  "sha256": "a280dd222d3f077c3b9fd7edba2aa900e97c82d950acd0af426f9e544c7a2da7"
+ },
+ "D1/archive/sisso_level_05.h5": {
+  "folders": [
+   "SISSO/level_05/inputs",
+   "SISSO/level_05/models",
+   "SISSO/level_05/results"
+  ],
+  "files": 1054,
+  "sha256": "3967772e18238ee7d018a6d055dff52d6a3e6abfaff8829448af363ce91ec303"
+ },
+ "D1/archive/krr_level_06.h5": {
+  "folders": [
+   "models/level_06",
+   "results/level_06",
+   "audits/level_06"
+  ],
+  "files": 750,
+  "sha256": "d80a808db906efb29711f50f8699fae5f19d80dff986495315427be23679565d"
+ },
+ "D1/archive/sisso_level_06.h5": {
+  "folders": [
+   "SISSO/level_06/inputs",
+   "SISSO/level_06/models",
+   "SISSO/level_06/results"
+  ],
+  "files": 1054,
+  "sha256": "013ba7052d4a2782b1b59e3cc38ecd4312694a6d222fb7dd65dd2c1eea73c0a2"
+ },
+ "D1/archive/krr_level_07.h5": {
+  "folders": [
+   "models/level_07",
+   "results/level_07",
+   "audits/level_07"
+  ],
+  "files": 750,
+  "sha256": "f38a4705448012bea83681603003f46a1e556fe39c0ab5a15b3f656b1d2d7b73"
+ },
+ "D1/archive/sisso_level_07.h5": {
+  "folders": [
+   "SISSO/level_07/inputs",
+   "SISSO/level_07/models",
+   "SISSO/level_07/results"
+  ],
+  "files": 1054,
+  "sha256": "b1980bd2c6a2c2a663e466b30a1ee481c00523a75e5987cb6e869abefd94a691"
+ },
+ "D1/archive/krr_level_08.h5": {
+  "folders": [
+   "models/level_08",
+   "results/level_08",
+   "audits/level_08"
+  ],
+  "files": 750,
+  "sha256": "2aec8a440fc4d05dca96b5f0fc0f34992d8b97839d2510407580cc00be41e862"
+ },
+ "D1/archive/sisso_level_08.h5": {
+  "folders": [
+   "SISSO/level_08/inputs",
+   "SISSO/level_08/models",
+   "SISSO/level_08/results"
+  ],
+  "files": 1054,
+  "sha256": "46c0abe92fc09d8a00a33b8d1fd7b88c83cc2e307fd87ac6b47a0906da519a38"
+ },
+ "D1/archive/reference.h5": {
+  "folders": [
+   "reference_fixed_three_features/audits/published_squared",
+   "reference_fixed_three_features/models/published_squared",
+   "reference_fixed_three_features/results/published_squared"
+  ],
+  "files": 750,
+  "sha256": "9abbe1e43ff04c00e9d65d81349b3d86a7f92707947b214946eb6f4e1277ae47"
+ },
+ "confirmation_seed20261106_common33/D1/archive/level_00.h5": {
+  "folders": [
+   "results/level_00"
+  ],
+  "files": 600,
+  "sha256": "1a9336691f015a92cfc2c7ac8066e2a902b1223d13895eb2ccf0cb8780528f35"
+ },
+ "confirmation_seed20261106_common33/D1/archive/level_01.h5": {
+  "folders": [
+   "results/level_01"
+  ],
+  "files": 600,
+  "sha256": "533529663ca99340cc8daf9ea220a0f57d2bf78423526552777fb4b1ad795414"
+ },
+ "confirmation_seed20261106_common33/D1/archive/level_02.h5": {
+  "folders": [
+   "results/level_02"
+  ],
+  "files": 600,
+  "sha256": "49f6a8bba688fe72ec6f7bb15dfaee2e10005984d939be65e17be480e575af30"
+ },
+ "confirmation_seed20261106_common33/D1/archive/level_03.h5": {
+  "folders": [
+   "results/level_03"
+  ],
+  "files": 600,
+  "sha256": "70023898d5673047b943c8837375eb656692b63399f738e9919a352f00d9417f"
+ },
+ "confirmation_seed20261106_common33/D1/archive/level_04.h5": {
+  "folders": [
+   "results/level_04"
+  ],
+  "files": 600,
+  "sha256": "4ff49d51497c9ef83ae52886177f6bc7902993da2ea9ee4dfc553fd9a3ff9320"
+ },
+ "confirmation_seed20261106_common33/D1/archive/level_05.h5": {
+  "folders": [
+   "results/level_05"
+  ],
+  "files": 600,
+  "sha256": "ec96cacb267ac07c2a4ac5d08ac11770f380f2b1e0c11556fe105121c0e5d750"
+ },
+ "confirmation_seed20261106_common33/D1/archive/level_06.h5": {
+  "folders": [
+   "results/level_06"
+  ],
+  "files": 600,
+  "sha256": "9c005a773e88534caec096b4a000a7518070deaf3fbf31398566f2ca75e6547b"
+ },
+ "confirmation_seed20261106_common33/D1/archive/level_07.h5": {
+  "folders": [
+   "results/level_07"
+  ],
+  "files": 600,
+  "sha256": "cc0ea0c6f325d0a581f37e675c5800c4a08117478d700ad87f4e9704e2e8676c"
+ },
+ "confirmation_seed20261106_common33/D1/archive/level_08.h5": {
+  "folders": [
+   "results/level_08"
+  ],
+  "files": 600,
+  "sha256": "fe5492002b868696d94cbb5b04f750256bca0874ff1e1485baf21ec288af350c"
+ },
+ "D2/archive/krr_level_00.h5": {
+  "folders": [
+   "models/level_00",
+   "results/level_00",
+   "audits/level_00"
+  ],
+  "files": 750,
+  "sha256": "62edc9a736b549280eebf7230407903f141aa1678572a11b30197402a8c173f8"
+ },
+ "D2/archive/sisso_level_00.h5": {
+  "folders": [
+   "SISSO/level_00/inputs",
+   "SISSO/level_00/models",
+   "SISSO/level_00/results"
+  ],
+  "files": 1054,
+  "sha256": "cb7a86fd6901b181b6b33adb34cf38226caa6ad0db470c9c40b90384dd652b3a"
+ },
+ "D2/archive/krr_level_01.h5": {
+  "folders": [
+   "models/level_01",
+   "results/level_01",
+   "audits/level_01"
+  ],
+  "files": 750,
+  "sha256": "0e2e6325610be06595c5b1d708dcc98cf9481210ecdb6672a597ad19128e9c87"
+ },
+ "D2/archive/sisso_level_01.h5": {
+  "folders": [
+   "SISSO/level_01/inputs",
+   "SISSO/level_01/models",
+   "SISSO/level_01/results"
+  ],
+  "files": 1054,
+  "sha256": "f0a47fe4bccecf495165da85b9109934bf17e7bf6f8689b4a8e8c45486baddda"
+ },
+ "D2/archive/krr_level_02.h5": {
+  "folders": [
+   "models/level_02",
+   "results/level_02",
+   "audits/level_02"
+  ],
+  "files": 750,
+  "sha256": "7e2875ffb19ada8b4e18a7eb6b992b7ccb8b1c4c4304d466ed2789cbc7a7c3f1"
+ },
+ "D2/archive/sisso_level_02.h5": {
+  "folders": [
+   "SISSO/level_02/inputs",
+   "SISSO/level_02/models",
+   "SISSO/level_02/results"
+  ],
+  "files": 1054,
+  "sha256": "f5804c126b79abe9b475990210cad3966822d6402246324c338ab3038a9604e5"
+ },
+ "D2/archive/krr_level_03.h5": {
+  "folders": [
+   "models/level_03",
+   "results/level_03",
+   "audits/level_03"
+  ],
+  "files": 750,
+  "sha256": "621320e6be6d78c52b79419ffd058b884d0c4d16d50da61bb861d4b6b650cf3e"
+ },
+ "D2/archive/sisso_level_03.h5": {
+  "folders": [
+   "SISSO/level_03/inputs",
+   "SISSO/level_03/models",
+   "SISSO/level_03/results"
+  ],
+  "files": 1054,
+  "sha256": "28a5df2d690b09dc40d556874ecfb328572e7b98e8ce5beca483b2a9e3643d70"
+ },
+ "D2/archive/krr_level_04.h5": {
+  "folders": [
+   "models/level_04",
+   "results/level_04",
+   "audits/level_04"
+  ],
+  "files": 750,
+  "sha256": "38016bd299289fd9aa128114e4538d217bd26df918bb1f55bb7a82e157fc870d"
+ },
+ "D2/archive/sisso_level_04.h5": {
+  "folders": [
+   "SISSO/level_04/inputs",
+   "SISSO/level_04/models",
+   "SISSO/level_04/results"
+  ],
+  "files": 1054,
+  "sha256": "561af1c1baddf40730906000b07b2ce94e4a2251c20a1250ab1359b7d8aa86b4"
+ },
+ "D2/archive/krr_level_05.h5": {
+  "folders": [
+   "models/level_05",
+   "results/level_05",
+   "audits/level_05"
+  ],
+  "files": 750,
+  "sha256": "e8a2c1268a2d87aaf856048a139504c7babdc32e49730daba929c7e4495026f6"
+ },
+ "D2/archive/sisso_level_05.h5": {
+  "folders": [
+   "SISSO/level_05/inputs",
+   "SISSO/level_05/models",
+   "SISSO/level_05/results"
+  ],
+  "files": 1054,
+  "sha256": "72ffb09097fca118a2357794d296309cb65f5124ea4d06d6ede0d0ce1ed2d81c"
+ },
+ "D2/archive/krr_level_06.h5": {
+  "folders": [
+   "models/level_06",
+   "results/level_06",
+   "audits/level_06"
+  ],
+  "files": 750,
+  "sha256": "d038505d354c41e0e6cb62dd467951a1ec526e09365d39e08ddd4a673123b7e7"
+ },
+ "D2/archive/sisso_level_06.h5": {
+  "folders": [
+   "SISSO/level_06/inputs",
+   "SISSO/level_06/models",
+   "SISSO/level_06/results"
+  ],
+  "files": 1054,
+  "sha256": "b8cfcd75b16af752f5ac2df8d4795b6127380183cbf833871c10b8761981d844"
+ },
+ "D2/archive/krr_level_07.h5": {
+  "folders": [
+   "models/level_07",
+   "results/level_07",
+   "audits/level_07"
+  ],
+  "files": 750,
+  "sha256": "13c1248efb7e22c712eeda985505e6dadc34088aaaf5186d0fc209555b9f985c"
+ },
+ "D2/archive/sisso_level_07.h5": {
+  "folders": [
+   "SISSO/level_07/inputs",
+   "SISSO/level_07/models",
+   "SISSO/level_07/results"
+  ],
+  "files": 1054,
+  "sha256": "ad32cd3e992d9e636fae80d7f04203d2ea050ac496046a905a78bf24ef8df5b5"
+ },
+ "D2/archive/krr_level_08.h5": {
+  "folders": [
+   "models/level_08",
+   "results/level_08",
+   "audits/level_08"
+  ],
+  "files": 750,
+  "sha256": "512ab36c4813968d85004cf7e9dccf721a59db71fccaea64f6597511195383f7"
+ },
+ "D2/archive/sisso_level_08.h5": {
+  "folders": [
+   "SISSO/level_08/inputs",
+   "SISSO/level_08/models",
+   "SISSO/level_08/results"
+  ],
+  "files": 1054,
+  "sha256": "a855cd8611684b3ad12c76769b01099e8e0451678d9bd7e742a9e92f2878f65d"
+ },
+ "D2/archive/reference.h5": {
+  "folders": [
+   "reference_fixed_three_features/audits/published_squared",
+   "reference_fixed_three_features/models/published_squared",
+   "reference_fixed_three_features/results/published_squared"
+  ],
+  "files": 750,
+  "sha256": "be7c63155aa10393275d8afe48a84e744df312191c4b3f1ca5f4818bc2705e14"
+ },
+ "confirmation_seed20261106_common33/D2/archive/level_00.h5": {
+  "folders": [
+   "results/level_00"
+  ],
+  "files": 600,
+  "sha256": "94806781792302118474626ac1f23944fa1cd3a115d21adf19256b558c05208a"
+ },
+ "confirmation_seed20261106_common33/D2/archive/level_01.h5": {
+  "folders": [
+   "results/level_01"
+  ],
+  "files": 600,
+  "sha256": "93d4e3997d5f7e0f2291b5d0a91d385756e5af856641599025f84315ce8158ce"
+ },
+ "confirmation_seed20261106_common33/D2/archive/level_02.h5": {
+  "folders": [
+   "results/level_02"
+  ],
+  "files": 600,
+  "sha256": "217f2485eaecd7a7afc49168998714f9a84ef03046bfa8b0e5426e43b5733179"
+ },
+ "confirmation_seed20261106_common33/D2/archive/level_03.h5": {
+  "folders": [
+   "results/level_03"
+  ],
+  "files": 600,
+  "sha256": "0d605d7d705b59f21be103ebce0e10d5f44b9a5044d36a7d5be3a40cf4bf8a62"
+ },
+ "confirmation_seed20261106_common33/D2/archive/level_04.h5": {
+  "folders": [
+   "results/level_04"
+  ],
+  "files": 600,
+  "sha256": "2977ad46479605e01a21f3bd84f3d0a962300b85b0fc6a24f0914d52fd01fb7c"
+ },
+ "confirmation_seed20261106_common33/D2/archive/level_05.h5": {
+  "folders": [
+   "results/level_05"
+  ],
+  "files": 600,
+  "sha256": "306a47c6a23b38a5ac5121fe7310f8d93203f248e12a04a93ea21772d6007fa5"
+ },
+ "confirmation_seed20261106_common33/D2/archive/level_06.h5": {
+  "folders": [
+   "results/level_06"
+  ],
+  "files": 600,
+  "sha256": "28864c80b77e8243993948ea158254139593e93b110768d73e0e13e655dc814d"
+ },
+ "confirmation_seed20261106_common33/D2/archive/level_07.h5": {
+  "folders": [
+   "results/level_07"
+  ],
+  "files": 600,
+  "sha256": "6633b82caa178170ea391528fdb8ebbc01544501487f5c8f4afb20a06fb81de2"
+ },
+ "confirmation_seed20261106_common33/D2/archive/level_08.h5": {
+  "folders": [
+   "results/level_08"
+  ],
+  "files": 600,
+  "sha256": "52970636758eca7d0c7069495733378e3bf2eab860706131006a0bd3cfb22b9b"
+ }
+}

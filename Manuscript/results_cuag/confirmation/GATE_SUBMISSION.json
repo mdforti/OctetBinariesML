@@ -1,0 +1,22 @@
+{
+  "UTC": "2026-11-24T12:51:26.562243+00:00",
+  "state": "submitted",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--partition=think_cpu_filler,fat_cpu_filler",
+    "--account=drautrmy_0001",
+    "--qos=normal",
+    "--time=03:00:00",
+    "--output=/lustre/kumarrn7/octet_cuag_confirmation_20261124/logs/%x_%j.out",
+    "/lustre/kumarrn7/octet_cuag_confirmation_20261124/code/confirmation_cuag_gate.sbatch"
+  ],
+  "test_only_stderr": "sbatch: Job 7418777 to start at 2026-11-24T14:13:58 a using 1 processors on nodes tcpu012 in partition think_cpu_filler\n",
+  "protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee",
+  "maximum_verified_walltime": "03:00:00",
+  "CPUs": 1,
+  "returncode": 0,
+  "stdout": "7418778\n",
+  "stderr": "",
+  "job_id": "7418778"
+}

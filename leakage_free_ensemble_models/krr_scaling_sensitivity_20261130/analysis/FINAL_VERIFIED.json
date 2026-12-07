@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "scientific_protocol_sha256": "bc0700840a0980f4d87f1587361c3443cf619b7d0a945182d8cf0829d96a5f3a",
+  "final_scaled_members": 6000,
+  "scaled_ensembles": 300,
+  "levels": [
+    0,
+    4
+  ],
+  "outer_splits": 150,
+  "all_outcomes_retained": true,
+  "comparison_rows": 1200,
+  "summary_groups": 8,
+  "native_fits_during_verification": 0,
+  "current_raw_baselines_replayed": true,
+  "descriptor_only_deployment_verified": true,
+  "automatic_adoption": false,
+  "archives_sha256": {
+    "D1/models/level_00.h5": "320af31b30a14581a5fd88772eadf8f8b1addc18e97028fc6322a4caa1dc4f22",
+    "D1/models/level_04.h5": "1b16b5028c8d7976bdc0908d66a2381b95914afffe7ea4b0f393e1f89bce4f6a"
+  },
+  "completed_UTC": "2026-11-30T09:41:19Z"
+}

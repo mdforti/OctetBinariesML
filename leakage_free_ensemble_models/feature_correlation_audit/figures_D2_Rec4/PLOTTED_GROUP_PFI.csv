@@ -1,0 +1,11 @@
+dataset,level,group_id,features,splits_present,group_PFI,sum_individual_PFI
+D2,4,fee0d8dad8f74d259376,"[""Diff_RS_ZB_b_3_ave"", ""Diff_RS_ZB_b_3_max"", ""Ratio_RS_ZB_b_3_ave"", ""Ratio_RS_ZB_b_3_max""]",54,0.0016765516051531,0.0006070967248617
+D2,4,1cf297083764688141f9,"[""Diff_RS_ZB_a_2_max"", ""Ratio_RS_ZB_a_2_max""]",149,0.0045778021166737,0.0030753879228399
+D2,4,204507c272ed78770aeb,"[""r_p_A"", ""r_s_A"", ""r_sigma""]",147,0.0059487441599354,0.0033016972584536
+D2,4,392d3cd14ecfd33c0dba,"[""Diff_RS_ZB_a_3_max"", ""Ratio_RS_ZB_a_3_max""]",143,0.006893322005291,0.006631139889564
+D2,4,f07b0db9907ba748ae4b,"[""EN_B"", ""E_HOMO_B (eV)"", ""IP_B (eV_IP)""]",149,0.0267536406482342,0.023918874870885
+D2,4,7c28752df5bd151ab590,"[""E_HOMO_A (eV)"", ""IP_A (eV_IP)""]",150,0.0291660830721918,0.0384406286845212
+D2,4,1c96366998776b340211,"[""EA_B (eV_IP)"", ""Val_elec_A"", ""Val_elec_B""]",145,0.0306000114119698,0.0206862439632117
+D2,4,7bc7b0fa0fe68fd408a4,"[""Diff_RS_ZB_b_1_ave"", ""Diff_RS_ZB_b_1_max"", ""Diff_RS_ZB_b_1_min"", ""Diff_RS_ZB_b_3_min"", ""Ratio_RS_ZB_b_3_min""]",86,0.0308593938221012,0.0140281919051467
+D2,4,58df5ce0386bdf44af50,"[""Diff_RS_ZB_b_1_ave"", ""Diff_RS_ZB_b_1_max"", ""Diff_RS_ZB_b_1_min""]",30,0.0335396939993531,0.0140189107910712
+D2,4,70b3fe2feec11873603d,"[""Diff_RS_ZB_a_3_ave"", ""Ratio_RS_ZB_a_3_ave""]",98,0.0802728306607936,0.0770780930241829

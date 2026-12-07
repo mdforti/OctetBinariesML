@@ -1,0 +1,231 @@
+{
+  "kind": "D1_final_corrected_KRR_scaling_sensitivity_v1",
+  "created_UTC": "2026-11-30T07:15:54.128800+00:00",
+  "dataset": "D1",
+  "compounds": 82,
+  "levels": [
+    0,
+    4
+  ],
+  "dimensions": "KRR regression",
+  "features": {
+    "0": [
+      "Z_A (nuc_charge)",
+      "r_s_A",
+      "r_p_A",
+      "r_d_A",
+      "period_A (unitless)",
+      "EA_A (eV_IP)",
+      "IP_A (eV_IP)",
+      "E_HOMO_A (eV)",
+      "E_LUMO_A (eV)",
+      "Z_B (nuc_charge)",
+      "r_s_B",
+      "r_p_B",
+      "r_d_B",
+      "period_B (unitless)",
+      "EA_B (eV_IP)",
+      "IP_B (eV_IP)",
+      "E_HOMO_B (eV)",
+      "E_LUMO_B (eV)",
+      "r_pi",
+      "r_sigma",
+      "EN_A",
+      "EN_B",
+      "Val_elec_A",
+      "Val_elec_B"
+    ],
+    "4": [
+      "Z_A (nuc_charge)",
+      "r_s_A",
+      "r_p_A",
+      "r_d_A",
+      "period_A (unitless)",
+      "EA_A (eV_IP)",
+      "IP_A (eV_IP)",
+      "E_HOMO_A (eV)",
+      "E_LUMO_A (eV)",
+      "Z_B (nuc_charge)",
+      "r_s_B",
+      "r_p_B",
+      "r_d_B",
+      "period_B (unitless)",
+      "EA_B (eV_IP)",
+      "IP_B (eV_IP)",
+      "E_HOMO_B (eV)",
+      "E_LUMO_B (eV)",
+      "r_pi",
+      "r_sigma",
+      "EN_A",
+      "EN_B",
+      "Val_elec_A",
+      "Val_elec_B",
+      "Diff_RS_ZB_a_1_ave",
+      "Ratio_RS_ZB_a_1_ave",
+      "Diff_RS_ZB_a_2_ave",
+      "Ratio_RS_ZB_a_2_ave",
+      "Diff_RS_ZB_a_3_ave",
+      "Ratio_RS_ZB_a_3_ave",
+      "Diff_RS_ZB_a_4_ave",
+      "Ratio_RS_ZB_a_4_ave",
+      "Diff_RS_ZB_b_1_ave",
+      "Ratio_RS_ZB_b_1_ave",
+      "Diff_RS_ZB_b_2_ave",
+      "Ratio_RS_ZB_b_2_ave",
+      "Diff_RS_ZB_b_3_ave",
+      "Ratio_RS_ZB_b_3_ave",
+      "Diff_RS_ZB_b_4_ave",
+      "Ratio_RS_ZB_b_4_ave",
+      "Diff_RS_ZB_a_1_max",
+      "Ratio_RS_ZB_a_1_max",
+      "Diff_RS_ZB_a_2_max",
+      "Ratio_RS_ZB_a_2_max",
+      "Diff_RS_ZB_a_3_max",
+      "Ratio_RS_ZB_a_3_max",
+      "Diff_RS_ZB_a_4_max",
+      "Ratio_RS_ZB_a_4_max",
+      "Diff_RS_ZB_b_1_max",
+      "Ratio_RS_ZB_b_1_max",
+      "Diff_RS_ZB_b_2_max",
+      "Ratio_RS_ZB_b_2_max",
+      "Diff_RS_ZB_b_3_max",
+      "Ratio_RS_ZB_b_3_max",
+      "Diff_RS_ZB_b_4_max",
+      "Ratio_RS_ZB_b_4_max",
+      "Diff_RS_ZB_a_1_min",
+      "Ratio_RS_ZB_a_1_min",
+      "Diff_RS_ZB_a_2_min",
+      "Ratio_RS_ZB_a_2_min",
+      "Diff_RS_ZB_a_3_min",
+      "Ratio_RS_ZB_a_3_min",
+      "Diff_RS_ZB_a_4_min",
+      "Ratio_RS_ZB_a_4_min",
+      "Diff_RS_ZB_b_1_min",
+      "Ratio_RS_ZB_b_1_min",
+      "Diff_RS_ZB_b_2_min",
+      "Ratio_RS_ZB_b_2_min",
+      "Diff_RS_ZB_b_3_min",
+      "Ratio_RS_ZB_b_3_min",
+      "Diff_RS_ZB_b_4_min",
+      "Ratio_RS_ZB_b_4_min"
+    ]
+  },
+  "outer_splits": 150,
+  "outer_seed": 42,
+  "members": 20,
+  "member_seed": 42,
+  "member_fitting_rows": 65,
+  "member_validation_rows": 8,
+  "outer_test_rows": 9,
+  "baseline_protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+  "input_file": "inputs/D1.npz",
+  "input_sha256": "5b22ae300ae16276dc6e2474353f8feed36f06e5c595069746fd71ec2384cc26",
+  "raw_baselines": {
+    "0": {
+      "file": "inputs/raw_baseline_00.npz",
+      "sha256": "6722a30a4bdbe75ed4123a1bfd9638d0c1e5f90a8858ccdc83a6bcb6463374c8",
+      "source_archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_00.h5",
+      "source_archive_sha256": "1caeb2f488b7d3cc3f1dfd78804e284912794fa0ed1f877d54d6211bb6d8d045",
+      "all_150_boundaries_checked": true
+    },
+    "4": {
+      "file": "inputs/raw_baseline_04.npz",
+      "sha256": "075b4ac88fc3fbadf6555c4b83e6286ff2bc1bd92c1643f418606a3f5923fe6f",
+      "source_archive": "/home/storage/kumarrn7/octet_binaries_ml/cuag_d_corrected_20261117/models/D1/main/level_04.h5",
+      "source_archive_sha256": "66471501e1faa11035fb486b6b9ab6a7cab00e562a7ef00521871d65d077730b",
+      "all_150_boundaries_checked": true
+    }
+  },
+  "corrected_r_pi_formula": "abs(r_p_A-r_s_A)+abs(r_p_B-r_s_B)",
+  "corrected_CuAg_d_levels": true,
+  "target_units": "eV/atom",
+  "targets_scaled": false,
+  "SFS": {
+    "folds": 10,
+    "forward": true,
+    "floating": true,
+    "k_features": "best",
+    "scoring": "neg_mean_squared_error",
+    "estimator": {
+      "kernel": "poly",
+      "alpha": 1.0,
+      "gamma": null,
+      "degree": 3,
+      "coef0": 1.0
+    },
+    "scope": "Once on65 member-fitting compounds, before fixed-feature KRR tuning",
+    "scaler": "StandardScaler(with_mean=True,with_std=True), fit separately on each SFS training fold"
+  },
+  "tuning": {
+    "splits": 10,
+    "validation_fraction": 0.2,
+    "grid": [
+      {
+        "kernel": [
+          "rbf"
+        ],
+        "alpha": [
+          0.01,
+          0.1,
+          1
+        ],
+        "gamma": [
+          0.01,
+          0.1,
+          1
+        ]
+      },
+      {
+        "kernel": [
+          "poly"
+        ],
+        "alpha": [
+          0.01,
+          0.1,
+          1
+        ],
+        "gamma": [
+          0.01,
+          0.1
+        ],
+        "degree": [
+          2,
+          3
+        ],
+        "coef0": [
+          0,
+          0.1
+        ]
+      }
+    ],
+    "candidate_count": 33
+  },
+  "final_preprocessing": "Median imputer then StandardScaler fitted on65 only; imputing is inactive for finite current inputs",
+  "calibration": "Own8 validation compounds only; recompute numerical weights with unchanged validation_calibrated_query_precision rule",
+  "weighting_method": "validation_calibrated_query_precision",
+  "error_floor_eV_squared": 1e-06,
+  "fixed70_30_used": false,
+  "production_final_members": 6000,
+  "production_ensembles": 300,
+  "raw_reported_models_refitted": false,
+  "interpretation": "Prespecified paired scaling sensitivity on existing150 development splits. Report every outcome; no automatic adoption or accuracy-based stopping.",
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.6.1",
+    "mlxtend": "0.23.4",
+    "joblib": "1.4.2",
+    "h5py": "3.12.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "python_minor": "3.10",
+  "python_source_version": "3.10.18",
+  "copied_source_sha256": {
+    "core.py": "3c0f0ef17f59202d6d41d636bfbe0d6385feae43c0fc0e6d61feea2c2802be66",
+    "scaled_sfs.py": "a432c551011f08dd26b5477e0db6fd7f4ec12c96f748293bf5a4402c6b84539c"
+  },
+  "scaled_selector_original_source_sha256": "0adbd41e37ec28e269b2c55fca1b30a7495bee6c0b830b93ebb8589dfd0f3be3",
+  "selector_adaptation": "Only generalize24/72 feature-count guards and one audit-key name; search,scaler and scoring arithmetic unchanged",
+  "scientific_protocol_sha256": "bc0700840a0980f4d87f1587361c3443cf619b7d0a945182d8cf0829d96a5f3a"
+}

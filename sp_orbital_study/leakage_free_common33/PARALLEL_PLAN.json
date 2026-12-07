@@ -1,0 +1,164 @@
+{
+  "created_UTC": "2026-11-10T19:04:22.974436+00:00",
+  "scientific_protocol_sha256": "846d22430ce96804c7efcb1b2a71a96143e6ec455e05e6331fcf32b6b09e98bf",
+  "scheduler_sha256": "056918178f040b45c8bb3550490b360f1a2103cdbbc0115ad301e7e2de219d8f",
+  "roles": {
+    "D1_local": {
+      "host": "ancona",
+      "workers": 18,
+      "packages": [
+        [
+          "avg",
+          1
+        ],
+        [
+          "avg",
+          2
+        ],
+        [
+          "avg",
+          3
+        ],
+        [
+          "avg",
+          4
+        ],
+        [
+          "avg",
+          5
+        ],
+        [
+          "avg",
+          6
+        ],
+        [
+          "avg",
+          7
+        ],
+        [
+          "avg",
+          8
+        ],
+        [
+          "sp",
+          1
+        ],
+        [
+          "sp",
+          2
+        ],
+        [
+          "sp",
+          3
+        ]
+      ]
+    },
+    "D2_local": {
+      "host": "marauder",
+      "workers": 14,
+      "packages": [
+        [
+          "avg",
+          1
+        ],
+        [
+          "avg",
+          2
+        ],
+        [
+          "avg",
+          3
+        ],
+        [
+          "avg",
+          4
+        ],
+        [
+          "avg",
+          5
+        ],
+        [
+          "avg",
+          6
+        ],
+        [
+          "avg",
+          7
+        ],
+        [
+          "avg",
+          8
+        ],
+        [
+          "sp",
+          1
+        ],
+        [
+          "sp",
+          2
+        ],
+        [
+          "sp",
+          3
+        ]
+      ]
+    },
+    "D1_dallas": {
+      "host": "dallas",
+      "workers": 32,
+      "packages": [
+        [
+          "sp",
+          4
+        ],
+        [
+          "sp",
+          5
+        ],
+        [
+          "sp",
+          6
+        ],
+        [
+          "sp",
+          7
+        ],
+        [
+          "sp",
+          8
+        ]
+      ]
+    },
+    "D2_dallas": {
+      "host": "dallas",
+      "workers": 32,
+      "packages": [
+        [
+          "sp",
+          4
+        ],
+        [
+          "sp",
+          5
+        ],
+        [
+          "sp",
+          6
+        ],
+        [
+          "sp",
+          7
+        ],
+        [
+          "sp",
+          8
+        ]
+      ]
+    }
+  },
+  "scientific_fitting_changed": false,
+  "one_writer_per_package": true,
+  "shared_storage": "/home/storage/kumarrn7/octet_binaries_ml/orbital_resolved_common33_20261110",
+  "all_original150_splits_and20_members": true,
+  "plan_sha256": "cc344215006494bfc2682c210747ee91da41e6e89d856dc7088881ed0ab56a04"
+}

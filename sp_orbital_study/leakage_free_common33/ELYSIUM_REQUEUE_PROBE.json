@@ -1,0 +1,23 @@
+{
+  "returncode": 0,
+  "stdout": "7163500\n",
+  "stderr": "",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--partition=think_cpu_filler,fat_cpu_filler",
+    "--account=drautrmy_0001",
+    "--qos=normal",
+    "--nodes=1",
+    "--ntasks=1",
+    "--cpus-per-task=1",
+    "--mem=1G",
+    "--time=00:03:00",
+    "--requeue",
+    "--job-name=octet_requeue_probe",
+    "--output=/lustre/kumarrn7/octet_orbital_common33_20261110/logs/requeue-probe-%j.out",
+    "--wrap",
+    "if [ ${SLURM_RESTART_COUNT:-0} -eq 0 ]; then sleep 90; else echo RESUMED_SAME_JOB_ID; fi"
+  ],
+  "job_id": "7163500"
+}

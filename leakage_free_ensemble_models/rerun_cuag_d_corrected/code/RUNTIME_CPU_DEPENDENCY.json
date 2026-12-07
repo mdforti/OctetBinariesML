@@ -1,0 +1,16 @@
+{
+  "package": "kokkos",
+  "version": "4.7.04",
+  "build": "ha4dbd99_0",
+  "backend": "CPU",
+  "official_URL": "https://conda.anaconda.org/conda-forge/linux-64/kokkos-4.7.04-ha4dbd99_0.conda",
+  "package_sha256": "0dcc27dcb8d156921b09428f7bd67d5d90c493b6747b89ecafdd8b862f237942",
+  "unchanged_native_SISSO_sha256": "0363611001a1b456182f771b5fe4700fa4982e7a58c2df6937385a383d36c6b8",
+  "libraries": {
+    "lib/libkokkoscontainers.so.4.7.4": "02f66ce107e0621170de1b1edaf6af679b5f95119272f7ac8f60f5cbddddbc1a",
+    "lib/libkokkosalgorithms.so.4.7.4": "de091cb8ecdf11b530b6d55cff45ab6dcb4ea24d45cb0905bbdaf33ad5e021a7",
+    "lib/libkokkoscore.so.4.7.4": "1f69f38ba8608f2999520debf457b7095d291877179a30ae02bdd12a24b2be97",
+    "lib/libkokkossimd.so.4.7.4": "9f2fdbef577a3f9828f7bebd3a1b2b592f2030a9aaf57535ddcd9dbab145e006"
+  },
+  "reason": "The source ICAMS environment resolved a CUDA Kokkos variant; Elysium CPU nodes have no CUDA driver. Same Kokkos version and SISSO binary retained."
+}

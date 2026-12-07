@@ -1,0 +1,482 @@
+{
+  "Diff_RS_ZB_a_1_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_1_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_1_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_2_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_2_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_2_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_3_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_3_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_3_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_4_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_4_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_4_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_5_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_5_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_5_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_6_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_6_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_6_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_7_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_7_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_7_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_8_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_8_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_a_8_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_1_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_1_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_1_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_2_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_2_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_2_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_3_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_3_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_3_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_4_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_4_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_4_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_5_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_5_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_5_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_6_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_6_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_6_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_7_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_7_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_7_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_8_ave": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_8_max": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "Diff_RS_ZB_b_8_min": {
+    "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+    "unit": "eV"
+  },
+  "EA_A (eV_IP)": {
+    "source_unit": "eV",
+    "unit": "eV"
+  },
+  "EA_B (eV_IP)": {
+    "source_unit": "eV",
+    "unit": "eV"
+  },
+  "EN_A": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "EN_B": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "E_HOMO_A (eV)": {
+    "source_unit": "eV",
+    "unit": "eV"
+  },
+  "E_HOMO_B (eV)": {
+    "source_unit": "eV",
+    "unit": "eV"
+  },
+  "E_LUMO_A (eV)": {
+    "source_unit": "eV",
+    "unit": "eV"
+  },
+  "E_LUMO_B (eV)": {
+    "source_unit": "eV",
+    "unit": "eV"
+  },
+  "IP_A (eV_IP)": {
+    "source_unit": "eV",
+    "unit": "eV"
+  },
+  "IP_B (eV_IP)": {
+    "source_unit": "eV",
+    "unit": "eV"
+  },
+  "Ratio_RS_ZB_a_1_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_1_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_1_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_2_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_2_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_2_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_3_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_3_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_3_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_4_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_4_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_4_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_5_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_5_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_5_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_6_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_6_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_6_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_7_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_7_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_7_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_8_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_8_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_a_8_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_1_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_1_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_1_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_2_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_2_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_2_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_3_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_3_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_3_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_4_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_4_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_4_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_5_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_5_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_5_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_6_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_6_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_6_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_7_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_7_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_7_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_8_ave": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_8_max": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Ratio_RS_ZB_b_8_min": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Val_elec_A": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Val_elec_B": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Z_A (nuc_charge)": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "Z_B (nuc_charge)": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "period_A (unitless)": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "period_B (unitless)": {
+    "source_unit": "dimensionless",
+    "unit": "unitless"
+  },
+  "r_d_A": {
+    "source_unit": "angstrom",
+    "unit": "AA"
+  },
+  "r_d_B": {
+    "source_unit": "angstrom",
+    "unit": "AA"
+  },
+  "r_p_A": {
+    "source_unit": "angstrom",
+    "unit": "AA"
+  },
+  "r_p_B": {
+    "source_unit": "angstrom",
+    "unit": "AA"
+  },
+  "r_pi": {
+    "source_unit": "angstrom",
+    "unit": "AA"
+  },
+  "r_s_A": {
+    "source_unit": "angstrom",
+    "unit": "AA"
+  },
+  "r_s_B": {
+    "source_unit": "angstrom",
+    "unit": "AA"
+  },
+  "r_sigma": {
+    "source_unit": "angstrom",
+    "unit": "AA"
+  }
+}

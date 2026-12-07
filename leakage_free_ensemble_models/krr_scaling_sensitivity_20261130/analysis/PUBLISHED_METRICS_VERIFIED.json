@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "dataset": "D1",
+  "levels": [
+    0,
+    4
+  ],
+  "scaled_member_fits": 6000,
+  "per_split_rows": 1200,
+  "summary_groups": 8,
+  "paired_comparisons": 600,
+  "all_means_SDs_extrema_and_negative_R2_counts_reproduced": true,
+  "all_four_paired_metric_differences_reproduced": true,
+  "frozen_learning_and_infrastructure_hashes_verified": true,
+  "gate_and_full_saved_model_replay_receipts_verified": true,
+  "native_fits_performed_by_this_check": 0,
+  "HDF5_packages_opened": 0
+}

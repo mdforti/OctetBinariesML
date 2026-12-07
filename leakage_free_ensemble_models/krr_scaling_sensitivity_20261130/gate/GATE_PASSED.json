@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "scientific_protocol_sha256": "bc0700840a0980f4d87f1587361c3443cf619b7d0a945182d8cf0829d96a5f3a",
+  "records": [
+    {
+      "task": [
+        0,
+        0,
+        0
+      ],
+      "input_signature": "01588fff9b9012e8c392780ccdd97d6c3b2af88e24ecd976774a4f996cc742ab",
+      "saved_unscaled_member_reproduced": true,
+      "scaled_fit_sha256": "9113c013c3febffc6e127370db12c4ea5b8f3331860fcd2591c037ced5a81b6b",
+      "scaled_fit_file": "gate/scaled_L00_s000_m00.json.gz",
+      "scaled_full_native_SFS_path_matches": true,
+      "all_330_scaled_grid_scores_match": true,
+      "maximum_grid_score_difference": 0.0,
+      "scaled_features": 5,
+      "elapsed_seconds": 43.64268218190409,
+      "peak_rss_kib": 108636
+    },
+    {
+      "task": [
+        4,
+        0,
+        0
+      ],
+      "input_signature": "697d9ae1d6da077868bf67f89abbdba5247845775da05914c0acfb9775a2fb4c",
+      "saved_unscaled_member_reproduced": true,
+      "scaled_fit_sha256": "4d657f80f2fe879253d5f39a80391b518bbb81983aedef129f44f8708dde73a1",
+      "scaled_fit_file": "gate/scaled_L04_s000_m00.json.gz",
+      "scaled_full_native_SFS_path_matches": true,
+      "all_330_scaled_grid_scores_match": true,
+      "maximum_grid_score_difference": 0.0,
+      "scaled_features": 21,
+      "elapsed_seconds": 1439.4061088720337,
+      "peak_rss_kib": 108040
+    },
+    {
+      "task": [
+        4,
+        2,
+        17
+      ],
+      "input_signature": "96d207259d22d173b7a97225c72caf4724dc0f93d822b9fa16bfc59a4cc9032f",
+      "scaled_fit_sha256": "f8c19dca64e552ab5270de2d2dbb8214680ad8f921e35eff0de5324849306d03",
+      "scaled_fit_file": "gate/scaled_L04_s002_m17.json.gz",
+      "scaled_full_native_SFS_path_matches": true,
+      "all_330_scaled_grid_scores_match": true,
+      "maximum_grid_score_difference": 0.0,
+      "scaled_features": 11,
+      "elapsed_seconds": 1381.1266773759853,
+      "peak_rss_kib": 99964
+    }
+  ],
+  "source_sha256": {
+    "common.py": "69747b2a22bc74a226a25f4790f2d5cb2c42107781a6269b5058e839adad7b6d",
+    "core.py": "3c0f0ef17f59202d6d41d636bfbe0d6385feae43c0fc0e6d61feea2c2802be66",
+    "scaled_sfs.py": "a432c551011f08dd26b5477e0db6fd7f4ec12c96f748293bf5a4402c6b84539c",
+    "fit_member.py": "8c3b133b989d91e034b012cfa492e9be845e699e0584eff36b5b7ec4a1e27435"
+  },
+  "runtime_versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.6.1",
+    "mlxtend": "0.23.4",
+    "joblib": "1.4.2",
+    "h5py": "3.12.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "total_seconds": 2224.091532482067,
+  "outer_targets_rejected": true,
+  "original_150_splits": true,
+  "native_processes_exited": true,
+  "gate_final_scaled_members_reusable": 3,
+  "unscaled_reported_models_unchanged": true,
+  "UTC": "2026-11-30T07:59:57Z"
+}

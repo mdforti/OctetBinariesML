@@ -1,0 +1,33 @@
+{
+  "UTC": "2026-11-30T07:58:21.208053+00:00",
+  "question": "Does native SISSO using the complete primary feature pool improve over the corrected KRR-SFS-screened SISSO control?",
+  "comparison": "Same D1/D2, nine levels, 2D/3D,150 original outer splits and20 members; corrected r_pi and CuAg inputs,eV/atom,unchanged validation-calibrated query precision weights; input screening removed, fresh native SISSO searches",
+  "sources": {
+    "sisso_full_pool_20261129/analysis/SISSO_ALL_METRICS.csv": "bab7ef15a814a8deeb875cf8e9e90ac5a826a58ba602ccc40715064209fc70b2",
+    "rerun_cuag_d_corrected/D1/results/SISSO_ALL_METRICS.csv": "0b5d0f1b48026acad281b4f677900ce875b868b5c77471f751962d7b96aa296a",
+    "rerun_cuag_d_corrected/D2/results/SISSO_ALL_METRICS.csv": "a7049e64c05b0a1e00baa3cfd15a88d9d1fd3e98a71fec7d556a20ec7311d3a3"
+  },
+  "output": "SFS_SCREENED_VS_FULL_POOL_ALL_METRICS.csv",
+  "rows": 72,
+  "test_pairs_per_dataset": 18,
+  "test_pairs_better": {
+    "D1": {
+      "MAE": 2,
+      "RMSE": 3,
+      "R2": 5,
+      "mean_MaxAE": 3,
+      "negative_R2": 1,
+      "worst_AE": 6
+    },
+    "D2": {
+      "MAE": 6,
+      "RMSE": 4,
+      "R2": 7,
+      "mean_MaxAE": 2,
+      "negative_R2": 7,
+      "worst_AE": 6
+    }
+  },
+  "conclusion": "No consistent overall improvement. D1 Rec4 MAE and RMSE increase at both dimensions. D1 Rec4 3D mean R2 and worst individual error improve. D2 Rec4 2D MAE marginally decreases, but RMSE, R2 and mean MaxAE worsen;3D all four means worsen.",
+  "limitations": "Descriptive paired development-split comparison; overlapping splits are not independent replications. Different levels and dimensions are reported, not selected to claim an independent best model. No models refitted or manuscripts changed by this analysis."
+}

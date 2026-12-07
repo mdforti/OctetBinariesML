@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "ensemble_cases": 2700,
+  "non_singleton_group_cases": 51616,
+  "native_group_checks": 54,
+  "maximum_native_prediction_difference": 3.448077240397751e-11,
+  "maximum_native_weight_difference": 1.3898104889165097e-10,
+  "maximum_cached_singleton_difference": 8.936767992295813e-11,
+  "all_baselines_and_normalized_weights_checked": true,
+  "all_training_group_thresholds_checked": true,
+  "source_sha256": "22da618fe9e9f8d016a6befd3f30a479840d76c41f9f6d65f8faaffc6ca61e40",
+  "definition_sha256": "e45e447788851886bfeb65dd8ba1cb8d4afa77cb6e977daebfd9ad1e3b0b8c04",
+  "new_fits": 0,
+  "new_SFS": 0,
+  "calibration_refits": 0,
+  "workers_exited": true,
+  "all_finite_outcomes_retained": true
+}

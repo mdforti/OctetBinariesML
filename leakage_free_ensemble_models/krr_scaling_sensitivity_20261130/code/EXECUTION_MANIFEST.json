@@ -1,0 +1,11 @@
+{
+  "scientific_protocol_sha256": "bc0700840a0980f4d87f1587361c3443cf619b7d0a945182d8cf0829d96a5f3a",
+  "code_sha256": {
+    "common.py": "69747b2a22bc74a226a25f4790f2d5cb2c42107781a6269b5058e839adad7b6d",
+    "core.py": "3c0f0ef17f59202d6d41d636bfbe0d6385feae43c0fc0e6d61feea2c2802be66",
+    "fit_member.py": "8c3b133b989d91e034b012cfa492e9be845e699e0584eff36b5b7ec4a1e27435",
+    "gate.py": "c9751f6c6b4f4cb9bcc9deaf4dd910fd644da0f9e9ce7e2e15a40183158980b2",
+    "scaled_sfs.py": "a432c551011f08dd26b5477e0db6fd7f4ec12c96f748293bf5a4402c6b84539c"
+  },
+  "phase": "actual_PC2_learning_gate"
+}

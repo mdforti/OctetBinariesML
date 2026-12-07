@@ -1,0 +1,247 @@
+{
+  "UTC": "2026-11-12T15:18:03.465748+00:00",
+  "scientific_protocol_sha256": "846d22430ce96804c7efcb1b2a71a96143e6ec455e05e6331fcf32b6b09e98bf",
+  "original_run_source_sha256": "5bc9aa7b8c7ddbc7a75b7bbf45d8b435f37274a27dd3838c2ab7db4dbde2819e",
+  "audit_launcher_sha256": "a62cdace632daa12ea4f91f40251e41efe87bfefc1cb7661b4775f5492d79984",
+  "original_worker_sha256": "a01ee2e5608b5f22d6409ee86c9103dfd7bd7cd74b0627e5ede7113223cc59bc",
+  "only_change": "Materialize post-fit cv_mse audit matrix in C order, identical to sklearn mean_test_score reduction order.",
+  "scientific_steps_unchanged": [
+    "SFS",
+    "GridSearchCV",
+    "chosen candidate",
+    "native final fit",
+    "prediction",
+    "validation calibration",
+    "pooling"
+  ],
+  "original_argmin": 26,
+  "sklearn_candidate": 9,
+  "corrected_argmin": 9,
+  "original_max_roundoff_difference": 6.938893903907228e-18,
+  "corrected_means_identical_to_sklearn": true,
+  "semantic_AST_changed_statements": 1,
+  "changed_assignment": "cv",
+  "D1_missing_members": 3781,
+  "all_completed_members_retained": true,
+  "execution_scope": "Elysium CPUs only; gate first, then missing-member recovery.",
+  "gate_job_id": "7207900",
+  "gate_verified": {
+    "passed": true,
+    "UTC": "2026-11-12T15:27:51.557393+00:00",
+    "gate_job_id": "7207900",
+    "candidate": 9,
+    "saved_CV_choice_reproduced": true,
+    "original_frozen_source_sha256": "5bc9aa7b8c7ddbc7a75b7bbf45d8b435f37274a27dd3838c2ab7db4dbde2819e",
+    "scientific_protocol_sha256": "846d22430ce96804c7efcb1b2a71a96143e6ec455e05e6331fcf32b6b09e98bf",
+    "audit_launcher_sha256": "a62cdace632daa12ea4f91f40251e41efe87bfefc1cb7661b4775f5492d79984"
+  },
+  "recovery_submission": {
+    "UTC": "2026-11-12T15:27:51.591537+00:00",
+    "job_id": "7207929",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "/home/kumarrn7/Projects/2025_octetbinaryiesml_orbital_cpu/sp_orbital_study/leakage_free_common33/code/elysium_orbital_recovery.sbatch"
+    ],
+    "nodes": 1,
+    "cpus": 96,
+    "gate": {
+      "passed": true,
+      "UTC": "2026-11-12T15:27:51.557393+00:00",
+      "gate_job_id": "7207900",
+      "candidate": 9,
+      "saved_CV_choice_reproduced": true,
+      "original_frozen_source_sha256": "5bc9aa7b8c7ddbc7a75b7bbf45d8b435f37274a27dd3838c2ab7db4dbde2819e",
+      "scientific_protocol_sha256": "846d22430ce96804c7efcb1b2a71a96143e6ec455e05e6331fcf32b6b09e98bf",
+      "audit_launcher_sha256": "a62cdace632daa12ea4f91f40251e41efe87bfefc1cb7661b4775f5492d79984"
+    },
+    "scientific_protocol_sha256": "846d22430ce96804c7efcb1b2a71a96143e6ec455e05e6331fcf32b6b09e98bf",
+    "missing_only": true
+  },
+  "original_diagnostic_sha256": "b43b18df812d778f9ee0a895593d5318aecdbc14fdef5437aa03050599aeed1e",
+  "gate_replay_note": "The repaired member is a fresh same-protocol fit on another CPU node; its CV last bits need not equal the original diagnostic.",
+  "balanced_recovery": {
+    "prepared": {
+      "UTC": "2026-11-12T15:55:55.330556+00:00",
+      "old_job_id": "7207929",
+      "old_job_final_state": "FAILED",
+      "clean_drain_failures": 0,
+      "completed_members_retained": 44611,
+      "missing_members": 3389,
+      "remaining_ensembles": 170,
+      "nodes": 10,
+      "cpus": 960,
+      "world_size": 20,
+      "rank_member_counts": [
+        140,
+        180,
+        180,
+        160,
+        160,
+        160,
+        160,
+        160,
+        160,
+        160,
+        160,
+        160,
+        160,
+        180,
+        180,
+        180,
+        180,
+        169,
+        200,
+        200
+      ],
+      "rank_ensemble_counts": [
+        7,
+        9,
+        9,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10
+      ],
+      "max_to_min_estimated_load": 1.00599600266489,
+      "tasks_sha256": "e085b4e9ab4821b9382d4d2ad9ce307cafd1848a82e7bced06623def9ca6f560",
+      "scientific_protocol_sha256": "846d22430ce96804c7efcb1b2a71a96143e6ec455e05e6331fcf32b6b09e98bf",
+      "disjoint_and_exhaustive": true
+    },
+    "jobs": [
+      {
+        "shard": 0,
+        "job_id": "7208011",
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=octsp_D1_b0",
+          "/home/kumarrn7/Projects/2025_octetbinaryiesml_orbital_cpu/sp_orbital_study/leakage_free_common33/code/elysium_orbital_balanced.sbatch",
+          "0"
+        ],
+        "UTC": "2026-11-12T15:55:55.364095+00:00"
+      },
+      {
+        "shard": 1,
+        "job_id": "7208017",
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=octsp_D1_b1",
+          "/home/kumarrn7/Projects/2025_octetbinaryiesml_orbital_cpu/sp_orbital_study/leakage_free_common33/code/elysium_orbital_balanced.sbatch",
+          "1"
+        ],
+        "UTC": "2026-11-12T16:00:22.475499+00:00"
+      },
+      {
+        "shard": 2,
+        "job_id": "7208018",
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=octsp_D1_b2",
+          "/home/kumarrn7/Projects/2025_octetbinaryiesml_orbital_cpu/sp_orbital_study/leakage_free_common33/code/elysium_orbital_balanced.sbatch",
+          "2"
+        ],
+        "UTC": "2026-11-12T16:00:22.511524+00:00"
+      },
+      {
+        "shard": 3,
+        "job_id": "7208019",
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=octsp_D1_b3",
+          "/home/kumarrn7/Projects/2025_octetbinaryiesml_orbital_cpu/sp_orbital_study/leakage_free_common33/code/elysium_orbital_balanced.sbatch",
+          "3"
+        ],
+        "UTC": "2026-11-12T16:00:22.544161+00:00"
+      },
+      {
+        "shard": 4,
+        "job_id": "7208020",
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=octsp_D1_b4",
+          "/home/kumarrn7/Projects/2025_octetbinaryiesml_orbital_cpu/sp_orbital_study/leakage_free_common33/code/elysium_orbital_balanced.sbatch",
+          "4"
+        ],
+        "UTC": "2026-11-12T16:00:22.577011+00:00"
+      },
+      {
+        "shard": 5,
+        "job_id": "7208021",
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=octsp_D1_b5",
+          "/home/kumarrn7/Projects/2025_octetbinaryiesml_orbital_cpu/sp_orbital_study/leakage_free_common33/code/elysium_orbital_balanced.sbatch",
+          "5"
+        ],
+        "UTC": "2026-11-12T16:00:22.613439+00:00"
+      },
+      {
+        "shard": 6,
+        "job_id": "7208022",
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=octsp_D1_b6",
+          "/home/kumarrn7/Projects/2025_octetbinaryiesml_orbital_cpu/sp_orbital_study/leakage_free_common33/code/elysium_orbital_balanced.sbatch",
+          "6"
+        ],
+        "UTC": "2026-11-12T16:00:22.648526+00:00"
+      },
+      {
+        "shard": 7,
+        "job_id": "7208023",
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=octsp_D1_b7",
+          "/home/kumarrn7/Projects/2025_octetbinaryiesml_orbital_cpu/sp_orbital_study/leakage_free_common33/code/elysium_orbital_balanced.sbatch",
+          "7"
+        ],
+        "UTC": "2026-11-12T16:00:22.683589+00:00"
+      },
+      {
+        "shard": 8,
+        "job_id": "7208024",
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=octsp_D1_b8",
+          "/home/kumarrn7/Projects/2025_octetbinaryiesml_orbital_cpu/sp_orbital_study/leakage_free_common33/code/elysium_orbital_balanced.sbatch",
+          "8"
+        ],
+        "UTC": "2026-11-12T16:00:22.718149+00:00"
+      },
+      {
+        "shard": 9,
+        "job_id": "7208025",
+        "command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=octsp_D1_b9",
+          "/home/kumarrn7/Projects/2025_octetbinaryiesml_orbital_cpu/sp_orbital_study/leakage_free_common33/code/elysium_orbital_balanced.sbatch",
+          "9"
+        ],
+        "UTC": "2026-11-12T16:00:22.756165+00:00"
+      }
+    ]
+  }
+}

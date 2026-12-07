@@ -1,0 +1,15 @@
+Final adopted D1 common33 KRR ensemble
+Compounds: 82; outer train/test: 73/9; member fitting/calibration: 65/8; tuning train/validation: 52/13.
+All nine feature levels, 150 original splits, 20 members. One SFS list per member
+is learned on fitting compounds before the ten fixed-feature tuning holdouts.
+The common candidate grid is code/KRR_GRID.json: 9 RBF +24 polynomial =33.
+No standardization. Kernel and imputer definitions are unchanged.
+The current weighting core is validation_calibrated_query_precision, version1.
+Each member's own held-out calibration labels determine c_j. For a query x,
+w_j(x) is normalized 1/(c_j*u_j(x)); no query target is used. No70/30 weighting.
+The shared README defines every term, equations, interpretation and references.
+All negative R2 outcomes are retained. Performance SD uses ddof=0; PFI SD uses
+ddof=1 after averaging the twenty permutations within a split. Existing overlapping
+development splits are not fresh independent confirmation; D2 is a historical
+subset. Correlated member errors and uncertainty coverage are not established by
+the reliability rule. See ../provenance/COMMON_GRID_VERIFIED.json for the verified adoption.

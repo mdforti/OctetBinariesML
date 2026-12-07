@@ -1,0 +1,17 @@
+{
+  "job_id": "7160810",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--nodes=1",
+    "--ntasks=1",
+    "--cpus-per-task=4",
+    "--time=00:30:00",
+    "--job-name=octet_gate",
+    "--output=/lustre/kumarrn7/octet_orbital_common33_20261110/logs/gate-%j.out",
+    "/home/kumarrn7/Projects/2025_octetbinaryiesml_orbital_cpu/sp_orbital_study/leakage_free_common33/code/elysium_orbital_cpu.sbatch",
+    "gate"
+  ],
+  "stderr": "",
+  "submitted_UTC": "2026-11-10T20:22:06.114841+00:00"
+}

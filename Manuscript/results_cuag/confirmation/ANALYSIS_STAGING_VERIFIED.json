@@ -1,0 +1,8 @@
+{
+  "staged": "/lustre/kumarrn7/octet_cuag_confirmation_20261124/code",
+  "hashes": {
+    "collect_cuag_confirmation.py": "58b19008388d47d577f0d5f1518c3a88aa9d743505c62d64c590a009282efd69",
+    "collect_cuag_confirmation.sbatch": "8ed757385f37ba832e4849c1c03c641f910c72564a611c1b41622d639de27c82",
+    "reweight_cuag_members.py": "14ff19d3c085dbc3c6f5ff7134b1a08c58c42f49230a9bbcd32e66e31632a5c8"
+  }
+}

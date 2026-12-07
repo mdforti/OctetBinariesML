@@ -1,0 +1,32 @@
+{
+  "gate": {
+    "passed": true,
+    "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee",
+    "job_id": "7418778",
+    "UTC": "2026-11-24T12:52:30.721341+00:00",
+    "checks": [
+      {
+        "dataset": "D1",
+        "level": 4,
+        "original_member_reproduced": true,
+        "seconds": 10.504896899999949
+      },
+      {
+        "dataset": "D2",
+        "level": 6,
+        "original_member_reproduced": true,
+        "seconds": 27.845243506999395
+      },
+      {
+        "dataset": "D1",
+        "level": 4,
+        "fresh_split": 0,
+        "member": 0,
+        "spawned_worker_verified": true,
+        "fresh_selection_and_compact_replay": true
+      }
+    ]
+  },
+  "accounting": "7418778|COMPLETED|0:0|00:00:55|1\n7418778.batch|COMPLETED|0:0|00:00:55|1\n7418778.extern|COMPLETED|0:0|00:00:55|1\n",
+  "queue_empty": true
+}

@@ -1,0 +1,329 @@
+{
+  "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+  "UTC": "2026-11-17T20:52:29.732164+00:00",
+  "archives": [
+    {
+      "kind": "KRR",
+      "dataset": "D1",
+      "level": 0,
+      "archive": "models/D1/main/level_00.h5",
+      "archive_sha256": "1caeb2f488b7d3cc3f1dfd78804e284912794fa0ed1f877d54d6211bb6d8d045",
+      "bytes": 22400495,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D1",
+      "level": 1,
+      "archive": "models/D1/main/level_01.h5",
+      "archive_sha256": "8d4072190dd84b836b373575815783e2d7792acd9c99ca49a778a84b068b0b1a",
+      "bytes": 23123706,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D1",
+      "level": 2,
+      "archive": "models/D1/main/level_02.h5",
+      "archive_sha256": "d891aa965f5b94d50b32d0939a244114e3a2af09273dacec56e5a586b0854ca3",
+      "bytes": 23728790,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D1",
+      "level": 3,
+      "archive": "models/D1/main/level_03.h5",
+      "archive_sha256": "b16b3ae9e1b1e7ad3944c53afdf4f724c1882f5b58f1572d5304345a4b65d1fe",
+      "bytes": 24331511,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D1",
+      "level": 4,
+      "archive": "models/D1/main/level_04.h5",
+      "archive_sha256": "66471501e1faa11035fb486b6b9ab6a7cab00e562a7ef00521871d65d077730b",
+      "bytes": 24890311,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D1",
+      "level": 5,
+      "archive": "models/D1/main/level_05.h5",
+      "archive_sha256": "b754895c7d6638c35f3af1f1784b78518dc13c0f6aded3c6bd4c81bf826a50ef",
+      "bytes": 25526438,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D1",
+      "level": 6,
+      "archive": "models/D1/main/level_06.h5",
+      "archive_sha256": "73c7f0def84976fe8e9e92e59d7c98b8bad3fb6e8a8f046da9d3b93f4463bed1",
+      "bytes": 26126159,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D1",
+      "level": 7,
+      "archive": "models/D1/main/level_07.h5",
+      "archive_sha256": "d17d1e93ede4a78d318d2c0475061efc705182b0b060dbfd02bdae01513236bf",
+      "bytes": 26736767,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D1",
+      "level": 8,
+      "archive": "models/D1/main/level_08.h5",
+      "archive_sha256": "a208e0c46f169a0a1314f639a3c8099baaa16130095845ec7dd52434a5cde1fd",
+      "bytes": 27249610,
+      "variant": "main"
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D1",
+      "level": 0,
+      "archive": "models/D1/SISSO/level_00.h5",
+      "archive_sha256": "db05b5e50ae4cc7bc85c18b4b3af3e86ea182e7c824a7841eda008058e678ac6",
+      "bytes": 35910587
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D1",
+      "level": 1,
+      "archive": "models/D1/SISSO/level_01.h5",
+      "archive_sha256": "0b1d266930c608e2993b8ca2778df218b3bc59022682b0943a39ee741753f5f5",
+      "bytes": 37175493
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D1",
+      "level": 2,
+      "archive": "models/D1/SISSO/level_02.h5",
+      "archive_sha256": "495013ba8b379ae682609c20c4d8039ac32754472fce47f89fadbc3e5ab39d07",
+      "bytes": 38451119
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D1",
+      "level": 3,
+      "archive": "models/D1/SISSO/level_03.h5",
+      "archive_sha256": "425f44c952a821838085bedbe5617416515e4b936db0bc88baa6a1ff9e27c1f8",
+      "bytes": 38875635
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D1",
+      "level": 6,
+      "archive": "models/D1/SISSO/level_06.h5",
+      "archive_sha256": "cb336c3afb9a90b5281c7897c18c1f3ed9c380efab841cd9eac31b8be4e2e165",
+      "bytes": 40029241
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D1",
+      "level": 8,
+      "archive": "models/D1/SISSO/level_08.h5",
+      "archive_sha256": "088b471f23631fcc1980147ddb1003772ec503fb11f65f0671eb78fd0554955e",
+      "bytes": 40172308
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D1",
+      "level": 5,
+      "archive": "models/D1/SISSO/level_05.h5",
+      "archive_sha256": "4eea9e5759208b312e7398aa50a54d6781110f0cc95aa6fd1b2104a6c8f54e9f",
+      "bytes": 39600476
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D1",
+      "level": 4,
+      "archive": "models/D1/SISSO/level_04.h5",
+      "archive_sha256": "57a97495b7158ff0357400b1419c69a28bacae4a9dcacadd2c44ae6b899190ca",
+      "bytes": 39145988
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D1",
+      "level": 7,
+      "archive": "models/D1/SISSO/level_07.h5",
+      "archive_sha256": "2c0c66e1945b9798f9ee08dcffaad32d10a0b82daeb1d8bde192ba1aa0b3924b",
+      "bytes": 40079864
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D2",
+      "level": 0,
+      "archive": "models/D2/main/level_00.h5",
+      "archive_sha256": "97d62ba15636552cb773955e57ca8cf60244e1d18fe614c02191c6e1b57836c0",
+      "bytes": 21853100,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D2",
+      "level": 1,
+      "archive": "models/D2/main/level_01.h5",
+      "archive_sha256": "bbabaae498929b7895d92b0d27c4141657b0a0cce586827da192ceaed3579bb2",
+      "bytes": 22451175,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D2",
+      "level": 2,
+      "archive": "models/D2/main/level_02.h5",
+      "archive_sha256": "3b948e356e7d76fd00d8850aea947dd753069e6bc90ef4bcb921252be1767a7f",
+      "bytes": 23067090,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D2",
+      "level": 3,
+      "archive": "models/D2/main/level_03.h5",
+      "archive_sha256": "4eab5d0af941abe4e749c1086d3ded8def0a369412c673ed7053525665ae970a",
+      "bytes": 23614687,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D2",
+      "level": 4,
+      "archive": "models/D2/main/level_04.h5",
+      "archive_sha256": "9b09a0cb8572d7025a8d73dc6ff3d2c9a081fd1b2b709f50c7f791d61da256a3",
+      "bytes": 24191317,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D2",
+      "level": 5,
+      "archive": "models/D2/main/level_05.h5",
+      "archive_sha256": "6cab13f4f0bf8a7869ba4833ebee743ac935dceb389735cec7d74849da7e24c0",
+      "bytes": 24793543,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D2",
+      "level": 6,
+      "archive": "models/D2/main/level_06.h5",
+      "archive_sha256": "a03e7f32375f188ac00ff9de2cc1d14e207d0bd816c9c690484fc19c91e7c8a7",
+      "bytes": 25366029,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D2",
+      "level": 7,
+      "archive": "models/D2/main/level_07.h5",
+      "archive_sha256": "ce16012c59671545f606cb2502f4fa2cf58eec4e9dd5006ce1f6333cb7738483",
+      "bytes": 25974285,
+      "variant": "main"
+    },
+    {
+      "kind": "KRR",
+      "dataset": "D2",
+      "level": 8,
+      "archive": "models/D2/main/level_08.h5",
+      "archive_sha256": "d81831b8c9cd0455912b18edb6047475b8629e4ed85f998de1c4ef1e97824f8c",
+      "bytes": 26497118,
+      "variant": "main"
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D2",
+      "level": 1,
+      "archive": "models/D2/SISSO/level_01.h5",
+      "archive_sha256": "cc991b12af0219a63ae9fcc0e62348325b32f8785c092c7b26a375b4d63cd043",
+      "bytes": 36272807
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D2",
+      "level": 0,
+      "archive": "models/D2/SISSO/level_00.h5",
+      "archive_sha256": "9015658bd20d53eca7707b5979aabe417da32c4cddbacc6151b5178a07045a17",
+      "bytes": 34833513
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D2",
+      "level": 3,
+      "archive": "models/D2/SISSO/level_03.h5",
+      "archive_sha256": "374bd7ebcd3a52cd18939f0c9bb1f626d3d78d71cca6545484d9160764c075a5",
+      "bytes": 36886935
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D2",
+      "level": 5,
+      "archive": "models/D2/SISSO/level_05.h5",
+      "archive_sha256": "eb286e132d3b2da8ee94b9884ed512fdcd62ab4a0535d3b35a3211670642432e",
+      "bytes": 37447818
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D2",
+      "level": 6,
+      "archive": "models/D2/SISSO/level_06.h5",
+      "archive_sha256": "3613043412d617be5bf23a506f86adf230ebe4481cc5e261cb179572c358e54d",
+      "bytes": 37861584
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D2",
+      "level": 4,
+      "archive": "models/D2/SISSO/level_04.h5",
+      "archive_sha256": "220ea457d0431405130fbc7ba1ca3de556e5b415fcd43c1e6c005791da3ddf27",
+      "bytes": 37196376
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D2",
+      "level": 2,
+      "archive": "models/D2/SISSO/level_02.h5",
+      "archive_sha256": "dc3d467f43cdb6297d862dd178387356f2b9425b75ab12dbfb104adaa43146ed",
+      "bytes": 36735193
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D2",
+      "level": 8,
+      "archive": "models/D2/SISSO/level_08.h5",
+      "archive_sha256": "b612ac8a323aff1c75e4ec57b72048806a144ecb538c00348fa2893ceeb0c86c",
+      "bytes": 38127422
+    },
+    {
+      "kind": "SISSO",
+      "dataset": "D2",
+      "level": 7,
+      "archive": "models/D2/SISSO/level_07.h5",
+      "archive_sha256": "b54ffecf32369af22a415b4752d8ea7cd4ee431eedac25cca976a8a81b57416e",
+      "bytes": 37966701
+    }
+  ],
+  "expected_KRR_members": 54000,
+  "expected_native_SISSO_searches": 54000,
+  "expected_SISSO_dimensional_models": 108000,
+  "complete_outer_splits": 150,
+  "metrics": [
+    "MAE",
+    "RMSE",
+    "R2",
+    "MaxAE"
+  ],
+  "all_finite_outcomes_retained": true,
+  "split_SD": "population SD (ddof=0); overlapping development splits, not independent confidence intervals",
+  "new_fits": 0,
+  "new_SFS_searches": 0,
+  "new_parameter_searches": 0,
+  "error_floor_eV_squared": 1e-06,
+  "fixed70_30_used_in_production": false
+}

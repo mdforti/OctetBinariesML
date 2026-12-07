@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "matched_rows_independently_checked": 108000,
+  "twenty_member_ensembles_checked": 5400,
+  "source": "41b4bc98ae294eb2ef931c747cc1802ff56a6fae3b3422d6f1c98de925839d4b",
+  "code_sha256": "0f15cfef236d02a47a36aa5f2dca1c5cf44aacde92c354a18586df094e6544c9",
+  "outputs": {
+    "ENSEMBLE_PRIMARY_OVERLAP_BY_SPLIT.csv": "9511a38e8648c82cc01af7bc549480c1c8bf57f8bb8873f237e6a5429ae63e21",
+    "ENSEMBLE_PRIMARY_OVERLAP_BY_LEVEL.csv": "8738592741da07d918f832ccc90d2ccf437772b8dadd6f5021f3e8f192a40e82",
+    "FEATURE_VOCABULARY_BY_LEVEL.csv": "3afb0a00265ee6cb47c4a12e76363ec87a4f4210b887aac2559ba6bdd8d16b10",
+    "FEATURE_VOCABULARY_ALL_NINE.csv": "36e1f8a956b0b3bbac3dfb609a3a2efdc8ede27f19a39aa86dcae247639906dd",
+    "ENSEMBLE_PRIMARY_OVERLAP_ALL_NINE.csv": "6894825e6d86f298d36a5bf6ede5af009abbc56cca6ae552976c68618040e388"
+  },
+  "scope": "Set union across20 members, and vocabulary used anywhere across3000 or27000 models; unweighted selection, not predictive attribution"
+}

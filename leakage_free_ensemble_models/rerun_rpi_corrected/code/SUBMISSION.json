@@ -1,0 +1,174 @@
+{
+  "gate_job_id": "7219169",
+  "previous_gate_jobs": [
+    "7219087",
+    "7219142"
+  ],
+  "previous_gate_results": [
+    "Original40 reproduced; fixed JSON-to-array conversion in gate reconstruction",
+    "Original40 and corrected D1 reconstruction passed; replaced CUDA Kokkos runtime dependency with official CPU build"
+  ],
+  "scientific_protocol_sha256": "88a32dc646ef0a1dfcf229a6c948b5198974039cf9bcb4b6909b38cc3dfd939a",
+  "project": "/home/kumarrn7/Projects/2025_octetbinaryiesml_orbital_cpu",
+  "output": "/lustre/kumarrn7/octet_rpi_corrected_20261112",
+  "state": "complete",
+  "production_resource_cap": {
+    "jobs": 10,
+    "CPUs": 960
+  },
+  "gate_passed_UTC": "2026-11-12T23:15:12.805706+00:00",
+  "production_jobs": [
+    {
+      "dataset": "D1",
+      "shard": 0,
+      "job_id": "7219199",
+      "submitted_UTC": "2026-11-12T23:15:42.179589+00:00"
+    },
+    {
+      "dataset": "D1",
+      "shard": 1,
+      "job_id": "7219200",
+      "submitted_UTC": "2026-11-12T23:15:42.254780+00:00"
+    },
+    {
+      "dataset": "D1",
+      "shard": 2,
+      "job_id": "7219201",
+      "submitted_UTC": "2026-11-12T23:15:42.429638+00:00"
+    },
+    {
+      "dataset": "D1",
+      "shard": 3,
+      "job_id": "7219202",
+      "submitted_UTC": "2026-11-12T23:15:42.650269+00:00"
+    },
+    {
+      "dataset": "D1",
+      "shard": 4,
+      "job_id": "7219203",
+      "submitted_UTC": "2026-11-12T23:15:42.702022+00:00"
+    },
+    {
+      "dataset": "D2",
+      "shard": 0,
+      "job_id": "7219204",
+      "submitted_UTC": "2026-11-12T23:15:42.931714+00:00"
+    },
+    {
+      "dataset": "D2",
+      "shard": 1,
+      "job_id": "7219205",
+      "submitted_UTC": "2026-11-12T23:15:43.006581+00:00"
+    },
+    {
+      "dataset": "D2",
+      "shard": 2,
+      "job_id": "7219206",
+      "submitted_UTC": "2026-11-12T23:15:43.055489+00:00"
+    },
+    {
+      "dataset": "D2",
+      "shard": 3,
+      "job_id": "7219207",
+      "submitted_UTC": "2026-11-12T23:15:43.132729+00:00"
+    },
+    {
+      "dataset": "D2",
+      "shard": 4,
+      "job_id": "7219208",
+      "submitted_UTC": "2026-11-12T23:15:43.193071+00:00"
+    }
+  ],
+  "resource_limit": {
+    "jobs": 10,
+    "CPUs": 960
+  },
+  "nodes_per_job": 1,
+  "tasks_per_job": 2,
+  "CPUs_per_task": 48,
+  "KRR_members": 150000,
+  "native_SISSO_searches": 54000,
+  "SISSO_dimensions": [
+    2,
+    3
+  ],
+  "partition": "think_cpu_filler,fat_cpu_filler",
+  "checkpointed_filler_requeue": true,
+  "all_submitted": true,
+  "UTC": "2026-11-12T23:15:43.210883+00:00",
+  "monitor_pid": 2030441,
+  "first_checkpoint_verification": {
+    "verified_checkpoint_packages": 7,
+    "verified_completed_members": 91,
+    "records": [
+      {
+        "ensemble": {
+          "dataset": "D1",
+          "level": 8,
+          "split": 0,
+          "variant": "sp"
+        },
+        "completed_members": 20
+      },
+      {
+        "ensemble": {
+          "dataset": "D1",
+          "level": 8,
+          "split": 1,
+          "variant": "sp"
+        },
+        "completed_members": 19
+      },
+      {
+        "ensemble": {
+          "dataset": "D1",
+          "level": 8,
+          "split": 10,
+          "variant": "sp"
+        },
+        "completed_members": 17
+      },
+      {
+        "ensemble": {
+          "dataset": "D1",
+          "level": 8,
+          "split": 11,
+          "variant": "sp"
+        },
+        "completed_members": 19
+      },
+      {
+        "ensemble": {
+          "dataset": "D1",
+          "level": 8,
+          "split": 20,
+          "variant": "sp"
+        },
+        "completed_members": 7
+      },
+      {
+        "ensemble": {
+          "dataset": "D1",
+          "level": 8,
+          "split": 21,
+          "variant": "sp"
+        },
+        "completed_members": 8
+      },
+      {
+        "ensemble": {
+          "dataset": "D1",
+          "level": 8,
+          "split": 31,
+          "variant": "sp"
+        },
+        "completed_members": 1
+      }
+    ],
+    "reported_failures": 0
+  },
+  "completed_UTC": "2026-11-13T01:50:46.893848+00:00",
+  "SISSO_finished_ranks": 20,
+  "SISSO_failed_members": 0,
+  "analysis_completed": true
+}

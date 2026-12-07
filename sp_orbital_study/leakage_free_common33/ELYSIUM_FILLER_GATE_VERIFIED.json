@@ -1,0 +1,20 @@
+{
+  "job_id": "7163197",
+  "exit_code": "0:0",
+  "scientific_protocol_sha256": "846d22430ce96804c7efcb1b2a71a96143e6ec455e05e6331fcf32b6b09e98bf",
+  "checks": [
+    {
+      "dataset": "D1",
+      "members": 20,
+      "prediction_and_weight_roundtrip_exact": true,
+      "duplicate_import_skipped": true
+    },
+    {
+      "dataset": "D2",
+      "members": 20,
+      "prediction_and_weight_roundtrip_exact": true,
+      "duplicate_import_skipped": true
+    }
+  ],
+  "UTC": "2026-11-10T21:07:40.232582+00:00"
+}

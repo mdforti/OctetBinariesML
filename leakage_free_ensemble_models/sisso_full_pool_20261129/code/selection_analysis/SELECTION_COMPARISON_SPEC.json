@@ -1,0 +1,227 @@
+{
+  "question": "Does removing KRR-SFS preselection change selected SISSO primary features and symbolic descriptors?",
+  "created_UTC": "2026-11-30T12:41:28.945189+00:00",
+  "datasets": [
+    "D1",
+    "D2"
+  ],
+  "levels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "dimensions": [
+    2,
+    3
+  ],
+  "outer_splits": 150,
+  "members": 20,
+  "matched_model_pairs": 108000,
+  "archives": {
+    "with_sfs": {
+      "D1_L00": {
+        "path": "models/D1/SISSO/level_00.h5",
+        "sha256": "db05b5e50ae4cc7bc85c18b4b3af3e86ea182e7c824a7841eda008058e678ac6"
+      },
+      "D1_L01": {
+        "path": "models/D1/SISSO/level_01.h5",
+        "sha256": "0b1d266930c608e2993b8ca2778df218b3bc59022682b0943a39ee741753f5f5"
+      },
+      "D1_L02": {
+        "path": "models/D1/SISSO/level_02.h5",
+        "sha256": "495013ba8b379ae682609c20c4d8039ac32754472fce47f89fadbc3e5ab39d07"
+      },
+      "D1_L03": {
+        "path": "models/D1/SISSO/level_03.h5",
+        "sha256": "425f44c952a821838085bedbe5617416515e4b936db0bc88baa6a1ff9e27c1f8"
+      },
+      "D1_L06": {
+        "path": "models/D1/SISSO/level_06.h5",
+        "sha256": "cb336c3afb9a90b5281c7897c18c1f3ed9c380efab841cd9eac31b8be4e2e165"
+      },
+      "D1_L08": {
+        "path": "models/D1/SISSO/level_08.h5",
+        "sha256": "088b471f23631fcc1980147ddb1003772ec503fb11f65f0671eb78fd0554955e"
+      },
+      "D1_L05": {
+        "path": "models/D1/SISSO/level_05.h5",
+        "sha256": "4eea9e5759208b312e7398aa50a54d6781110f0cc95aa6fd1b2104a6c8f54e9f"
+      },
+      "D1_L04": {
+        "path": "models/D1/SISSO/level_04.h5",
+        "sha256": "57a97495b7158ff0357400b1419c69a28bacae4a9dcacadd2c44ae6b899190ca"
+      },
+      "D1_L07": {
+        "path": "models/D1/SISSO/level_07.h5",
+        "sha256": "2c0c66e1945b9798f9ee08dcffaad32d10a0b82daeb1d8bde192ba1aa0b3924b"
+      },
+      "D2_L01": {
+        "path": "models/D2/SISSO/level_01.h5",
+        "sha256": "cc991b12af0219a63ae9fcc0e62348325b32f8785c092c7b26a375b4d63cd043"
+      },
+      "D2_L00": {
+        "path": "models/D2/SISSO/level_00.h5",
+        "sha256": "9015658bd20d53eca7707b5979aabe417da32c4cddbacc6151b5178a07045a17"
+      },
+      "D2_L03": {
+        "path": "models/D2/SISSO/level_03.h5",
+        "sha256": "374bd7ebcd3a52cd18939f0c9bb1f626d3d78d71cca6545484d9160764c075a5"
+      },
+      "D2_L05": {
+        "path": "models/D2/SISSO/level_05.h5",
+        "sha256": "eb286e132d3b2da8ee94b9884ed512fdcd62ab4a0535d3b35a3211670642432e"
+      },
+      "D2_L06": {
+        "path": "models/D2/SISSO/level_06.h5",
+        "sha256": "3613043412d617be5bf23a506f86adf230ebe4481cc5e261cb179572c358e54d"
+      },
+      "D2_L04": {
+        "path": "models/D2/SISSO/level_04.h5",
+        "sha256": "220ea457d0431405130fbc7ba1ca3de556e5b415fcd43c1e6c005791da3ddf27"
+      },
+      "D2_L02": {
+        "path": "models/D2/SISSO/level_02.h5",
+        "sha256": "dc3d467f43cdb6297d862dd178387356f2b9425b75ab12dbfb104adaa43146ed"
+      },
+      "D2_L08": {
+        "path": "models/D2/SISSO/level_08.h5",
+        "sha256": "b612ac8a323aff1c75e4ec57b72048806a144ecb538c00348fa2893ceeb0c86c"
+      },
+      "D2_L07": {
+        "path": "models/D2/SISSO/level_07.h5",
+        "sha256": "b54ffecf32369af22a415b4752d8ea7cd4ee431eedac25cca976a8a81b57416e"
+      }
+    },
+    "without_sfs": {
+      "D1_L00": {
+        "path": "D1/models/level_00.h5",
+        "sha256": "8d130e8a5fe2e22c2cfeef353bf28f3aff4814d43f1976012ec6e836ab5682a9"
+      },
+      "D1_L01": {
+        "path": "D1/models/level_01.h5",
+        "sha256": "58fd7726a7d2522b651a61f430a3b8d8e6e07fc026037591b471f3dc1c830b40"
+      },
+      "D1_L02": {
+        "path": "D1/models/level_02.h5",
+        "sha256": "48a606cb358f1c7e9433d46ec7c351b17223ea429841620f95e68462f0983dd8"
+      },
+      "D1_L03": {
+        "path": "D1/models/level_03.h5",
+        "sha256": "22a873b961c4a4122305ec0ccd2025ae09c2109bf24241a10c716f1711f301df"
+      },
+      "D1_L04": {
+        "path": "D1/models/level_04.h5",
+        "sha256": "ac0653507b11e20d7898ee0240ab93cef0d336c1a368cfb06df44bc4650edcea"
+      },
+      "D1_L05": {
+        "path": "D1/models/level_05.h5",
+        "sha256": "5c665d935ab2b57f7272a79ecb9fa25ff0d74f916d5759786e9a3b9cd4e68bee"
+      },
+      "D1_L06": {
+        "path": "D1/models/level_06.h5",
+        "sha256": "59a84a1becf773c056b308fa3e37b48851231023189b2a01f81db3c80b2d6e8e"
+      },
+      "D1_L07": {
+        "path": "D1/models/level_07.h5",
+        "sha256": "65c4f852ad3730c0b83fca4b646591c417cb13faf8b1c0c6924515271859395d"
+      },
+      "D1_L08": {
+        "path": "D1/models/level_08.h5",
+        "sha256": "c3a472041bbc48256dd2d0397f09e72c54ba5df181baebd038d23d9a5f8dd3ae"
+      },
+      "D2_L00": {
+        "path": "D2/models/level_00.h5",
+        "sha256": "20a55f7bbc7f320855099169536a2f9074a96eabd9f49bea08bb8965d2292b7f"
+      },
+      "D2_L01": {
+        "path": "D2/models/level_01.h5",
+        "sha256": "ee6a45fd651bd54cc34cd8c3182afdb49948fc423c180bd52b32f1487f726be5"
+      },
+      "D2_L02": {
+        "path": "D2/models/level_02.h5",
+        "sha256": "e17295bceb9e5fdb5f0e48a4329dcce0252dc14948c0ebee8203e3399f446a29"
+      },
+      "D2_L03": {
+        "path": "D2/models/level_03.h5",
+        "sha256": "a5e1edfaeec5cd150c72e9e2fe53638f71d512fabe84d04c0bd87236a060778d"
+      },
+      "D2_L04": {
+        "path": "D2/models/level_04.h5",
+        "sha256": "b20a10f5e14b97366f126ff8dd74725dac8f717a3e174ee63d3022394f9724be"
+      },
+      "D2_L05": {
+        "path": "D2/models/level_05.h5",
+        "sha256": "027b4a061e53046215655a252c7744ddf71683bdc4fed34de93ff8cd41a49c1b"
+      },
+      "D2_L06": {
+        "path": "D2/models/level_06.h5",
+        "sha256": "eb43c716be1aba9915753cd4867990016108e6504efe84df391c56510427c343"
+      },
+      "D2_L07": {
+        "path": "D2/models/level_07.h5",
+        "sha256": "e2880e2a31c16d763f6732f0fc86e31cad76a247d9e518531ec6cf30d75e76cb"
+      },
+      "D2_L08": {
+        "path": "D2/models/level_08.h5",
+        "sha256": "5f200090cfa2dd434309574117fb46ee02cae2a69a60dfaa6d30d7a8c682efbd"
+      }
+    }
+  },
+  "protocol_sha256": {
+    "with_sfs": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+    "without_sfs": "05d4edb5e11de59a53e79434c3c1974643247d78e7f1058ce33d0244dee6506f"
+  },
+  "r_pi_formula": "abs(r_p_A-r_s_A)+abs(r_p_B-r_s_B)",
+  "native_parameters": {
+    "data_file": "data.csv",
+    "property_key": "energy_diff",
+    "desc_dim": 3,
+    "n_sis_select": 100,
+    "max_leaves": 4,
+    "max_rung": 2,
+    "calc_type": "regression",
+    "min_abs_feat_val": 1e-05,
+    "max_abs_feat_val": 100000000.0,
+    "n_residual": 10,
+    "n_models_store": 1,
+    "n_rung_generate": 1,
+    "n_rung_store": 0,
+    "leave_out_frac": 0.0,
+    "leave_out_inds": [],
+    "verbose": false,
+    "opset": [
+      "add",
+      "sub",
+      "abs_diff",
+      "mult",
+      "div",
+      "inv",
+      "abs",
+      "exp",
+      "log",
+      "sq",
+      "cb",
+      "sqrt",
+      "cbrt",
+      "neg_exp"
+    ]
+  },
+  "native_parameters_source": "leakage_free_ensemble_models/D1/SISSO/code/trial_common.py",
+  "native_parameters_source_sha256": "ae6382397f13ad93f8c945de28aa8fda639b71bb6edebacd246d22be954967e0",
+  "feature_labels_source": ".revision_worktrees/cuag_adopt_20261124/Manuscript/code/rpi_feature_labels.py",
+  "feature_labels_sha256": "7da4cdde421ae6c7d58e6c49d5bfae8c1b46cca1bb01b866576659c9948140fe",
+  "primary_frequency": "Count each primary feature once per selected symbolic term; denominator 3000*dimension at each level",
+  "member_overlap": "Jaccard of sets of primaries in all selected member terms; exact primary-set equality also retained",
+  "symbolic_overlap": "Canonical operator trees with actual primary names; operand sorting for add,mult,absolute difference only; term order ignored; no general algebraic equivalence claimed",
+  "eligibility": "All candidate primaries of the fixed level; report screened availability separately from actual SISSO use; nine-level pooled means zero-fill ineligible levels",
+  "scope": "Selection frequency and stability; no predictive or causal importance claim; no query-weight attribution",
+  "inference": "Descriptive paired comparisons on overlapping original development splits; no independence/significance claim",
+  "new_model_fits": 0,
+  "paper_assets_changed": false
+}

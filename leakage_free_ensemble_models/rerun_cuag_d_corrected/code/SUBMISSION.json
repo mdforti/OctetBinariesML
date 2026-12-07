@@ -1,0 +1,84 @@
+{
+  "scientific_protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+  "gate_job_id": "7298948",
+  "gate_passed_UTC": "2026-11-17T20:18:22.119989+00:00",
+  "production_jobs": [
+    {
+      "dataset": "D1",
+      "shard": 0,
+      "job_id": "7298974",
+      "submitted_UTC": "2026-11-17T20:18:49.421631+00:00"
+    },
+    {
+      "dataset": "D1",
+      "shard": 1,
+      "job_id": "7298975",
+      "submitted_UTC": "2026-11-17T20:18:49.458167+00:00"
+    },
+    {
+      "dataset": "D1",
+      "shard": 2,
+      "job_id": "7298976",
+      "submitted_UTC": "2026-11-17T20:18:49.492524+00:00"
+    },
+    {
+      "dataset": "D1",
+      "shard": 3,
+      "job_id": "7298977",
+      "submitted_UTC": "2026-11-17T20:18:49.526348+00:00"
+    },
+    {
+      "dataset": "D1",
+      "shard": 4,
+      "job_id": "7298978",
+      "submitted_UTC": "2026-11-17T20:18:49.578367+00:00"
+    },
+    {
+      "dataset": "D2",
+      "shard": 0,
+      "job_id": "7298979",
+      "submitted_UTC": "2026-11-17T20:18:49.611989+00:00"
+    },
+    {
+      "dataset": "D2",
+      "shard": 1,
+      "job_id": "7298980",
+      "submitted_UTC": "2026-11-17T20:18:49.651723+00:00"
+    },
+    {
+      "dataset": "D2",
+      "shard": 2,
+      "job_id": "7298981",
+      "submitted_UTC": "2026-11-17T20:18:49.686425+00:00"
+    },
+    {
+      "dataset": "D2",
+      "shard": 3,
+      "job_id": "7298982",
+      "submitted_UTC": "2026-11-17T20:18:49.720617+00:00"
+    },
+    {
+      "dataset": "D2",
+      "shard": 4,
+      "job_id": "7298983",
+      "submitted_UTC": "2026-11-17T20:18:49.755129+00:00"
+    }
+  ],
+  "resource_limit": {
+    "jobs": 10,
+    "CPUs": 960
+  },
+  "nodes_per_job": 1,
+  "tasks_per_job": 2,
+  "CPUs_per_task": 48,
+  "KRR_members": 54000,
+  "native_SISSO_searches": 54000,
+  "SISSO_dimensions": [
+    2,
+    3
+  ],
+  "partition": "think_cpu_filler,fat_cpu_filler",
+  "checkpointed_filler_requeue": true,
+  "all_submitted": true,
+  "UTC": "2026-11-17T20:18:49.757000+00:00"
+}

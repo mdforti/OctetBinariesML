@@ -1,0 +1,217 @@
+{
+  "UTC": "2026-11-29T11:10:13.565188+00:00",
+  "protocol_sha256": "4215fa3bec3beb4e18445db2baed85029d40cf8e96d6e98e300acbb8a1ba7167",
+  "plotting_functions_source_sha256": "f5c42d3eca17798de7c36bef7e22a3b4366a330454bf97f04d270704c099060f",
+  "plotting": "Original orbital notebook draw_metric/style_axis, publication-size layout.",
+  "uncertainty": "Population SD across overlapping development splits, not an independent confidence interval.",
+  "manuscript_inputs_are_paired": true,
+  "main_paper_models_unchanged": true,
+  "datasets": {
+    "D1": {
+      "MAE": {
+        "sp_better_levels": 4,
+        "sp_minus_avg_mean_by_level": {
+          "1": -0.003063724235150065,
+          "2": -0.008194904025650738,
+          "3": -0.00991065338818705,
+          "4": 0.009319934661739434,
+          "5": 0.0026515414935829296,
+          "6": 0.001574974459344773,
+          "7": 3.865204631764189e-05,
+          "8": -0.001320044804703102
+        },
+        "paired_difference_SD_by_level": {
+          "1": 0.024639090323830718,
+          "2": 0.02476504201027323,
+          "3": 0.03108461200262145,
+          "4": 0.05737156428104118,
+          "5": 0.04543422908083147,
+          "6": 0.034783967697908494,
+          "7": 0.041320399712573765,
+          "8": 0.04624703605031619
+        }
+      },
+      "RMSE": {
+        "sp_better_levels": 4,
+        "sp_minus_avg_mean_by_level": {
+          "1": 0.00255027981432364,
+          "2": -0.019020144128138662,
+          "3": -0.022372395486679388,
+          "4": 0.032571848432812356,
+          "5": 0.01074901162568894,
+          "6": 0.006485115921516747,
+          "7": -0.0016591761920653556,
+          "8": -0.0036208751893105507
+        },
+        "paired_difference_SD_by_level": {
+          "1": 0.054093618258686346,
+          "2": 0.06533919934179458,
+          "3": 0.08316457986298473,
+          "4": 0.16764349405708315,
+          "5": 0.13090297121782468,
+          "6": 0.10057950145257426,
+          "7": 0.12244246462148865,
+          "8": 0.13461511747388394
+        }
+      },
+      "R2": {
+        "sp_better_levels": 4,
+        "sp_minus_avg_mean_by_level": {
+          "1": -0.04100923734829303,
+          "2": 0.13101620956695956,
+          "3": 0.19058556625094755,
+          "4": -0.5868422860402056,
+          "5": -0.21569663359097585,
+          "6": -0.04698467975822636,
+          "7": 0.039493946349937185,
+          "8": 0.19474911588497484
+        },
+        "paired_difference_SD_by_level": {
+          "1": 0.41066877717940264,
+          "2": 0.5628374596481309,
+          "3": 1.008057629121877,
+          "4": 3.0158498351747465,
+          "5": 1.8287627840866214,
+          "6": 1.5248656267414544,
+          "7": 1.4440738070633463,
+          "8": 2.4117828421955756
+        }
+      },
+      "MaxAE": {
+        "sp_better_levels": 4,
+        "sp_minus_avg_mean_by_level": {
+          "1": 0.016499032461138798,
+          "2": -0.055989291739055154,
+          "3": -0.06592200871548339,
+          "4": 0.10335027657020096,
+          "5": 0.03457380762506185,
+          "6": 0.022308489436929962,
+          "7": -0.004335053239580453,
+          "8": -0.00894936656689147
+        },
+        "paired_difference_SD_by_level": {
+          "1": 0.16177180163123825,
+          "2": 0.2034348731589853,
+          "3": 0.2545182297351918,
+          "4": 0.5070349074989735,
+          "5": 0.39844963504326986,
+          "6": 0.31092296485129,
+          "7": 0.3738713790447956,
+          "8": 0.4091801188979018
+        }
+      }
+    },
+    "D2": {
+      "MAE": {
+        "sp_better_levels": 6,
+        "sp_minus_avg_mean_by_level": {
+          "1": -0.0005608413306277848,
+          "2": 0.0033774890729583833,
+          "3": -0.003104231443404707,
+          "4": -0.002593362762797004,
+          "5": 1.0827758038289697e-05,
+          "6": -0.0023591354207885104,
+          "7": -0.0015445717546996582,
+          "8": -0.0007312464300746414
+        },
+        "paired_difference_SD_by_level": {
+          "1": 0.01431512701301995,
+          "2": 0.016299041957217562,
+          "3": 0.014195995235531653,
+          "4": 0.01391526567443266,
+          "5": 0.018606555447925166,
+          "6": 0.01765742914122814,
+          "7": 0.016526840817641202,
+          "8": 0.01991724469848014
+        }
+      },
+      "RMSE": {
+        "sp_better_levels": 4,
+        "sp_minus_avg_mean_by_level": {
+          "1": 0.0057366910477137985,
+          "2": 0.009350594164283164,
+          "3": -0.003910459274937871,
+          "4": -0.0018599097840201354,
+          "5": 0.0018369458410784478,
+          "6": -0.0023561511815615313,
+          "7": -0.00015914674910254102,
+          "8": 0.0003990253427864444
+        },
+        "paired_difference_SD_by_level": {
+          "1": 0.027175597101292758,
+          "2": 0.02703812896706782,
+          "3": 0.022409634972556096,
+          "4": 0.02234677332571635,
+          "5": 0.035880597778777674,
+          "6": 0.03436703765449593,
+          "7": 0.03165527227021301,
+          "8": 0.037700215749961956
+        }
+      },
+      "R2": {
+        "sp_better_levels": 6,
+        "sp_minus_avg_mean_by_level": {
+          "1": -0.03257121151429942,
+          "2": -0.024874878482005373,
+          "3": 0.0114425367508644,
+          "4": 0.013422745452091458,
+          "5": 0.0033770324484383735,
+          "6": 0.019347549360140517,
+          "7": 0.01152650085841957,
+          "8": 0.0010961486391883883
+        },
+        "paired_difference_SD_by_level": {
+          "1": 0.1234679447228461,
+          "2": 0.11745430445832547,
+          "3": 0.06847479332244355,
+          "4": 0.07528737560426699,
+          "5": 0.10147092635252868,
+          "6": 0.1282000173858794,
+          "7": 0.12138370415910363,
+          "8": 0.10346949980868336
+        }
+      },
+      "MaxAE": {
+        "sp_better_levels": 3,
+        "sp_minus_avg_mean_by_level": {
+          "1": 0.02508093816878173,
+          "2": 0.027458514002568518,
+          "3": -0.008352768769623637,
+          "4": -0.0016860291650498901,
+          "5": 0.0069330883319023845,
+          "6": -0.003143742886735085,
+          "7": 0.002281113841331415,
+          "8": 0.0016723682138173397
+        },
+        "paired_difference_SD_by_level": {
+          "1": 0.07903756594466507,
+          "2": 0.07126415815767352,
+          "3": 0.061649644087462464,
+          "4": 0.0606159126676834,
+          "5": 0.10283690118654766,
+          "6": 0.09916641875354537,
+          "7": 0.08928304071270345,
+          "8": 0.10457899238278622
+        }
+      }
+    }
+  },
+  "input_sha256": {
+    "feature_checks/cuag_d_onsite/orbital/analysis/D1/results/PER_SPLIT_METRICS.csv": "eb7217df87087812a881a14fc328c276398da9ca5478eb0b05cbac82af614ca2",
+    "feature_checks/cuag_d_onsite/orbital/analysis/D1/results/ALL_METRICS.csv": "2635615ddef07b8b968b7b4e495906f18fdace0011cbf70c774101ec969c0fee",
+    "feature_checks/cuag_d_onsite/orbital/analysis/D1/results/PAIRED_SP_MINUS_AVG.csv": "4e59d31a36f25da005ca18335feb21332c12eac819e5e94c669a1eb80b433858",
+    "feature_checks/cuag_d_onsite/orbital/analysis/D1/results/FINAL_AUDIT.json": "976653f22031bdbe9c0f9ce34a60d6ca14e327b3293ab2081cfb94abe0cc5c99",
+    "feature_checks/cuag_d_onsite/orbital/analysis/D2/results/PER_SPLIT_METRICS.csv": "e2e4c1abfb26b13590a17e9f8d0d78c9589ce7c7d795b12cffba2b93ec1f7fbd",
+    "feature_checks/cuag_d_onsite/orbital/analysis/D2/results/ALL_METRICS.csv": "4f78c1989eb297b33a363348e97ed2562cd43afce672bc8b9f6bb7ec3d737832",
+    "feature_checks/cuag_d_onsite/orbital/analysis/D2/results/PAIRED_SP_MINUS_AVG.csv": "62f7fbcc545ccb6ae563e552a0309767d7ac9bbe77c7f76040718644a345ca9b",
+    "feature_checks/cuag_d_onsite/orbital/analysis/D2/results/FINAL_AUDIT.json": "1135f5efa191f7c7bdfbc53badf6e8bc14be687ee513065b28b71c56665ec4f1",
+    "sp_orbital_study/sp_vs_averaged_results.ipynb": "f5c42d3eca17798de7c36bef7e22a3b4366a330454bf97f04d270704c099060f"
+  },
+  "generated_artifacts": {
+    "feature_checks/cuag_d_onsite/orbital/analysis/D1/plots/orbital_resolution_paper_format.pdf": "3e5e9f95da1f4445d08968dca0532920c7bc59378fe7ccab1e003639153d131c",
+    "feature_checks/cuag_d_onsite/orbital/analysis/D1/tables/orbital_test_metrics.tex": "01018d2a0cf57c8d33359f245d2f053f2c5c340f2fc41dfb27139e7e0768bbc6",
+    "feature_checks/cuag_d_onsite/orbital/analysis/D2/plots/orbital_resolution_paper_format.pdf": "bfd2b400dcfff8395a2140abc81c197fc48ce34bf0e005a0ae5394db93be2e65",
+    "feature_checks/cuag_d_onsite/orbital/analysis/D2/tables/orbital_test_metrics.tex": "dad320eabc354d575d96f1ddce70202d9fc6f8a1227e379f54554d206987af3b"
+  },
+  "generator_sha256": "66e039940663d90587449a349f9f944aca2aa61f1490a5de7b04d7c47279ed15"
+}

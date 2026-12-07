@@ -1,0 +1,48 @@
+{
+  "created_UTC": "2026-11-30T14:02:55.163139+00:00",
+  "question": "Do current SFS-selected features remain correlated, and how does that constrain KRR PFI interpretation?",
+  "source_protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+  "datasets": [
+    "D1",
+    "D2"
+  ],
+  "levels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "outer_splits": 150,
+  "members": 20,
+  "member_scope": "Member fitting compounds only:65 forD1,63 forD2; actual selected columns",
+  "ensemble_scope": "Outer-training compounds only:73 forD1,70 forD2; union of member selections",
+  "metrics": [
+    "Pearson",
+    "Spearman_average_ties"
+  ],
+  "primary_abs_correlation_flag": 0.9,
+  "sensitivity_abs_correlation_flag": 0.8,
+  "near_constant_l2_tolerance": "centered L2<=1e-12*max(1,max_abs_column)",
+  "correlation_denominator": "Only co-selected or co-used pairs with nonconstant columns; show co-occurrence separately",
+  "pair_quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "rank_diagnostic": "SVD of centered unit-population-SD selected nonconstant matrix; rank tolerance=max(shape)*float64eps*smax; entropy effective rank uses squared singular values",
+  "grouping": "For each outer split independently:complete linkage on1-absoluteSpearman, cut0.1, actual selected union; constants remain singleton; exact memberships identified by hash",
+  "PFI": "Reuse saved outer-test MAE-increase arrays,20 common seeded permutations; absent-feature PFI iszero; compare all saved means and selection counts",
+  "contingent_group_PFI": "If correlations recur, evaluate frozen full ensemble with each training-defined group jointly permuted; keep calibration fixed and recompute query weights; record exact varying groups and occurrence denominators",
+  "thresholds_chosen_without_inspecting_new_results": true,
+  "units": "Correlations and rank are unitless; PFI in eV/atom",
+  "new_model_fits": 0,
+  "new_SFS_searches": 0,
+  "independent_sample_inference": false,
+  "claim_scope": "Descriptive dependence and reliance of fitted models; no causal identification or unique physical feature credit",
+  "manuscript_changes": false
+}

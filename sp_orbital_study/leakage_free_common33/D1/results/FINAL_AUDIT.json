@@ -1,0 +1,26 @@
+{
+  "dataset": "D1",
+  "UTC": "2026-11-12T16:16:03.058459+00:00",
+  "protocol_sha256": "846d22430ce96804c7efcb1b2a71a96143e6ec455e05e6331fcf32b6b09e98bf",
+  "completed_new_members": 48000,
+  "completed_new_ensembles": 2400,
+  "new_AtomF_fits": 0,
+  "analysis_source_sha256": "2831330bdf3962df2da747eb2f6601ef614a4edf7fee903b5c6058cc29659d23",
+  "plotting_functions_source_sha256": "f5c42d3eca17798de7c36bef7e22a3b4366a330454bf97f04d270704c099060f",
+  "every_member_calibration_and_parameter_choice_replayed": true,
+  "cross_platform_calibration_replay_tolerance": {
+    "rtol": 1e-06,
+    "atol": 1e-10,
+    "stored_scales_predictions_and_weights_unchanged": true
+  },
+  "all_outer_compound_and_member_partitions_checked": true,
+  "all150_ensemble_metrics_and_weights_replayed_per_arm_level": true,
+  "uncertainty_display": "Population SD across existing150 development splits; not a confidence interval for independent repetitions.",
+  "AtomicF_control": {
+    "source": "leakage_free_ensemble_models/D1/results/PER_SPLIT_METRICS.csv",
+    "source_sha256": "1a97fea25df4fe28ad55156a7977ab7092933b29d1e36336bbcbe73c6cedc6fc",
+    "all150_atomic_control_predictions_replayed": true
+  },
+  "manuscript_updated": false,
+  "interpretation": "Paired avg/sp share saved orbital BOP runs. The main-paper averaged descriptors differ and remain unchanged."
+}

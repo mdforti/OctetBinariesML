@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "dataset": "D1",
+      "method": "KRR",
+      "dimension": null,
+      "level": 4,
+      "split": 0,
+      "maximum_prediction_difference": 1.082661738038837e-12
+    },
+    {
+      "dataset": "D1",
+      "method": "SISSO",
+      "dimension": 2,
+      "level": 4,
+      "split": 0,
+      "maximum_prediction_difference": 0.0
+    },
+    {
+      "dataset": "D1",
+      "method": "SISSO",
+      "dimension": 3,
+      "level": 4,
+      "split": 0,
+      "maximum_prediction_difference": 0.0
+    },
+    {
+      "dataset": "D2",
+      "method": "KRR",
+      "dimension": null,
+      "level": 6,
+      "split": 0,
+      "maximum_prediction_difference": 2.6309510126054647e-13
+    },
+    {
+      "dataset": "D2",
+      "method": "SISSO",
+      "dimension": 2,
+      "level": 6,
+      "split": 0,
+      "maximum_prediction_difference": 0.0
+    },
+    {
+      "dataset": "D2",
+      "method": "SISSO",
+      "dimension": 3,
+      "level": 6,
+      "split": 0,
+      "maximum_prediction_difference": 0.0
+    }
+  ],
+  "no_new_fits": true,
+  "no_outer_targets_in_query": true
+}

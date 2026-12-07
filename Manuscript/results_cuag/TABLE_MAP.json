@@ -1,0 +1,17 @@
+{
+  "tab:all_metrics_D1": "all_metrics_D1.tex",
+  "tab:sisso_metrics_D1_2D": "sisso_metrics_D1_2D.tex",
+  "tab:sisso_metrics_D1_3D": "sisso_metrics_D1_3D.tex",
+  "tab:all_metrics_D2": "all_metrics_D2.tex",
+  "tab:sisso_metrics_D2_2D": "sisso_metrics_D2_2D.tex",
+  "tab:sisso_metrics_D2_3D": "sisso_metrics_D2_3D.tex",
+  "tab:failingD1splits": "negative_R2.tex",
+  "tab:r3_positive_sensitivity": "positive_sensitivity.tex",
+  "tab:r3_worst_cases": "worst_cases.tex",
+  "tab:sisso_positive": "sisso_positive_sensitivity.tex",
+  "tab:sisso_worst": "sisso_worst_cases.tex",
+  "tab:four_compounds": "four_compounds.tex",
+  "tab:sign_errors": "sign_errors.tex",
+  "tab:r3_common_grid": "common_grid.tex",
+  "tab:sisso_3D_examples": "sisso_3D_examples.tex"
+}

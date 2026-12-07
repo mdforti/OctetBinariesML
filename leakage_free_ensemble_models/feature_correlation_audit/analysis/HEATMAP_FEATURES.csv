@@ -1,0 +1,37 @@
+dataset,level,display_rank,feature,label
+D1,4,1,Diff_RS_ZB_a_3_ave,Δa3 (avg)
+D1,4,2,IP_A (eV_IP),IP_A
+D1,4,3,Val_elec_A,Val_elec_A
+D1,4,4,Diff_RS_ZB_b_1_min,Δb1 (min)
+D1,4,5,E_HOMO_A (eV),E_HOMO_A
+D1,4,6,IP_B (eV_IP),IP_B
+D1,4,7,Diff_RS_ZB_a_3_max,Δa3 (max)
+D1,4,8,Diff_RS_ZB_b_2_max,Δb2 (max)
+D1,4,9,Diff_RS_ZB_b_2_ave,Δb2 (avg)
+D1,4,10,Diff_RS_ZB_b_1_ave,Δb1 (avg)
+D1,4,11,Diff_RS_ZB_b_1_max,Δb1 (max)
+D1,4,12,r_sigma,r_sigma
+D1,4,13,EA_A (eV_IP),EA_A
+D1,4,14,Diff_RS_ZB_b_2_min,Δb2 (min)
+D1,4,15,E_LUMO_B (eV),E_LUMO_B
+D1,4,16,Ratio_RS_ZB_a_2_max,ratio a2 (max)
+D1,4,17,E_HOMO_B (eV),E_HOMO_B
+D1,4,18,Val_elec_B,Val_elec_B
+D2,6,1,Diff_RS_ZB_a_3_ave,Δa3 (avg)
+D2,6,2,IP_A (eV_IP),IP_A
+D2,6,3,Val_elec_A,Val_elec_A
+D2,6,4,IP_B (eV_IP),IP_B
+D2,6,5,Diff_RS_ZB_a_1_min,Δa1 (min)
+D2,6,6,Diff_RS_ZB_b_1_min,Δb1 (min)
+D2,6,7,E_HOMO_A (eV),E_HOMO_A
+D2,6,8,Diff_RS_ZB_a_3_max,Δa3 (max)
+D2,6,9,E_HOMO_B (eV),E_HOMO_B
+D2,6,10,EN_B,EN_B
+D2,6,11,Diff_RS_ZB_b_1_ave,Δb1 (avg)
+D2,6,12,Diff_RS_ZB_b_1_max,Δb1 (max)
+D2,6,13,Diff_RS_ZB_a_2_max,Δa2 (max)
+D2,6,14,r_p_A,r_p_A
+D2,6,15,Val_elec_B,Val_elec_B
+D2,6,16,EA_A (eV_IP),EA_A
+D2,6,17,period_B (unitless),period_B
+D2,6,18,E_LUMO_B (eV),E_LUMO_B

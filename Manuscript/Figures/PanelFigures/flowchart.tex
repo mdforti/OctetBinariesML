@@ -1,0 +1,109 @@
+% Standalone panel figure: KRR-ensemble ML architecture flowchart (leakage-free protocol).
+% Revised 2026-11-09 for the referee round: every member selects its own features on its
+% member fitting set. 2026-11-28: SFS feeds two side-by-side branches, KRR (left) and SISSO (right).
+% Built to flowchart.pdf by the Manuscript Makefile and imported into main.tex
+% via \includegraphics{PanelsFigures/flowchart.pdf}.
+\documentclass[border=5pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, shapes.multipart, arrows.meta, positioning, calc, fit}
+
+\newcommand{\fT}[1]{{\color{red}\bfseries #1}}
+\newcommand{\fB}[1]{{\color{blue!65!black}\bfseries #1}}
+
+% Single knobs for node spacing: change \hgap once to adjust ALL left/right gaps,
+% change \vgap once to adjust ALL below/above gaps.
+\newcommand{\hgap}{1cm}
+\newcommand{\halfhgap}{0.5cm}
+\newcommand{\vgap}{0.5cm}
+% Vertical drop from etrain to htune. It must leave room for the wide sub-split box
+% that sits between them, i.e. \ssgap = 2*\vgap + (height of the sub-split box).
+\newcommand{\ssgap}{2.6cm}
+% SISSO box geometry. Its height is derived: it spans htune.north down to trainkrr.south,
+% shortened at BOTH ends by \sissoinset. Raise \sissoinset to make the box less tall
+% (0cm = flush with the two KRR boxes). It cannot shrink below its own text height.
+\newcommand{\sissoinset}{0.7cm}
+\newcommand{\sissowidth}{3.4cm}
+
+\begin{document}
+\begin{tikzpicture}[
+    fbox/.style={rounded corners=4pt, draw, line width=1pt, align=center,
+                 text width=4.5cm, inner sep=1pt, minimum height=1.5cm, font=\scriptsize},
+    boxblue/.style={fbox, fill=blue!12, draw=blue!60},
+    boxorange/.style={fbox, fill=orange!16, draw=orange!85},
+    boxgreen/.style={fbox, fill=green!16, draw=green!55!black},
+    boxyellow/.style={fbox, fill=yellow!22, draw=orange!60!yellow},
+    % SISSO branch: fixed-height box (no longer sized by \fit).
+    boxsisso/.style={rounded corners=4pt, draw=orange!60!yellow, fill=yellow!22,
+                 align=center, inner sep=4pt, text width=4.5cm,
+                 minimum height=1.5cm, font=\scriptsize, line width=1pt},
+    decision/.style={diamond, aspect=2, draw, line width=1pt, fill=green!22,
+                 draw=green!55!black, align=center, inner sep=1pt,
+                 text width=2.2cm, font=\scriptsize},
+    flow/.style={-{Latex[length=2.6mm]}, line width=1pt},
+    lbl/.style={font=\scriptsize\bfseries, text=red, inner sep=2pt},
+    % descriptive (non-decision) arrow label
+    plabel/.style={font=\scriptsize\bfseries, text=blue!65!black, inner sep=2pt, align=center},
+]
+    \node[boxblue]                            (dataset)  {\fT{Dataset}\\ \fB{D1: 82 / D2: 78 compounds}};
+    \node[boxorange, anchor=west ] (ecv) at ($(dataset.east)+(3*\hgap, 0)$)     {\fT{Outer splits}\\ \fT{ShuffleSplit: 150 splits}\\ \fB{Outer test set: 10\%}};
+    \node[boxgreen,  right=\hgap of ecv]      (split)    {\fT{Outer split $i$}\\ \fB{Outer training set: 73/70}\\ \fB{Outer test set: 9/8}};
+
+    \node[boxorange, anchor=west] (etrain) at ($(split.east)+(3*\hgap, 0)$)  {\fT{Ensemble of 20 members}\\ \fB{built from the outer training set only}}; %(subsplit |- split)
+
+    \node[boxgreen, anchor=north] (subsplit) at ($(etrain.south)-(0, 2*\vgap)$) {\fT{Member $j$}\\ \fB{random 90:10 resample}\\ \fB{member fitting set: 65/63}\\ \fB{member validation set: 8/7}}; %fit={(ssSW) (ssNE)}
+
+    \node[boxyellow, anchor=north] (sfs) at ($(subsplit.south)+(0, -2*\vgap)$)
+        {\fT{Feature selection (SFS)}\\ \fB{on the member fitting set}\\ \fB{scored by 10-fold CV}};
+    \node[boxyellow, anchor=north east] (htune) at ($(sfs.south)+(-\halfhgap,-2*\vgap)$)
+        {\fT{Hyperparameter tuning}\\ \fB{grid search on 10 random}\\ \fB{80:20 tuning folds (52/50 fit, 13 score)}};
+
+    \node[boxyellow, anchor=north]    (trainkrr) at ($(htune.south)+(0,-2*\vgap)$) {\fT{Refit KRR member $j$}\\ \fB{on the full member fitting set;}\\ \fB{its errors on the member}\\ \fB{validation set calibrate}\\ \fB{its predictive variance}};
+    % --- bottom row (right to left) ---
+    \node[decision,  left=\hgap of trainkrr]  (ready)    {\fT{All 20 \\ members ready?}}; %KRR
+    \node[boxorange,  text width=5.5cm, anchor=east]  (emp) at ($(ready.west)-(\hgap, 0)$)  {\fT{Ensemble prediction}\\ \fB{compound-dependent weights:\\ each member weighted by the inverse\\ of its expected squared error}};
+
+
+%    \path (emp.west) -- node[pos=0.5] (midempsis) {} (sisso.west) ;
+    \path (htune.east) -- node[pos=0.5] (midtrain) {} (trainkrr.east)  ;
+    \node[boxsisso, anchor=west] (sisso) at ($(htune.east)+(\halfhgap, 0) $) {\fT{SISSO member $j$}\\ \fB{primary features:}\\ \fB{SFS selection of member $j$;}\\ \fB{fitted on the member fitting set}};
+
+    %\node[boxorange, text width=5.5cm, anchor=east]  (cem) at ($(midempsis)+(-2*\hgap, 0)$) {\fT{Compute Ensemble Metrics}\\ \fB{Get ensemble predictions on 8\\ testing samples and calculate \\R2\_score, MSE, RMSE}};
+    \node[boxorange, text width=5.5cm, inner sep=0.5mm, anchor=west]  (cem) at (dataset.west |- emp.west) {\fT{Score the finished ensemble}\\ \fB{predict the outer test set and\\ calculate R\textsuperscript{2}, MAE, RMSE}};
+
+    \node[decision]    (done)  at ($(cem.north |- subsplit.west) + (3.5*\hgap, 0)$)   {\fT{All 150 splits completed?}};
+    \node[boxblue, anchor=west, text width=3.25cm] (final) at ($(done.west -| dataset.west)$) {\fT{Final results}\\ \fB{mean and std.\ over all 150 splits}};
+
+    % --- arrows ---
+    \draw[flow] (dataset)  -- node[plabel,above]{featurization} (ecv);
+    \draw[flow] (ecv)      -- (split);
+    \draw[flow] (split)    -- (etrain);
+    \draw[flow] (etrain)   -- (subsplit);
+    % KRR branch is fed by the sub-split; SISSO is fed directly by "For Single Split"
+    % (it never sees the sub-split), routed over the top to reach the right-hand column.
+    \draw[flow] (subsplit.south) -- (sfs.north);
+    % SFS feeds both branches with square (elbow) arrows from one branch point below it (as in RK's f5e39cb142)
+    \coordinate (sfsbranch) at ($(sfs.south)-(0,\vgap)$);
+    \draw[flow] (sfs.south) -- (sfsbranch) -| (htune.north);
+    \coordinate (sissofeed) at ($(split.south)-(0,0.6cm)$);
+    \draw[flow] (sfsbranch) -| (sisso.north);
+    % KRR branch
+    \draw[flow] (htune)    -- (trainkrr);
+    \draw[flow] (trainkrr) -- (ready);
+    % SISSO branch rejoins at the same 20-model check: down, left below the bottom row,
+    % then up into ready. The turning point is tied to ready.south, so it stays clear
+    % of the row whatever \sissoinset does to sisso.south.
+    %\coordinate (sissoret) at ($(ready.south)+(0,-2*\vgap)$);
+%    \draw[flow] (sisso.south) |- (sissoret) -- (ready.south);
+    \draw[flow] (ready.west)    -- node[lbl,above]{(Yes)} (emp.east);
+    \draw[flow] (emp.west)      -- ($(cem.east)$);
+    \draw[flow] (sisso.south) |- ($(ready.south)-(0, \vgap)$) -| ($(ready.south)$);
+    % vertical - horizontal - vertical: up out of cem, jog across at mid-height, up into done
+    \draw[flow] (cem.north) -- ($(cem.north)!0.5!(cem.north |- done.south)$) -| (done.south);
+    \draw[flow] (done)     -- node[lbl,above]{(Yes)} (final);
+    % feedback loops
+    \draw[flow] (done.east) -| node[lbl,pos=0.25,above]{(No)} ($(split.south)!0.7!(split.south west)$);
+    % vertical - right - vertical - right staircase from ready up into subsplit
+    \coordinate (rsmid) at ($(ready.north)!0.5!(subsplit.west)$);
+    \draw[flow] (ready.north) |- node[pos=0.6, lbl, above]{(No)} (subsplit.west);
+\end{tikzpicture}
+\end{document}

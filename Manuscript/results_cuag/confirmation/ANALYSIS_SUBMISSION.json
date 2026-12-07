@@ -1,0 +1,35 @@
+{
+  "UTC": "2026-11-24T13:06:01.120366+00:00",
+  "state": "submitted",
+  "protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee",
+  "CPUs": 1,
+  "depends_afterok": [
+    "7418780",
+    "7418781",
+    "7418782",
+    "7418783",
+    "7418784",
+    "7418785",
+    "7418786",
+    "7418787",
+    "7418788",
+    "7418789"
+  ],
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--partition=think_cpu_filler,fat_cpu_filler",
+    "--account=drautrmy_0001",
+    "--qos=normal",
+    "--time=03:00:00",
+    "--dependency=afterok:7418780:7418781:7418782:7418783:7418784:7418785:7418786:7418787:7418788:7418789",
+    "--output=/lustre/kumarrn7/octet_cuag_confirmation_20261124/logs/%x_%j.out",
+    "/lustre/kumarrn7/octet_cuag_confirmation_20261124/code/collect_cuag_confirmation.sbatch"
+  ],
+  "maximum_verified_walltime": "03:00:00",
+  "collector_sha256": "58b19008388d47d577f0d5f1518c3a88aa9d743505c62d64c590a009282efd69",
+  "returncode": 0,
+  "stdout": "7418936\n",
+  "stderr": "",
+  "job_id": "7418936"
+}

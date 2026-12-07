@@ -1,0 +1,6 @@
+{
+  "job_id": "7228726",
+  "CPUs": 32,
+  "no_new_fits": true,
+  "output": "/lustre/kumarrn7/octet_rpi_corrected_20261112/analysis"
+}

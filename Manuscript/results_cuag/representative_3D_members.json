@@ -1,0 +1,1358 @@
+[
+  {
+    "coefficient_order": "symbolic terms, then intercept",
+    "coefficients": [
+      0.09179971434548603,
+      0.01884956582250623,
+      -0.002925894877001318,
+      0.5699209074228051
+    ],
+    "dimension": 3,
+    "domain_policy": "fixed_native_feature_domains_v1",
+    "expression_units": [
+      "AA * eV",
+      "AA * eV",
+      "eV"
+    ],
+    "expressions": [
+      "((f3 + f1) * (f5 / f7))",
+      "((f4 * f2) * (f7^2))",
+      "((f7 * f2) * (f6^3))"
+    ],
+    "features": [
+      "IP_A (eV_IP)",
+      "E_HOMO_A (eV)",
+      "IP_B (eV_IP)",
+      "E_LUMO_B (eV)",
+      "r_pi",
+      "r_sigma",
+      "EN_A",
+      "Val_elec_A"
+    ],
+    "fit_compounds": [
+      "GeSi",
+      "SnGe",
+      "CuI",
+      "BaSe",
+      "SrS",
+      "RbI",
+      "MgTe",
+      "Si2",
+      "SrSe",
+      "InSb",
+      "KF",
+      "GeC",
+      "ZnTe",
+      "BeTe",
+      "CsCl",
+      "CsF",
+      "CsBr",
+      "SnC",
+      "BeSe",
+      "CaO",
+      "RbCl",
+      "NaI",
+      "KI",
+      "CuF",
+      "BP",
+      "CdS",
+      "BaTe",
+      "NaBr",
+      "LiCl",
+      "CdTe",
+      "GaSb",
+      "AlP",
+      "MgSe",
+      "SrTe",
+      "BeO",
+      "ZnSe",
+      "SiC",
+      "AlN",
+      "BSb",
+      "AgF",
+      "GaN",
+      "CaTe",
+      "ZnO",
+      "NaF",
+      "MgO",
+      "SnSn",
+      "BeS",
+      "Ge2",
+      "CuCl",
+      "KBr",
+      "CaSe",
+      "CuBr",
+      "RbBr",
+      "BaO",
+      "SnSi",
+      "RbF",
+      "SrO",
+      "ZnS",
+      "CdSe",
+      "BN",
+      "AgCl",
+      "InP",
+      "BAs",
+      "CdO",
+      "C2"
+    ],
+    "fixed70_30_used": false,
+    "input_signature": "ab93292a952bb8f1e1555d35c4f82d424da307231f59c69ce81b54a64c3fdd91",
+    "mapping": [
+      {
+        "feature": "IP_A (eV_IP)",
+        "sisso_name": "f0",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_HOMO_A (eV)",
+        "sisso_name": "f1",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "IP_B (eV_IP)",
+        "sisso_name": "f2",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_LUMO_B (eV)",
+        "sisso_name": "f3",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "r_pi",
+        "sisso_name": "f4",
+        "source_unit": "angstrom",
+        "unit": "AA"
+      },
+      {
+        "feature": "r_sigma",
+        "sisso_name": "f5",
+        "source_unit": "angstrom",
+        "unit": "AA"
+      },
+      {
+        "feature": "EN_A",
+        "sisso_name": "f6",
+        "source_unit": "dimensionless",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Val_elec_A",
+        "sisso_name": "f7",
+        "source_unit": "dimensionless",
+        "unit": "unitless"
+      }
+    ],
+    "postfix": [
+      "3|1|add|5|7|div|mult",
+      "4|2|mult|7|sq|mult",
+      "7|2|mult|6|cb|mult"
+    ],
+    "primary_domains": [
+      {
+        "feature": "IP_A (eV_IP)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f0",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_HOMO_A (eV)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f1",
+        "unit": "eV"
+      },
+      {
+        "feature": "IP_B (eV_IP)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f2",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_LUMO_B (eV)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f3",
+        "unit": "eV"
+      },
+      {
+        "feature": "r_pi",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f4",
+        "unit": "AA"
+      },
+      {
+        "feature": "r_sigma",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f5",
+        "unit": "AA"
+      },
+      {
+        "feature": "EN_A",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f6",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Val_elec_A",
+        "maximum": 100000000.0,
+        "minimum": 1e-05,
+        "native_domain": "[1e-05; 1e+08]",
+        "positive_by_definition": true,
+        "sisso_name": "f7",
+        "unit": "unitless"
+      }
+    ],
+    "query_dependent_weights": true,
+    "source_native_model_sha256": "300c7943fb260f7ba772cc80af23b13b7f5979032a271c65a322d5e1cca7d2b4",
+    "target_units": "eV/atom",
+    "validation_compounds": [
+      "InN",
+      "AgI",
+      "MgS",
+      "NaCl",
+      "LiI",
+      "BaS",
+      "AlSb",
+      "GaP"
+    ],
+    "validation_predictions": [
+      0.3379768599792109,
+      0.14403508352766492,
+      -0.19129642445182582,
+      -0.24302259627012512,
+      0.08019267410731001,
+      -0.302046343822598,
+      0.09822984968159026,
+      0.24288148900552325
+    ],
+    "weighting": "validation_calibrated_query_precision",
+    "dataset": "D1",
+    "level": 0,
+    "split": 0,
+    "member": 0
+  },
+  {
+    "coefficient_order": "symbolic terms, then intercept",
+    "coefficients": [
+      0.02671048711665655,
+      1.892019788272655,
+      -0.04070950536197833,
+      -0.6028285878511414
+    ],
+    "dimension": 3,
+    "domain_policy": "fixed_native_feature_domains_v1",
+    "expression_units": [
+      "eV",
+      "AA^-1",
+      "eV^2"
+    ],
+    "expressions": [
+      "((f13 - f2) + (f13 + f3))",
+      "((exp(-1.0 * f9)) / (f7 * f0))",
+      "((f11 + f10) * (|f18 - f10|))"
+    ],
+    "features": [
+      "r_s_A",
+      "E_HOMO_A (eV)",
+      "IP_B (eV_IP)",
+      "E_HOMO_B (eV)",
+      "E_LUMO_B (eV)",
+      "r_pi",
+      "r_sigma",
+      "Val_elec_A",
+      "Val_elec_B",
+      "Ratio_RS_ZB_a_2_ave",
+      "Diff_RS_ZB_a_3_ave",
+      "Diff_RS_ZB_b_1_ave",
+      "Ratio_RS_ZB_a_2_max",
+      "Diff_RS_ZB_a_4_max",
+      "Ratio_RS_ZB_a_4_max",
+      "Diff_RS_ZB_b_1_max",
+      "Ratio_RS_ZB_b_2_max",
+      "Diff_RS_ZB_b_1_min",
+      "Diff_RS_ZB_b_2_min",
+      "Ratio_RS_ZB_b_2_min"
+    ],
+    "fit_compounds": [
+      "GeSi",
+      "SnGe",
+      "CuI",
+      "BaSe",
+      "SrS",
+      "RbI",
+      "MgTe",
+      "Si2",
+      "SrSe",
+      "InSb",
+      "KF",
+      "GeC",
+      "ZnTe",
+      "BeTe",
+      "CsCl",
+      "CsF",
+      "CsBr",
+      "SnC",
+      "BeSe",
+      "CaO",
+      "RbCl",
+      "NaI",
+      "KI",
+      "CuF",
+      "BP",
+      "CdS",
+      "BaTe",
+      "NaBr",
+      "LiCl",
+      "CdTe",
+      "GaSb",
+      "AlP",
+      "MgSe",
+      "SrTe",
+      "BeO",
+      "ZnSe",
+      "SiC",
+      "AlN",
+      "BSb",
+      "AgF",
+      "GaN",
+      "CaTe",
+      "ZnO",
+      "NaF",
+      "MgO",
+      "SnSn",
+      "BeS",
+      "Ge2",
+      "CuCl",
+      "KBr",
+      "CaSe",
+      "CuBr",
+      "RbBr",
+      "BaO",
+      "SnSi",
+      "RbF",
+      "SrO",
+      "ZnS",
+      "CdSe",
+      "BN",
+      "AgCl",
+      "InP",
+      "BAs",
+      "CdO",
+      "C2"
+    ],
+    "fixed70_30_used": false,
+    "input_signature": "ba0fb31cefe974cd9eb2fc81c5100d380cda20640067c5e197d1e97f48476d8d",
+    "mapping": [
+      {
+        "feature": "r_s_A",
+        "sisso_name": "f0",
+        "source_unit": "angstrom",
+        "unit": "AA"
+      },
+      {
+        "feature": "E_HOMO_A (eV)",
+        "sisso_name": "f1",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "IP_B (eV_IP)",
+        "sisso_name": "f2",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_HOMO_B (eV)",
+        "sisso_name": "f3",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_LUMO_B (eV)",
+        "sisso_name": "f4",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "r_pi",
+        "sisso_name": "f5",
+        "source_unit": "angstrom",
+        "unit": "AA"
+      },
+      {
+        "feature": "r_sigma",
+        "sisso_name": "f6",
+        "source_unit": "angstrom",
+        "unit": "AA"
+      },
+      {
+        "feature": "Val_elec_A",
+        "sisso_name": "f7",
+        "source_unit": "dimensionless",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Val_elec_B",
+        "sisso_name": "f8",
+        "source_unit": "dimensionless",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Ratio_RS_ZB_a_2_ave",
+        "sisso_name": "f9",
+        "source_unit": "dimensionless",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Diff_RS_ZB_a_3_ave",
+        "sisso_name": "f10",
+        "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+        "unit": "eV"
+      },
+      {
+        "feature": "Diff_RS_ZB_b_1_ave",
+        "sisso_name": "f11",
+        "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+        "unit": "eV"
+      },
+      {
+        "feature": "Ratio_RS_ZB_a_2_max",
+        "sisso_name": "f12",
+        "source_unit": "dimensionless",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Diff_RS_ZB_a_4_max",
+        "sisso_name": "f13",
+        "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+        "unit": "eV"
+      },
+      {
+        "feature": "Ratio_RS_ZB_a_4_max",
+        "sisso_name": "f14",
+        "source_unit": "dimensionless",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Diff_RS_ZB_b_1_max",
+        "sisso_name": "f15",
+        "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+        "unit": "eV"
+      },
+      {
+        "feature": "Ratio_RS_ZB_b_2_max",
+        "sisso_name": "f16",
+        "source_unit": "dimensionless",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Diff_RS_ZB_b_1_min",
+        "sisso_name": "f17",
+        "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+        "unit": "eV"
+      },
+      {
+        "feature": "Diff_RS_ZB_b_2_min",
+        "sisso_name": "f18",
+        "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+        "unit": "eV"
+      },
+      {
+        "feature": "Ratio_RS_ZB_b_2_min",
+        "sisso_name": "f19",
+        "source_unit": "dimensionless",
+        "unit": "unitless"
+      }
+    ],
+    "postfix": [
+      "13|2|sub|13|3|add|add",
+      "9|nexp|7|0|mult|div",
+      "11|10|add|18|10|abd|mult"
+    ],
+    "primary_domains": [
+      {
+        "feature": "r_s_A",
+        "maximum": 100000000.0,
+        "minimum": 1e-05,
+        "native_domain": "[1e-05; 1e+08]",
+        "positive_by_definition": true,
+        "sisso_name": "f0",
+        "unit": "AA"
+      },
+      {
+        "feature": "E_HOMO_A (eV)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f1",
+        "unit": "eV"
+      },
+      {
+        "feature": "IP_B (eV_IP)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f2",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_HOMO_B (eV)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f3",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_LUMO_B (eV)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f4",
+        "unit": "eV"
+      },
+      {
+        "feature": "r_pi",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f5",
+        "unit": "AA"
+      },
+      {
+        "feature": "r_sigma",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f6",
+        "unit": "AA"
+      },
+      {
+        "feature": "Val_elec_A",
+        "maximum": 100000000.0,
+        "minimum": 1e-05,
+        "native_domain": "[1e-05; 1e+08]",
+        "positive_by_definition": true,
+        "sisso_name": "f7",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Val_elec_B",
+        "maximum": 100000000.0,
+        "minimum": 1e-05,
+        "native_domain": "[1e-05; 1e+08]",
+        "positive_by_definition": true,
+        "sisso_name": "f8",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Ratio_RS_ZB_a_2_ave",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f9",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Diff_RS_ZB_a_3_ave",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f10",
+        "unit": "eV"
+      },
+      {
+        "feature": "Diff_RS_ZB_b_1_ave",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f11",
+        "unit": "eV"
+      },
+      {
+        "feature": "Ratio_RS_ZB_a_2_max",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f12",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Diff_RS_ZB_a_4_max",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f13",
+        "unit": "eV"
+      },
+      {
+        "feature": "Ratio_RS_ZB_a_4_max",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f14",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Diff_RS_ZB_b_1_max",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f15",
+        "unit": "eV"
+      },
+      {
+        "feature": "Ratio_RS_ZB_b_2_max",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f16",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Diff_RS_ZB_b_1_min",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f17",
+        "unit": "eV"
+      },
+      {
+        "feature": "Diff_RS_ZB_b_2_min",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f18",
+        "unit": "eV"
+      },
+      {
+        "feature": "Ratio_RS_ZB_b_2_min",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f19",
+        "unit": "unitless"
+      }
+    ],
+    "query_dependent_weights": true,
+    "source_native_model_sha256": "789093814defa1b6057f7ba4fc738120e896b71963f9cbf019b73ae4057d6a95",
+    "target_units": "eV/atom",
+    "validation_compounds": [
+      "InN",
+      "AgI",
+      "MgS",
+      "NaCl",
+      "LiI",
+      "BaS",
+      "AlSb",
+      "GaP"
+    ],
+    "validation_predictions": [
+      0.1542177158873248,
+      0.08527952645682113,
+      -0.07659353959585824,
+      -0.1650872705395937,
+      -0.01601852359365552,
+      -0.3168475994850297,
+      0.17340608962334214,
+      0.38924157184060915
+    ],
+    "weighting": "validation_calibrated_query_precision",
+    "dataset": "D1",
+    "level": 4,
+    "split": 0,
+    "member": 0
+  },
+  {
+    "coefficient_order": "symbolic terms, then intercept",
+    "coefficients": [
+      0.01705001590220542,
+      0.06857452885412021,
+      -0.09577297231368327,
+      -0.03412413114816659
+    ],
+    "dimension": 3,
+    "domain_policy": "fixed_native_feature_domains_v1",
+    "expression_units": [
+      "eV^3",
+      "AA^-0.5 * eV",
+      "AA^-3 * eV"
+    ],
+    "expressions": [
+      "((f4 - f3) * (f7 * f4))",
+      "((f7 + f2) / sqrt(f1))",
+      "((f4 + f2) / (f0^3))"
+    ],
+    "features": [
+      "r_s_A",
+      "r_d_A",
+      "IP_A (eV_IP)",
+      "E_HOMO_A (eV)",
+      "E_LUMO_A (eV)",
+      "EA_B (eV_IP)",
+      "IP_B (eV_IP)",
+      "E_LUMO_B (eV)",
+      "EN_A"
+    ],
+    "fit_compounds": [
+      "NaF",
+      "BaO",
+      "GaP",
+      "BeSe",
+      "CdSe",
+      "SnC",
+      "ZnS",
+      "CuI",
+      "CsF",
+      "AlSb",
+      "CuCl",
+      "ZnTe",
+      "BaS",
+      "InSb",
+      "BSb",
+      "SnSi",
+      "RbI",
+      "CdO",
+      "InN",
+      "CaTe",
+      "BAs",
+      "AlAs",
+      "ZnO",
+      "BeTe",
+      "Si2",
+      "GeC",
+      "InP",
+      "GaSb",
+      "SiC",
+      "KI",
+      "LiF",
+      "GaN",
+      "MgSe",
+      "RbF",
+      "BaTe",
+      "LiI",
+      "CdS",
+      "CuF",
+      "SrS",
+      "CdTe",
+      "SrO",
+      "AgI",
+      "NaI",
+      "MgO",
+      "InAs",
+      "CuBr",
+      "RbBr",
+      "KBr",
+      "SrSe",
+      "MgS",
+      "AgCl",
+      "BaSe",
+      "KF",
+      "CsI",
+      "MgTe",
+      "RbCl",
+      "CsCl",
+      "ZnSe",
+      "GeSi",
+      "CaS",
+      "CsBr",
+      "SrTe",
+      "CaSe"
+    ],
+    "fixed70_30_used": false,
+    "input_signature": "1a7f07daee42b5b58a40829650b24459403b236e241e15bb73d65e8bb3c6be1b",
+    "mapping": [
+      {
+        "feature": "r_s_A",
+        "sisso_name": "f0",
+        "source_unit": "angstrom",
+        "unit": "AA"
+      },
+      {
+        "feature": "r_d_A",
+        "sisso_name": "f1",
+        "source_unit": "angstrom",
+        "unit": "AA"
+      },
+      {
+        "feature": "IP_A (eV_IP)",
+        "sisso_name": "f2",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_HOMO_A (eV)",
+        "sisso_name": "f3",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_LUMO_A (eV)",
+        "sisso_name": "f4",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "EA_B (eV_IP)",
+        "sisso_name": "f5",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "IP_B (eV_IP)",
+        "sisso_name": "f6",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_LUMO_B (eV)",
+        "sisso_name": "f7",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "EN_A",
+        "sisso_name": "f8",
+        "source_unit": "dimensionless",
+        "unit": "unitless"
+      }
+    ],
+    "postfix": [
+      "4|3|sub|7|4|mult|mult",
+      "7|2|add|1|sqrt|div",
+      "4|2|add|0|cb|div"
+    ],
+    "primary_domains": [
+      {
+        "feature": "r_s_A",
+        "maximum": 100000000.0,
+        "minimum": 1e-05,
+        "native_domain": "[1e-05; 1e+08]",
+        "positive_by_definition": true,
+        "sisso_name": "f0",
+        "unit": "AA"
+      },
+      {
+        "feature": "r_d_A",
+        "maximum": 100000000.0,
+        "minimum": 1e-05,
+        "native_domain": "[1e-05; 1e+08]",
+        "positive_by_definition": true,
+        "sisso_name": "f1",
+        "unit": "AA"
+      },
+      {
+        "feature": "IP_A (eV_IP)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f2",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_HOMO_A (eV)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f3",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_LUMO_A (eV)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f4",
+        "unit": "eV"
+      },
+      {
+        "feature": "EA_B (eV_IP)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f5",
+        "unit": "eV"
+      },
+      {
+        "feature": "IP_B (eV_IP)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f6",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_LUMO_B (eV)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f7",
+        "unit": "eV"
+      },
+      {
+        "feature": "EN_A",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f8",
+        "unit": "unitless"
+      }
+    ],
+    "query_dependent_weights": true,
+    "source_native_model_sha256": "07bbe318f5e5e19005c6794ac5ee73cb519e482cb5604ae193c7520600d581c6",
+    "target_units": "eV/atom",
+    "validation_compounds": [
+      "GaAs",
+      "BeS",
+      "CaO",
+      "Ge2",
+      "SnGe",
+      "BeO",
+      "KCl"
+    ],
+    "validation_predictions": [
+      0.25924780297456923,
+      0.4078419245854275,
+      -0.366931082032759,
+      0.8906403588549956,
+      0.29842681405867594,
+      0.24668922822093864,
+      -0.19287770708217786
+    ],
+    "weighting": "validation_calibrated_query_precision",
+    "dataset": "D2",
+    "level": 0,
+    "split": 0,
+    "member": 0
+  },
+  {
+    "coefficient_order": "symbolic terms, then intercept",
+    "coefficients": [
+      -0.05534088469919675,
+      -0.2934034290257738,
+      -0.006619870114260423,
+      -0.6407541441758102
+    ],
+    "dimension": 3,
+    "domain_policy": "fixed_native_feature_domains_v1",
+    "expression_units": [
+      "Unitless",
+      "eV",
+      "eV^3"
+    ],
+    "expressions": [
+      "((f15 - f7) * (f11 + f3))",
+      "((f10 / f3) - (|f13|))",
+      "((f10^2) * (f12 + f1))"
+    ],
+    "features": [
+      "r_s_A",
+      "IP_A (eV_IP)",
+      "E_HOMO_A (eV)",
+      "period_B (unitless)",
+      "IP_B (eV_IP)",
+      "E_HOMO_B (eV)",
+      "E_LUMO_B (eV)",
+      "EN_B",
+      "Val_elec_A",
+      "Diff_RS_ZB_a_1_ave",
+      "Diff_RS_ZB_a_3_ave",
+      "Ratio_RS_ZB_b_2_max",
+      "Diff_RS_ZB_b_4_max",
+      "Diff_RS_ZB_b_1_min",
+      "Diff_RS_ZB_b_3_min",
+      "Ratio_RS_ZB_b_6_min"
+    ],
+    "fit_compounds": [
+      "NaF",
+      "BaO",
+      "GaP",
+      "BeSe",
+      "CdSe",
+      "SnC",
+      "ZnS",
+      "CuI",
+      "CsF",
+      "AlSb",
+      "CuCl",
+      "ZnTe",
+      "BaS",
+      "InSb",
+      "BSb",
+      "SnSi",
+      "RbI",
+      "CdO",
+      "InN",
+      "CaTe",
+      "BAs",
+      "AlAs",
+      "ZnO",
+      "BeTe",
+      "Si2",
+      "GeC",
+      "InP",
+      "GaSb",
+      "SiC",
+      "KI",
+      "LiF",
+      "GaN",
+      "MgSe",
+      "RbF",
+      "BaTe",
+      "LiI",
+      "CdS",
+      "CuF",
+      "SrS",
+      "CdTe",
+      "SrO",
+      "AgI",
+      "NaI",
+      "MgO",
+      "InAs",
+      "CuBr",
+      "RbBr",
+      "KBr",
+      "SrSe",
+      "MgS",
+      "AgCl",
+      "BaSe",
+      "KF",
+      "CsI",
+      "MgTe",
+      "RbCl",
+      "CsCl",
+      "ZnSe",
+      "GeSi",
+      "CaS",
+      "CsBr",
+      "SrTe",
+      "CaSe"
+    ],
+    "fixed70_30_used": false,
+    "input_signature": "8c8991c6ac768e23e5920758f4da731d17790b162972a3b33401099041f3b184",
+    "mapping": [
+      {
+        "feature": "r_s_A",
+        "sisso_name": "f0",
+        "source_unit": "angstrom",
+        "unit": "AA"
+      },
+      {
+        "feature": "IP_A (eV_IP)",
+        "sisso_name": "f1",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_HOMO_A (eV)",
+        "sisso_name": "f2",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "period_B (unitless)",
+        "sisso_name": "f3",
+        "source_unit": "dimensionless",
+        "unit": "unitless"
+      },
+      {
+        "feature": "IP_B (eV_IP)",
+        "sisso_name": "f4",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_HOMO_B (eV)",
+        "sisso_name": "f5",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_LUMO_B (eV)",
+        "sisso_name": "f6",
+        "source_unit": "eV",
+        "unit": "eV"
+      },
+      {
+        "feature": "EN_B",
+        "sisso_name": "f7",
+        "source_unit": "dimensionless",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Val_elec_A",
+        "sisso_name": "f8",
+        "source_unit": "dimensionless",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Diff_RS_ZB_a_1_ave",
+        "sisso_name": "f9",
+        "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+        "unit": "eV"
+      },
+      {
+        "feature": "Diff_RS_ZB_a_3_ave",
+        "sisso_name": "f10",
+        "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+        "unit": "eV"
+      },
+      {
+        "feature": "Ratio_RS_ZB_b_2_max",
+        "sisso_name": "f11",
+        "source_unit": "dimensionless",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Diff_RS_ZB_b_4_max",
+        "sisso_name": "f12",
+        "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+        "unit": "eV"
+      },
+      {
+        "feature": "Diff_RS_ZB_b_1_min",
+        "sisso_name": "f13",
+        "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+        "unit": "eV"
+      },
+      {
+        "feature": "Diff_RS_ZB_b_3_min",
+        "sisso_name": "f14",
+        "source_unit": "eV; Hamiltonian energy confirmed in issue #23",
+        "unit": "eV"
+      },
+      {
+        "feature": "Ratio_RS_ZB_b_6_min",
+        "sisso_name": "f15",
+        "source_unit": "dimensionless",
+        "unit": "unitless"
+      }
+    ],
+    "postfix": [
+      "15|7|sub|11|3|add|mult",
+      "10|3|div|13|abs|sub",
+      "10|sq|12|1|add|mult"
+    ],
+    "primary_domains": [
+      {
+        "feature": "r_s_A",
+        "maximum": 100000000.0,
+        "minimum": 1e-05,
+        "native_domain": "[1e-05; 1e+08]",
+        "positive_by_definition": true,
+        "sisso_name": "f0",
+        "unit": "AA"
+      },
+      {
+        "feature": "IP_A (eV_IP)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f1",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_HOMO_A (eV)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f2",
+        "unit": "eV"
+      },
+      {
+        "feature": "period_B (unitless)",
+        "maximum": 100000000.0,
+        "minimum": 1e-05,
+        "native_domain": "[1e-05; 1e+08]",
+        "positive_by_definition": true,
+        "sisso_name": "f3",
+        "unit": "unitless"
+      },
+      {
+        "feature": "IP_B (eV_IP)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f4",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_HOMO_B (eV)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f5",
+        "unit": "eV"
+      },
+      {
+        "feature": "E_LUMO_B (eV)",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f6",
+        "unit": "eV"
+      },
+      {
+        "feature": "EN_B",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f7",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Val_elec_A",
+        "maximum": 100000000.0,
+        "minimum": 1e-05,
+        "native_domain": "[1e-05; 1e+08]",
+        "positive_by_definition": true,
+        "sisso_name": "f8",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Diff_RS_ZB_a_1_ave",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f9",
+        "unit": "eV"
+      },
+      {
+        "feature": "Diff_RS_ZB_a_3_ave",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f10",
+        "unit": "eV"
+      },
+      {
+        "feature": "Ratio_RS_ZB_b_2_max",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f11",
+        "unit": "unitless"
+      },
+      {
+        "feature": "Diff_RS_ZB_b_4_max",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f12",
+        "unit": "eV"
+      },
+      {
+        "feature": "Diff_RS_ZB_b_1_min",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f13",
+        "unit": "eV"
+      },
+      {
+        "feature": "Diff_RS_ZB_b_3_min",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f14",
+        "unit": "eV"
+      },
+      {
+        "feature": "Ratio_RS_ZB_b_6_min",
+        "maximum": 100000000.0,
+        "minimum": -100000000.0,
+        "native_domain": "[-1e+08; 1e+08]",
+        "positive_by_definition": false,
+        "sisso_name": "f15",
+        "unit": "unitless"
+      }
+    ],
+    "query_dependent_weights": true,
+    "source_native_model_sha256": "c3d193071b2d1fb8453bb29df92906e218c7b976a8b225173d7dae1b41043a05",
+    "target_units": "eV/atom",
+    "validation_compounds": [
+      "GaAs",
+      "BeS",
+      "CaO",
+      "Ge2",
+      "SnGe",
+      "BeO",
+      "KCl"
+    ],
+    "validation_predictions": [
+      0.33027539782660453,
+      0.48797938264547813,
+      -0.19960071254291256,
+      0.3246681128112505,
+      0.19712930934386974,
+      0.6510754921502298,
+      -0.18039974430537986
+    ],
+    "weighting": "validation_calibrated_query_precision",
+    "dataset": "D2",
+    "level": 6,
+    "split": 0,
+    "member": 0
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "source_sha256": "7a228df410fae6412cc84a2424eb246f991545fdbc6d1469215cd74673ddbe19",
+  "diagnostic_figures": 6,
+  "PDFs": 6,
+  "PNGs": 6,
+  "heatmap_display": "top18 existing PFI; median conditional selected-pair correlations; minimum30 valid co-selections",
+  "grouped_display": "exact groups with>=30 of150 occurrences, top10 by conditional mean joint PFI; all groups remain in complete tables",
+  "bar_values_are_conditional_on_exact_membership": true,
+  "SDs_in_complete_CSV_not_CIs": true,
+  "paper_figures_changed": false,
+  "files": {
+    "figures/D1_CORRELATION_PREVALENCE.pdf": "865a0482f7a4cd72a30746c0cb4b9c2bbdbf8764420fb1bc6a0da983c7a30718",
+    "figures/D1_CORRELATION_PREVALENCE.png": "04d23916c2d3559323f80c5c9570d2352ab358624f7934653159b8b3b5e6a4eb",
+    "figures/D1_Rec4_GROUPED_PFI.pdf": "edb83e39a8a1e317f33ab644079c2b38b62ece56c353fe47b49f3652b71a244a",
+    "figures/D1_Rec4_GROUPED_PFI.png": "ce5c3cccb209bf4d091339d20fd90e445b050fb7059ae22941fc1af00f88a93e",
+    "figures/D1_Rec4_SELECTED_CORRELATIONS.pdf": "146d22aaef686de9f5458dde608459e84f70486d2a5a5d28c989dcdee05f2b78",
+    "figures/D1_Rec4_SELECTED_CORRELATIONS.png": "0e6f3a7c30020ee615862d1fa6cef177bc7fb4bfb280fbaaf64d4f2084e00199",
+    "figures/D2_CORRELATION_PREVALENCE.pdf": "d3130c68747925dc1f8660c296c7b8eb1d1c8d099987c486baa5813a9e53e9f6",
+    "figures/D2_CORRELATION_PREVALENCE.png": "1938cf8d3398b5e4935a9693961b8ecd7934c2bc7de7e2e245d25dd173f192c4",
+    "figures/D2_Rec6_GROUPED_PFI.pdf": "478804d88484cf011c45182881a6e6d128a9d8ed88c63d071ba31a1508f57a88",
+    "figures/D2_Rec6_GROUPED_PFI.png": "44a79228535c219f8d152d85859d57e91bacaa2e957003f85c2131356b67d35b",
+    "figures/D2_Rec6_SELECTED_CORRELATIONS.pdf": "c969ba05e77b04ae27dbbb109c11aae19330b4af9ad039a9270eda62a62252e4",
+    "figures/D2_Rec6_SELECTED_CORRELATIONS.png": "23fac418aca181b7b7a8565ecb089c9857c329ba475a66bb8cfae1136f9ee305"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "protocol_sha256": "846d22430ce96804c7efcb1b2a71a96143e6ec455e05e6331fcf32b6b09e98bf",
+  "shared_python": "/home/users/kumarrn7/.local/share/octet-krr-common33/bin/python",
+  "python_version": "3.10.18",
+  "dataset_jobs": {
+    "D1": {
+      "host": "ancona",
+      "workers": 18,
+      "storage_root": "/home/storage/kumarrn7/octet_binaries_ml/orbital_resolved_common33_20261110/D1",
+      "reports": "/home/users/kumarrn7/2025_octetbinaryiesml/sp_orbital_study/leakage_free_common33/D1",
+      "additional_host": "dallas",
+      "additional_workers": 32,
+      "server_training_state": "stopped"
+    },
+    "D2": {
+      "host": "marauder",
+      "workers": 14,
+      "storage_root": "/home/storage/kumarrn7/octet_binaries_ml/orbital_resolved_common33_20261110/D2",
+      "reports": "/home/users/kumarrn7/2025_octetbinaryiesml/sp_orbital_study/leakage_free_common33/D2",
+      "additional_host": "dallas",
+      "additional_workers": 32,
+      "server_training_state": "stopped"
+    }
+  },
+  "storage_note": "Verified shared NFS storage on Ancona, Dallas and Marauder: identical D1/D2 status-file inodes across hosts. There is one canonical HDF5 package per variant/level, with exclusive writer assignment.",
+  "analysis": "Complete for both datasets; every member calibration and candidate, all150 ensemble weights and metrics, and atomic controls replayed.",
+  "manuscript_update": "Complete in reviewed separate RK draft, Manuscript/RK_draft; all3 PDFs compiled; orbital scope READY(style only).",
+  "parallel_plan": "PARALLEL_PLAN.json",
+  "total_configured_cpu_workers": 96,
+  "parallel_assignment": "Ancona/Marauder: all averaged levels and resolved Rec1\u2013Rec3. Dallas: resolved Rec4\u2013Rec8 in both datasets. Every saved member is reused.",
+  "parallel_preflight": {
+    "cross_host_NFS_locking_verified": true,
+    "assignments_disjoint_and_exhaustive": true,
+    "analysis_requires_both_shards_closed": true,
+    "scientific_protocol_unchanged": true
+  },
+  "elysium": {
+    "plan": "ELYSIUM_PLAN.json",
+    "job_ids": [
+      "7163532",
+      "7163533",
+      "7163534",
+      "7163535",
+      "7163536",
+      "7163537",
+      "7163538",
+      "7163539",
+      "7163540",
+      "7163541"
+    ],
+    "requested_cpu_cores": 960,
+    "requested_larger_nodes": 10,
+    "maximum_nodes_authorized": 20,
+    "maximum_active_production_jobs": 10,
+    "queues": "think_cpu_filler,fat_cpu_filler",
+    "checkpointed_continuation": true,
+    "live_status": "/home/storage/kumarrn7/octet_binaries_ml/orbital_resolved_common33_20261110/elysium_transfer/CONTROLLER_STATUS.json",
+    "server_work_continues_until_each_dataset_gets_cluster_allocation": false,
+    "server_training_cancelled_by_user_UTC": "2026-11-10T21:45:05.845358+00:00",
+    "server_training_hosts_stopped": [
+      "ancona",
+      "marauder",
+      "dallas"
+    ],
+    "ancona_collector_kept_running": true,
+    "connection_recovery": {
+      "controller_retries_transport_failures": true,
+      "scientific_protocol_unchanged": true,
+      "D2_handoff_published_before_resubmission": true,
+      "status": "D2 staged and five replacement jobs submitted"
+    },
+    "cv_audit_diagnosis": {
+      "job_id": "7178457",
+      "task": [
+        "D1",
+        "sp",
+        8,
+        103,
+        1
+      ],
+      "CPUs": 1,
+      "scientific_code_unchanged": true,
+      "status": "Resolved by verified audit-memory-order repair; no fitting/protocol setting changed."
+    },
+    "calibration_replay_audit": {
+      "rtol": 1e-06,
+      "atol": 1e-10,
+      "reason": "Same frozen model replayed on different CPU nodes; native sklearn and ArrayPipeline agree on replay, with 3.9232e-8 relative difference from original cluster calibration on diagnosed member. Kernel condition number 3.67695e10. Stored scales, predictions and weights remain unchanged.",
+      "diagnosis": "/home/storage/kumarrn7/octet_binaries_ml/orbital_resolved_common33_20261110/elysium_transfer/CALIBRATION_REPLAY_DIAGNOSIS.json"
+    },
+    "balanced_recovery_manifest": "CV_AUDIT_BALANCED_SUBMISSION.json"
+  },
+  "final_completion": {
+    "UTC": "2026-11-12T16:16:03.290005+00:00",
+    "D1_members": 48000,
+    "D2_members": 48000,
+    "all150_splits_each_level_arm": true,
+    "all96k_members_audited": true,
+    "main_paper_models_unchanged": true,
+    "review_sha256": "1bb696ba56a284ee13b759913de494ec16a1594a9fdb8c3b7f418cd30e6db601",
+    "manuscript_original_private_files_unchanged": true
+  }
+}

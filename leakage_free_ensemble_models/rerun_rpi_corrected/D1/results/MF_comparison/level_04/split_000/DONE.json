@@ -1,0 +1,13 @@
+{
+  "protocol_sha256": "88a32dc646ef0a1dfcf229a6c948b5198974039cf9bcb4b6909b38cc3dfd939a",
+  "corrected_rpi_formula": "abs(r_p_A-r_s_A)+abs(r_p_B-r_s_B)",
+  "fixed70_30_used": false,
+  "new_fits": 0,
+  "comparison_schema": "Matches MF member/compound ordering and common33 parameter dictionary",
+  "sha256": {
+    "MEMBERS.json": "2120b8ade90083422cb1305c081661f5c235a2c277455957fee01bcabff5bd5f",
+    "DETAILS.npz": "eabd43d694780ae10ecb7490e851152625c072c16552a305227b4fa546b2060e",
+    "corrected_descriptors.csv": "d26c5d7531d7bdeba964ce3a40dcd68c35ee4babd4ad0f95a78150007dc41d81",
+    "predictions.csv": "9fe1f33cc373327b162f9c5c18c369351d0111cddd89aed7366250bd6a4dd0a1"
+  }
+}

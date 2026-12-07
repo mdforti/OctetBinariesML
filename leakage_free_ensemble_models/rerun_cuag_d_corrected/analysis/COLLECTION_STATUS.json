@@ -1,0 +1,11 @@
+{
+  "stage": "analysis_complete",
+  "UTC": "2026-11-17T20:52:48.213441+00:00",
+  "protocol_sha256": "36b704c12c0e8bb64f0b6c872d71b6066b9de8d4d242fbc088ff80c1da618f73",
+  "KRR_members": 54000,
+  "native_SISSO_searches": 54000,
+  "dimensional_SISSO_models": 108000,
+  "PFI_outer_cases": 2700,
+  "PFI_permutations": 20,
+  "new_fits": 0
+}

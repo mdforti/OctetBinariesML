@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "scientific_protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee",
+  "host": "ancona",
+  "UTC": "2026-11-24T23:21:42.221209+00:00",
+  "pid": 2322841,
+  "runtime_versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.6.1",
+    "mlxtend": "0.23.4",
+    "joblib": "1.4.2",
+    "h5py": "3.12.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "job_id": null,
+  "checks": [
+    {
+      "dataset": "D1",
+      "level": 4,
+      "original_member_reproduced": true,
+      "seconds": 7.433666421100497
+    },
+    {
+      "dataset": "D2",
+      "level": 6,
+      "original_member_reproduced": true,
+      "seconds": 19.757023077458143
+    },
+    {
+      "dataset": "D1",
+      "level": 4,
+      "split": 0,
+      "member": 0,
+      "spawned_worker_verified": true,
+      "fresh_selection_and_compact_replay": true
+    }
+  ]
+}

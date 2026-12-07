@@ -1,0 +1,14 @@
+{
+  "controls": [
+    "control_D1_L04_s000_m00",
+    "control_D2_L06_s000_m00"
+  ],
+  "full_pool": [
+    "full_D1_L00_s000_m00",
+    "full_D1_L04_s000_m00",
+    "full_D1_L08_s000_m00",
+    "full_D2_L00_s000_m00",
+    "full_D2_L04_s000_m00",
+    "full_D2_L08_s000_m00"
+  ]
+}

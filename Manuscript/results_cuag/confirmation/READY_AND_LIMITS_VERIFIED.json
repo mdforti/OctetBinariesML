@@ -1,0 +1,52 @@
+{
+  "phase": "readiness_and_scheduler_test_only",
+  "protocol_sha256": "43a6d73edfc4c817b637766ae10c726010ae42ec08def82d56be7af4f6ad55ee",
+  "source_hashes_verified": true,
+  "runtime_versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.6.1",
+    "mlxtend": "0.23.4",
+    "joblib": "1.4.2",
+    "h5py": "3.12.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "selected_partitions": {
+    "think_cpu_filler": {
+      "MaxTime": "03:00:00",
+      "State": "UP",
+      "AllowAccounts": "ALL",
+      "AllowQos": "ALL",
+      "QoS": "N/A"
+    },
+    "fat_cpu_filler": {
+      "MaxTime": "03:00:00",
+      "State": "UP",
+      "AllowAccounts": "ALL",
+      "AllowQos": "ALL",
+      "QoS": "N/A"
+    }
+  },
+  "qos_normal": "normal|||||",
+  "association": "elysium|drautrmy_0001||normal||||5000",
+  "walltime": "03:00:00",
+  "walltime_is_verified_partition_maximum": true,
+  "sbatch_command": [
+    "sbatch",
+    "--test-only",
+    "--partition=think_cpu_filler,fat_cpu_filler",
+    "--account=drautrmy_0001",
+    "--qos=normal",
+    "--time=03:00:00",
+    "--output=/lustre/kumarrn7/octet_cuag_confirmation_20261124/logs/%x_%j.out",
+    "/lustre/kumarrn7/octet_cuag_confirmation_20261124/code/confirmation_cuag.sbatch",
+    "D1",
+    "0",
+    "1"
+  ],
+  "test_only_returncode": 0,
+  "test_only_stdout": "",
+  "test_only_stderr": "sbatch: Job 7418773 to start at 2026-11-24T14:13:58 a using 96 processors on nodes tcpu012 in partition think_cpu_filler\n",
+  "UTC": "2026-11-24T12:49:07.179314+00:00"
+}
