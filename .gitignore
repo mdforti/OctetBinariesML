@@ -1,0 +1,4 @@
+# fetched by fetch_models.py; never committed
+downloads/
+*.h5
+__pycache__/

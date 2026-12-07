@@ -37,15 +37,20 @@ SISSO fits additionally need SISSO++ 1.2.6; prediction with saved SISSO models d
 
 ## Reproduction
 
-The aggregate results in this repository are enough to regenerate the numbers and figures of the paper, for example:
+| Level | What it does | Needs |
+| --- | --- | --- |
+| Replot | Regenerates the result figures and tables from the aggregate results | This repository |
+| Replay | Recomputes the reported per-split predictions and metrics from the fitted models, without refitting | The fitted models from Zenodo ([10.5281/zenodo.24923108](https://doi.org/10.5281/zenodo.24923108)) |
+| Refit | Repeats feature selection, tuning, fitting and weighting from the precomputed features | This repository and much more CPU time; see the campaign READMEs |
 
 ```bash
-python3 leakage_free_ensemble_models/rerun_cuag_d_corrected/code/render_cuag_results.py
-python3 Manuscript/code/replot_pfi_case.py D2 4 /tmp/pfi_D2_Rec4
+python3 tests/test_replot.py     # regenerates the figures and compares them pixel for pixel
+python3 fetch_models.py          # downloads the fitted models and checks their sha256
+python3 tests/test_replay.py     # recomputes the reported test metrics of a fixed sample of splits
 ```
 
-Recomputing predictions from the fitted models, and comparing a refit against the reported per-split results,
-needs the model bundles that will be deposited with the data.
+`fetch_models.py` reads the record and the checksums from `MODELS_MANIFEST.json`.
+The test of the replay is skipped until the models have been fetched.
 
 ## Licence
 
